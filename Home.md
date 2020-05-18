@@ -20,6 +20,22 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 1. Se añade una columna de confirmados totales y confirmados < 14 días. 
 1. Por eso han interrumpido la serie temporal y han escondido el enlace.
 
+## Cataluña
+
+Los valores de fallecidos diarios se obtienen del powerBi siguiente, al menos hasta el 14.05.2020: https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9
+
+Por otro lado, el canal de comunicación de Salut: https://canalsalut.gencat.cat/ca/salut-a-z/c/coronavirus-2019-ncov/ emite Notas de Prensa diarias con el valor total acumulado de casos y fallecidos (positivos y sospechosos de forma separada). Se puede usar para contrastar datos (comparar los totales).
+
+El PowerBi tiene la ventaja de tener el histórico de casos por dia y el inconveniente de que consolida datos (se introducen valores en fechas antiguas) por lo que se necesita una revisión del histórico de todos los datos de días anteriores de cada Región Sanitaria.
+Este Powerbi es la única fuente que tenemos que nos ofrece el histórico de los fallecidos. Los ofrece por región sanitaria y hay que agregar las diferentes regiones para tener los totales por provincias.
+
+El PowerBi ha sufrido varias modificaciones durante el mes de Mayo:
+- La Región Sanitaria de Barcelona se separó en tres: Barcelona Ciutat, Metropolità Sud i Metropolità Nord.
+- Los casos positivos se separaron en tres: positivos por PCR + positivos epidemiológicos + positivos por test rápido.
+- Los 4 tipos de casos (los 3 anteriores + sospechosos) pasan a ser un total. Nos imposibilita la captura de datos.
+
+Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de prensa. El incremento diario se supone que es en la fecha del último día (sin consolidación de datos).
+
 ## Extremadura
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Estremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
