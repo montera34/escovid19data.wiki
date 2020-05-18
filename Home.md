@@ -40,6 +40,9 @@ Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de pr
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Estremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
 
+## Madrid
+
+Hay un repositorio que mantiene [@alfonsotwr](https://mobile.twitter.com/alfonsotwr) con datos de Madrid https://github.com/alfonsotwr/snippets/blob/master/covidia-cam/madrid-series.csv Esperamos poder alimentar la base de datos con ello en breve, sobre todo el número diario de personas hospitalizadas.
 
 
 
