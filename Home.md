@@ -20,6 +20,10 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 1. Se añade una columna de confirmados totales y confirmados < 14 días. 
 1. Por eso han interrumpido la serie temporal y han escondido el enlace.
 
+## Aragón 
+
+Datos de prevalencia en hospitales en Aragón. https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx
+
 ## Cataluña
 
 Los valores de fallecidos diarios se obtienen del powerBi siguiente, al menos hasta el 14.05.2020: https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9
