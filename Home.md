@@ -40,6 +40,15 @@ El PowerBi ha sufrido varias modificaciones durante el mes de Mayo:
 
 Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de prensa. El incremento diario se supone que es en la fecha del último día (sin consolidación de datos).
 
+## Castilla y León
+Hemos estado incluyendo los datos manualmente, desde la página de [datos abiertos de la Junta de Castilla y León](https://analisis.datosabiertos.jcyl.es/pages/coronavirus/). Para automatizar la tarea se pueden descargar los datos en formato CSV:
+ * conjunto de datos de casos confirmados, nuevos casos, altas y fallecimientos. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
+ * conjunto de datos de hospitalizados, altas y fallecimientos por hospitales. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
+
+Del segundo conjunto de datos se pueden sacar los datos de hospitalizaciones diarias en planta y en UCI. Los datos vienen desagregados por hospital, así que hay que sumar los hospitales de cada provincia (en los casos de Burgos, León y Valladolid) para obtener el total por provincia.
+
+Los valores totales por provincia de altas y fallecimientos son iguales en ambos conjuntos de datos, aunque en el segundo se dan desagregados por hospital con lo que es más rápido sacarlos del primero.
+
 ## Extremadura
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Estremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
