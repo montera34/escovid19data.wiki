@@ -49,6 +49,11 @@ Del segundo conjunto de datos se pueden sacar los datos de hospitalizaciones dia
 
 Los valores totales por provincia de altas y fallecimientos son iguales en ambos conjuntos de datos, aunque en el segundo se dan desagregados por hospital con lo que es más rápido sacarlos del primero.
 
+## Comunidad Valenciana
+Hemos añadido hasta ahora los datos de las provincias de la Comunidad Valenciana, transcribiendo los valores que se publican en [las notas de prensa que publica a diario la Consejería de Salud](https://www.gva.es/es/inicio/area_de_prensa/ap_notas_prensa?zona=21&idioma=ES&tipoContenido=26&busquedadescripcion=Coronavirus|covid19|covid-19&busquedacategoria=0&busquedaorganismo=3.07&busquedafechaini=&busquedafechafin=&botonBuscar=Buscar).
+
+A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DETECTADOS. Antes el total de casos detectados por cada provincia incluía PCR y test rápido. Ahora sólo incluye los PCR. Y luego dan el total regional incluyendo test rápidos
+
 ## Extremadura
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Estremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
