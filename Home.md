@@ -11,6 +11,7 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 - Mezcla acumulados-prevalencia para: Madrid.
 - Sin datos: Canarias. Cataluña. Galicia.
 
+# Por Comunidades autónomas
 
 ## Andalucía
 
@@ -23,6 +24,27 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 ## Aragón 
 
 Datos de prevalencia en hospitales en Aragón. https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx
+
+## Canarias
+
+Fuente de los datos: Consejería de Sanidad del Gobierno de Canarias.
+
+Las cifras se actualizaron diariamente con datos correspondientes a las 20:00 horas del día anterior hasta el 18/05/2018. A partir del día 19/05/2020 el Gobierno de Canarias comenzó a notificar los casos del mismo día hasta las 14.00 horas.
+
+Los casos publicados sólo incluyen los positivos por test PCR.
+
+El día 06/04/2020 hubo un cambio metodológico: Los datos consolidados del día 05/04/2020 a las 20:00h son casos registrados en función del lugar de declaración y no al de residencia. Esto obedece a que hay personas que residen en una isla pero su tarjeta sanitaria está registrada en otra, lo que dificulta el procesamiento de los datos. Este día también presenta un desajuste de tres casos (acumulados) que «a la hora de cierre del informe no fue posible resolver» y que ya han quedado reflejados en el informe del 08/04/2020 (sobre el día 07/04/2020).
+
+En los días 05/04/2020 y 06/04/2020 hay un desfase destacable en el número de casos nuevos, llegando a tener un valor negativo en algunas islas. Esto se debe a que los valores han cambiado y son en función del lugar de declaración y no al de residencia. Este criterio fue aplicado por la Dirección General de Salud Pública del SCS en el informe publicado el 06/04/2020.
+
+Desde la Consejería de Sanidad del Gobierno de Canarias apuntan que no han tenido que modificar sus criterios de notificación ni difusión para adaptarlos a la nueva orden ministerial ya que, desde el primer momento, Canarias ha contado sus fallecidos tanto en centros hospitalarios como en centros residenciales o en domicilio, incluso cuando ha sido necesario se han hecho test post-mortem.
+
+El día 15/05/2020 en La Palma y La Gomera se redujeron 1 y 2 casos, respectivamente, «debido a un reajuste en los domicilios de los pacientes contagiados», de ahí los valores negativos en la columna de nuevos casos. Todos ellos pasaron a ser asignados a Tenerife, según la Consejería de Sanidad del Gobierno de Canarias.
+
+El 18/05/2020 fue el último día en el que se notificaron los datos recogidos hasta las 20.00 horas del día anterior, correspondiente al cierre de la estadística oficial que se envía cada día al Ministerio de Sanidad. De esta manera, el 18/05/2020 todavía fueron notificadas las cifras del día anterior (17/05/2020) hasta las 20.00h; sin embargo, a partir del 19/05/2020 las actualizaciones se comenzaron a cerrar a las 14.00 horas del mismo día. Por este motivo los datos correspondientes al 18/05/2020 no quedan reflejados.
+
+Los casos nuevos de Gran Canaria y Lanzarote presentan unos valores negativos el día 20/05/2020. Esto se debe a un reajuste de la Dirección General de Salud Pública del SCS ante la imposibilidad de registrar el área de residencia de dichos pacientes.
+
 
 ## Cataluña
 
