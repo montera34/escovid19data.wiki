@@ -80,6 +80,10 @@ A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DET
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Estremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
 
+## Galicia
+
+[Ver documento auxiliar](https://docs.google.com/document/d/12wkE0w1kdBHdwkj6AhPc0VnSQHgP_zz5rcVTyqng5y8/edit#heading=h.3bq8728zg1r0) hasta que lo traslademos a esta wiki.
+
 ## Madrid
 
 Hay un repositorio que mantiene [@alfonsotwr](https://mobile.twitter.com/alfonsotwr) con datos de Madrid https://github.com/alfonsotwr/snippets/blob/master/covidia-cam/madrid-series.csv Esperamos poder alimentar la base de datos con ello en breve, sobre todo el número diario de personas hospitalizadas.
