@@ -38,6 +38,8 @@ Hasta el 18/05/2018, las cifras se actualizaban cada día con datos correspondie
 
 Los casos que publica Canarias sólo incluyen los positivos por test PCR. Todos los positivos detectados por test serológicos o rápidos los contrastan después con una prueba PCR porque es considerado el método más fiable. Sin embargo, ni en las notas de prensa, ni en los informes ni en el mapa se hace distinción alguna entre positivos según el tipo de test. Al final todos los positivos quedan confirmados o descartados una vez contrastados con una PCR. Si alguien da positivo en igM y luego da negativo en PCR, ese positivo es descartado.
 
+Las autoridades sanitarias canarias contabilizan dentro del total de hospitalizados a las personas ingresadas en UCI.
+
 Desde la Consejería de Sanidad del Gobierno de Canarias apuntan que no han tenido que modificar sus criterios de notificación ni difusión para adaptarlos a la nueva orden ministerial ya que, desde el primer momento, Canarias ha contado sus fallecidos tanto en centros hospitalarios como en centros residenciales o en domicilio, incluso cuando ha sido necesario se han hecho test post-mortem.
 
 El día 06/04/2020 hubo un cambio metodológico: Los datos consolidados del día 05/04/2020 a las 20:00h son casos registrados en función del lugar de declaración y no al de residencia. Esto obedece a que hay personas que residen en una isla pero su tarjeta sanitaria está registrada en otra, lo que dificulta el procesamiento de los datos. Este día también presenta un desajuste de tres casos (acumulados) que «a la hora de cierre del informe no fue posible resolver» y que ya han quedado reflejados en el informe del 08/04/2020 (sobre el día 07/04/2020).
