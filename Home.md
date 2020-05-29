@@ -1,5 +1,19 @@
 # Especificaciones y aclaraciones sobre la base de datos por provincias Escovid19data
 
+* [Hospitalizados](#hospitalizados)
+* [Por Comunidades autónomas](#por-comunidades-autonomas)
+  * [Andalucía](#andalucía)
+  * [Aragón](#aragón)
+  * [Canarias](#canarias)
+  * [Castilla y León](#castilla-y-león)
+  * [Cataluña](#cataluña)
+  * [Comunidad Valenciana](#comunidad-valenciana)
+  * [Extremadura](#extremadura)
+  * [Galicia](#galicia)
+  * [Madrid](#madrid)
+  * [País Vasco](#pais-vasco)
+
+
 ## Hospitalizados
 
 La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así porque la fuente de las comunidades autónomas uniproviniciales, y alguna otra comunidad, es la del [ISCIII](https://covid19.isciii.es/) que mezcla ambos valores. En el caso de Madrid y Galicia, por ejemplo ha pasado de ser datos acumulados, a ser datos del día, a volver a ser datos acumulados.
@@ -101,6 +115,7 @@ El PowerBi ha sufrido varias modificaciones durante el mes de Mayo:
 Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de prensa. El incremento diario se supone que es en la fecha del último día (sin consolidación de datos).
 
 ## Castilla y León
+
 Hemos estado incluyendo los datos manualmente, desde la página de [datos abiertos de la Junta de Castilla y León](https://analisis.datosabiertos.jcyl.es/pages/coronavirus/). Para automatizar la tarea se pueden descargar los datos en formato CSV:
  * conjunto de datos de casos confirmados, nuevos casos, altas y fallecimientos. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
  * conjunto de datos de hospitalizados, altas y fallecimientos por hospitales. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
@@ -110,6 +125,7 @@ Del segundo conjunto de datos se pueden sacar los datos de hospitalizaciones dia
 Los valores totales por provincia de altas y fallecimientos son iguales en ambos conjuntos de datos, aunque en el segundo se dan desagregados por hospital con lo que es más rápido sacarlos del primero.
 
 ## Comunidad Valenciana
+
 Hemos añadido hasta ahora los datos de las provincias de la Comunidad Valenciana, transcribiendo los valores que se publican en [las notas de prensa que publica a diario la Consejería de Salud](https://www.gva.es/es/inicio/area_de_prensa/ap_notas_prensa?zona=21&idioma=ES&tipoContenido=26&busquedadescripcion=Coronavirus|covid19|covid-19&busquedacategoria=0&busquedaorganismo=3.07&busquedafechaini=&busquedafechafin=&botonBuscar=Buscar).
 
 A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DETECTADOS. Antes el total de casos detectados por cada provincia incluía PCR y test rápido. Ahora sólo incluye los PCR. Y luego dan el total regional incluyendo test rápidos
@@ -124,7 +140,17 @@ A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DET
 
 ## Madrid
 
-Hay un repositorio que mantiene [@alfonsotwr](https://mobile.twitter.com/alfonsotwr) con datos de Madrid https://github.com/alfonsotwr/snippets/blob/master/covidia-cam/madrid-series.csv Esperamos poder alimentar la base de datos con ello en breve, sobre todo el número diario de personas hospitalizadas.
+Hay un repositorio que mantiene [@alfonsotwr](https://mobile.twitter.com/alfonsotwr) con datos de Madrid https://github.com/alfonsotwr/snippets/blob/master/covidia-cam/madrid-series.csv Alimentamos la base de datos con los hospitalizados y UCI de prevalencia.
+
+## País Vasco
+
+Los datos actuales (desde mediadods de mayo) vienen de dos fuentes:
+
+ * Irekia: las notas de prensa indican los PCR+ en cada provincia
+ * Open Data Euskadi: para el total de PCR+ acumulado y hospitalizados https://opendata.euskadi.eus/catalogo
+/-/evolucion-del-coronavirus-covid-19-en-euskadi/
+
+Le hemos dedicado una página especial a gráficos por hospital lab.montera34.com/covid19/euskadi.html
 
 
 
