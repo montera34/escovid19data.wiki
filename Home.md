@@ -11,7 +11,7 @@
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
   * [Madrid](#madrid)
-  * [País Vasco](#pais-vasco)
+  * [País Vasco](#país-vasco)
 
 
 ## Hospitalizados
