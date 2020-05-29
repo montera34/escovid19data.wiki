@@ -74,6 +74,8 @@ Los días 23/05/2020 y 24/05/2020 las cifras de fallecidos acumulados, según lo
 
 Con el último cambio metodológico de Sanidad (25/05/2020), los datos oficiales que notifica la Consejería de Sanidad de Canarias en notas de prensa no coinciden con los casos totales acumulados, el total de fallecidos ni con el total de hospitalizados que registra el Ministerio.
 
+Los casos nuevos notificados por la Consejería de Sanidad del Gobierno de Canarias para el día 29/05/2020 son 5. Sin embargo, teniendo en cuenta los casos acumulados notificados por islas el día 28/05/2020 y el 29/05/2020, el total son 7 casos nuevos. 
+
 Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
