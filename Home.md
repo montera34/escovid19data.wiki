@@ -88,7 +88,8 @@ La columna «Personas PCR/Ac» se refiere al total de personas a las que se les 
 
 Los datos de la columna «PCR+» proceden de la serie del Centro Nacional de Epidemiología (CNE). El día 21/05/2020 dejó de actualizarse debido al cambio en la notificación de las Comunidades Autónomas al Ministerio de Sanidad, motivo por el cual desde ese día no hay datos en esta columna. Desde el 24/02/2020 hasta el 10/03/2020 hay ciertos descuadres con respecto a los casos acumulados que se reportan en las notas de prensa. A partir del 11/03/2020 las cifras de la columna de «casos acumulados» coinciden con las de «PCR+».
 
-Los datos de la columna de «sanitarios infectados» provienen de las notas de prensa que publican en la web del Gobierno de Canarias. Comenzaron a ofrecer la cifra el 26/03/2020 y son datos acumulados.
+Los datos de la columna de «sanitarios infectados» provienen de las notas de prensa que publican en la web del Gobierno de Canarias. Comenzaron a ofrecer la cifra el 26/03/2020 y son datos acumulados.A partir del 28/05/2020 dejaron de informar al respecto. 
+
 
 El porcentaje total de sanitarios contagiados sobre el total de casos acumulados es un cálculo que se ha realizado a partir de los datos oficiales recabados.
 
