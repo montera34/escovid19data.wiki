@@ -43,8 +43,6 @@ Datos de prevalencia en hospitales en Aragón. https://www.aragon.es/documents/2
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
 
-A raíz del último cambio metodológico de Sanidad del día 25/05/2020, además de las dos pestañas con los datos por islas y a nivel autonómico, se ha añadido otra en la que se incluyen todas las cifras que ofrece el Ministerio. De esta manera, se puede consultar toda la información y comparar los desajustes que desde entonces hay entre los datos oficiales que la Consejería de Sanidad comunica en sus notas de prensa y los de Sanidad.
-
 Especificaciones de los datos por islas: 
 
 Fuente: Consejería de Sanidad del Gobierno de Canarias. Los datos son proporcionados diariamente a través de las notas de prensa disponibles en la web del Gobierno de Canarias. En ellas ofrecen las cifras de la estadística oficial que se envía al Ministerio de Sanidad.
