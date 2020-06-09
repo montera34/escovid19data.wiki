@@ -137,7 +137,65 @@ A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DET
 
 ## Galicia
 
-[Ver documento auxiliar](https://docs.google.com/document/d/12wkE0w1kdBHdwkj6AhPc0VnSQHgP_zz5rcVTyqng5y8/edit#heading=h.3bq8728zg1r0) hasta que lo traslademos a esta wiki.
+La información está dividida en siete áreas, que conceden fundamentalmente con:
+* Provincia de A Coruña:
+    - Área sanitaria de Coruña y Cee
+    - Área sanitaria de Santiago y Barbanza
+    - Área de Ferrol
+* Provincia de Lugo
+Área sanitaria de Lugo
+Provincia de Ourense
+Área sanitaria de Ourense
+Provincia sanitaria de Pontevedra
+Área sanitaria de Pontevedra
+Área sanitaria de Vigo
+
+La información es ofrecida y compilada de dos formas:
+El Sergas (Servicio Gallego de Salud) publica una nota diaria, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
+Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
+Número total, para toda Galicia (es decir, sin desglosar), de:
+Fallecidos acumulados, separando (desde el 8 de abril) entre:
+Fallecidos en hospitales
+Fallecidos en residencias sanitarias
+Fallecidos en las últimas 24 horas
+PCR acumulados en toda Galicia
+Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
+Hospitalizados
+UCI
+Casos domiciliados (desde el 8 de abril)
+En algunos casos:
+Fallecidos en las últimas 24 horas
+Acumulado de fallecidos
+Acumulado de recuperados
+Pero las áreas del SERGAS no ofrece esta información de forma directa (solo medio a medio).
+
+Problema 1: no todas las áreas ofrecen esa información regularmente. Por ejemplo:
+Provincia de Coruña: 
+el área de Coruña apenas da información sobre hospitalizados, uci, y domiciliados.
+Activos = suma de hospitalizados y domiciliados
+Y algunos días, de forma aislada, otros de los datos: a veces acumulados; otros, sin acumular... 
+Las áreas de Ferrol y Santiago sí dan más información, pero no se han acumulado porque, al no tener él área de Coruña, los datos no eran 
+
+Problema 2: cada área NO ofrece información directamente, sino a través de distintos medios
+
+Problema 3: no todos los medios de cada área publican la misma información desglosada todos los días sobre todos estos detalles.
+Eso supone que se hayan tenido que peinar, para cada día y cada área distinta, diferentes medios, entre los que se incluyen:
+
+
+Problema 4: el SERGAS ha cambiado al menos 4 veces de criterios en la presentación de información
+Hasta el 7 de abril: originalmente: el SERGAS solo contabilizaba datos en hospitales, pero NO contabilizaba datos de fallecidos en residencias.
+Desde el 8 de abril: el SERGAS pasa a añadir datos, acumulando de golpe todos los fallecimientos de residencias, por área sanitaria.
+Nota: para cada día hasta el 7 de abril, se han sumado datos de hospitales y residencias por día, tomados del propio SERGAS (vía medios), en lugar de volcar todos los datos de golpe el día 8.
+Desde el 28 de abril: el SERGAS añade al acumulado de los recuperados TODOS los casos que tenía, tanto de hospitales como en residencias/domicilios
+Hasta entonces, solo incluía altas hospitalarias, y añadía todos los demás casos que iban a domicilio, los pasaba a domiciliados (también en activos).
+El 7 de mayo, el SERGAS comunica que hay 7 casos de fallecidos que “retira” de los positivos porque los PCR no dieron positivo. Pero, en las cifras reales, esos datos no se retiran (sic).
+El 15 y 16 de mayo, los números totales de casos acumulados DESCIENDEN. La Xunta afirma que, “de acuerdo con las nuevas indicaciones del Ministerio de Sanidad”, el Sergas ha estado contando “episodios”, y no “casos”. Cada episodio es un análisis confirmado, pero puede haber varios “episodios” para una misma persona.
+
+Los datos de las versiones anteriores (ver debajo) fueron compilados:
+distintas fuentes de prensa (aunque había algunos huecos)
+El Sergas, cuyos datos eran obtenidos mediante scraping
+Y en algún caso (como el área sanitaria de Vigo), fueron aportados mediante datos abiertos por el Ayuntamiento de Vigo (pero, al no aportarse los mismos en el área de Pontevedra, no podían ser consolidados para la provincia).
+
 
 ## Madrid
 
