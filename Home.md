@@ -152,6 +152,14 @@ La información está dividida en siete áreas, que conceden fundamentalmente co
 
 Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra pertenecen al área sanitaria de Santiago.
 
+### Información obtenida a partir del 4 de junio
+
+Por medios informales, se ha conseguido información actualizada diaria de todas las áreas sanitarias
+
+Se ha procedido a acumular los datos de todas las áreas sanitarias para la provincia a la que pertenecen. 
+
+### Información obtenida hasta el 3 de junio
+
 La información es ofrecida y compilada de dos formas:
 1. **Información ofrecida directamente por el Sergas (Servicio Gallego de Salud)**
 
