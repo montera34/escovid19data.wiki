@@ -154,27 +154,25 @@ Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra perte
 
 La información es ofrecida y compilada de dos formas:
 1. **Información ofrecida directamente por el Sergas (Servicio Gallego de Salud)**
+
 Se publica una nota diaria, a las 12:00, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
+
 * Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
 * Número total, para toda Galicia (es decir, sin desglosar), de:
-
-Fallecidos acumulados, separando (desde el 8 de abril) entre:
-Fallecidos en hospitales
-
-Fallecidos en residencias sanitarias
-
-Fallecidos en las últimas 24 horas
-
-PCR acumulados en toda Galicia
+       * Fallecidos acumulados, separando (desde el 8 de abril) entre:
+       * Fallecidos en hospitales
+       * Fallecidos en residencias sanitarias (solo algunos días)
+       * Fallecidos en las últimas 24 horas
+       * PCR acumulados en toda Galicia.
 
 2. Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
 * Hospitalizados
 * UCI
-Y, no en todos los casos:
-* Casos domiciliados (desde el 8 de abril)
-* Fallecidos en las últimas 24 horas
-* Acumulado de fallecidos
-* Acumulado de recuperados
+* Y, no en todos los casos:
+        * Casos domiciliados (desde el 8 de abril)
+        * Fallecidos en las últimas 24 horas
+        * Acumulado de fallecidos
+        * Acumulado de recuperados
 
 Pero las áreas del SERGAS no ofrecne esta información de forma directa, sino mediante partes y notas de prensa que luego es publicada por diferentes medios.
 
