@@ -154,12 +154,10 @@ Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra perte
 
 ### Información obtenida a partir del 4 de junio
 
-Recopilada por @lipido:
+Recopilada a partir de información obtenida desde estas fuentes: 
 
-> Este repositorio contiene datos del COVID-19 para la Comunidad Autónoma de Galicia. Las fuentes son:
-
-> Consellería de Sanidade (Xunta de Galicia). Proporciona datos a nivel global de la Comunidad Autónoma de Galicia y únicamente de casos activos por Área Sanitaria.
-> Xerencia da Área Sanitaria de Ourense, Verín e O Barco de Valdeorras (SERGAS). Proporciona datos de detallados de Ourense y del resto de Áreas Sanitarias.
+> * Consellería de Sanidade (Xunta de Galicia). Proporciona datos a nivel global de la Comunidad Autónoma de Galicia y únicamente de casos activos por Área Sanitaria.
+> * Xerencia da Área Sanitaria de Ourense, Verín e O Barco de Valdeorras (SERGAS). Proporciona datos de detallados de Ourense y del resto de Áreas Sanitarias.
 
 Posteriormente, se acumulan, para cada provincia, los datos de todas las áreas sanitarias que están mayoritariamente incluídas en ella:
 
