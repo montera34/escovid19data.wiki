@@ -143,22 +143,25 @@ La información está dividida en siete áreas, que conceden fundamentalmente co
     - Área sanitaria de Santiago y Barbanza
     - Área de Ferrol
 * Provincia de Lugo
-Área sanitaria de Lugo
-Provincia de Ourense
-Área sanitaria de Ourense
-Provincia sanitaria de Pontevedra
-Área sanitaria de Pontevedra
-Área sanitaria de Vigo
+    - Área sanitaria de Lugo
+* Provincia de Ourense
+    - Área sanitaria de Ourense
+* Provincia de Pontevedra
+    - Área sanitaria de Pontevedra
+    - Área sanitaria de Vigo
+
+Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra pertenecen al área sanitaria de Santiago.
 
 La información es ofrecida y compilada de dos formas:
-El Sergas (Servicio Gallego de Salud) publica una nota diaria, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
-Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
-Número total, para toda Galicia (es decir, sin desglosar), de:
-Fallecidos acumulados, separando (desde el 8 de abril) entre:
-Fallecidos en hospitales
-Fallecidos en residencias sanitarias
-Fallecidos en las últimas 24 horas
-PCR acumulados en toda Galicia
+    1. El Sergas (Servicio Gallego de Salud) publica una nota diaria, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
+    - Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
+    - Número total, para toda Galicia (es decir, sin desglosar), de:
+        - Fallecidos acumulados, separando (desde el 8 de abril) entre:
+        - Fallecidos en hospitales
+        - Fallecidos en residencias sanitarias
+        - Fallecidos en las últimas 24 horas
+        - PCR acumulados en toda Galicia
+
 Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
 Hospitalizados
 UCI
