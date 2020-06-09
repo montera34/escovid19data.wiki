@@ -153,9 +153,10 @@ La información está dividida en siete áreas, que conceden fundamentalmente co
 Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra pertenecen al área sanitaria de Santiago.
 
 La información es ofrecida y compilada de dos formas:
-    1. El Sergas (Servicio Gallego de Salud) publica una nota diaria, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
-    - Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
-    - Número total, para toda Galicia (es decir, sin desglosar), de:
+**    1. Información ofrecida directamente por el Sergas (Servicio Gallego de Salud) **
+Se publica una nota diaria, a las 12:00, en https://saladecomunicacion.sergas.gal/Paginas/Buscar.aspx?k=coronavirus, que incluye:
+    * Solo el número total de casos activos, ese día, a las 12:00, desglosados por cada área sanitaria
+    * Número total, para toda Galicia (es decir, sin desglosar), de:
         - Fallecidos acumulados, separando (desde el 8 de abril) entre:
         - Fallecidos en hospitales
         - Fallecidos en residencias sanitarias
