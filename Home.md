@@ -172,45 +172,41 @@ Se publica una nota diaria, a las 12:00, en https://saladecomunicacion.sergas.ga
     - Fallecidos en las últimas 24 horas
     - PCR acumulados en toda Galicia
 
-2. Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
+2. ### Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
 * Hospitalizados
 * UCI
 * Y, no en todos los casos:
-        * Casos domiciliados (desde el 8 de abril)
-        * Fallecidos en las últimas 24 horas
-        * Acumulado de fallecidos
-        * Acumulado de recuperados
+    - Casos domiciliados (desde el 8 de abril)
+    - Fallecidos en las últimas 24 horas
+    - Acumulado de fallecidos
+    - Acumulado de recuperados
 
 Pero las áreas del SERGAS no ofrecne esta información de forma directa, sino mediante partes y notas de prensa que luego es publicada por diferentes medios.
 
-Esta metodología genera varios problemas para la recopilación
+Esta metodología genera varios problemas para la recopilación: 
 
-Problema 1: no todas las áreas ofrecen esa información regularmente. Por ejemplo:
-Provincia de Coruña: 
-el área de Coruña apenas da información sobre hospitalizados, uci, y domiciliados.
-Activos = suma de hospitalizados y domiciliados
-Y algunos días, de forma aislada, otros de los datos: a veces acumulados; otros, sin acumular... 
-Las áreas de Ferrol y Santiago sí dan más información, pero no se han acumulado porque, al no tener él área de Coruña, los datos no eran 
+**Problema 1**: no todas las áreas ofrecen esa información regularmente.
+Especialmente reseñable es el caso de la provincia de A Coruña; y particularmente, el área de A Coruña y Cee:
+* apenas da información sobre hospitalizados y personas en la uci
+* y, de forma esporádica, ofrece otros datos, como los recuperados en un día concreto: a veces, acumulados; y otras, sin acumular. Pero casi nunca ofrece el número acumulado de fallecidos o de recuperados.
+Las áreas de Ferrol y Santiago sí dan más información, pero no se han acumulado porque, al no tener él área de Coruña, los resultados finales no podían ser completos.
 
-Problema 2: cada área NO ofrece información directamente, sino a través de distintos medios
+**Problema 2**: cada área NO ofrece información directamente, sino a través de distintos medios
 
-Problema 3: no todos los medios de cada área publican la misma información desglosada todos los días sobre todos estos detalles.
+**Problema 3**: no todos los medios de cada área publican la misma información desglosada todos los días sobre todos estos detalles.
 Eso supone que se hayan tenido que peinar, para cada día y cada área distinta, diferentes medios, entre los que se incluyen:
 
 
-Problema 4: el SERGAS ha cambiado al menos 4 veces de criterios en la presentación de información
-Hasta el 7 de abril: originalmente: el SERGAS solo contabilizaba datos en hospitales, pero NO contabilizaba datos de fallecidos en residencias.
-Desde el 8 de abril: el SERGAS pasa a añadir datos, acumulando de golpe todos los fallecimientos de residencias, por área sanitaria.
-Nota: para cada día hasta el 7 de abril, se han sumado datos de hospitales y residencias por día, tomados del propio SERGAS (vía medios), en lugar de volcar todos los datos de golpe el día 8.
-Desde el 28 de abril: el SERGAS añade al acumulado de los recuperados TODOS los casos que tenía, tanto de hospitales como en residencias/domicilios
-Hasta entonces, solo incluía altas hospitalarias, y añadía todos los demás casos que iban a domicilio, los pasaba a domiciliados (también en activos).
-El 7 de mayo, el SERGAS comunica que hay 7 casos de fallecidos que “retira” de los positivos porque los PCR no dieron positivo. Pero, en las cifras reales, esos datos no se retiran (sic).
-El 15 y 16 de mayo, los números totales de casos acumulados DESCIENDEN. La Xunta afirma que, “de acuerdo con las nuevas indicaciones del Ministerio de Sanidad”, el Sergas ha estado contando “episodios”, y no “casos”. Cada episodio es un análisis confirmado, pero puede haber varios “episodios” para una misma persona.
+**Problema 4**: el SERGAS ha cambiado al menos 4 veces de criterios en la presentación de información
+* Hasta el 7 de abril: originalmente: el SERGAS solo contabilizaba datos en hospitales, pero NO contabilizaba datos de fallecidos en residencias.
+* Desde el 8 de abril: el SERGAS pasa a añadir datos, acumulando de golpe todos los fallecimientos de residencias, por área sanitaria.
+    - Nota: para cada día hasta el 7 de abril, se han sumado datos de hospitales y residencias por día, tomados del propio SERGAS (vía medios), en lugar de volcar todos los datos de golpe el día 8.
+* Desde el 28 de abril: el SERGAS añade al acumulado de los recuperados TODOS los casos que tenía, tanto de hospitales como en residencias/domicilios
+* Hasta entonces, solo incluía altas hospitalarias, y añadía todos los demás casos que iban a domicilio, los pasaba a domiciliados (también en activos).
+* El 7 de mayo, el SERGAS comunica que hay 7 casos de fallecidos que “retira” de los positivos porque los PCR no dieron positivo. Pero, en las cifras reales, esos datos no se retiran (sic).
+* El 15 y 16 de mayo, los números totales de casos acumulados DESCIENDEN. La Xunta afirma que, “de acuerdo con las nuevas indicaciones del Ministerio de Sanidad”, el Sergas ha estado contando “episodios”, y no “casos”. Cada episodio es un análisis confirmado, pero puede haber varios “episodios” para una misma persona.
 
-Los datos de las versiones anteriores (ver debajo) fueron compilados:
-distintas fuentes de prensa (aunque había algunos huecos)
-El Sergas, cuyos datos eran obtenidos mediante scraping
-Y en algún caso (como el área sanitaria de Vigo), fueron aportados mediante datos abiertos por el Ayuntamiento de Vigo (pero, al no aportarse los mismos en el área de Pontevedra, no podían ser consolidados para la provincia).
+
 
 
 ## Madrid
