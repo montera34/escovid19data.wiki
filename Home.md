@@ -163,14 +163,17 @@ La información es ofrecida y compilada de dos formas:
         - PCR acumulados en toda Galicia
 
 Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
-Hospitalizados
-UCI
-Casos domiciliados (desde el 8 de abril)
-En algunos casos:
-Fallecidos en las últimas 24 horas
-Acumulado de fallecidos
-Acumulado de recuperados
-Pero las áreas del SERGAS no ofrece esta información de forma directa (solo medio a medio).
+* Hospitalizados
+* UCI
+Y, no en todos los casos:
+* Casos domiciliados (desde el 8 de abril)
+* Fallecidos en las últimas 24 horas
+* Acumulado de fallecidos
+* Acumulado de recuperados
+
+Pero las áreas del SERGAS no ofrecne esta información de forma directa, sino mediante partes y notas de prensa que luego es publicada por diferentes medios.
+
+Esta metodología genera varios problemas para la recopilación
 
 Problema 1: no todas las áreas ofrecen esa información regularmente. Por ejemplo:
 Provincia de Coruña: 
