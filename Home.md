@@ -172,7 +172,7 @@ Se publica una nota diaria, a las 12:00, en https://saladecomunicacion.sergas.ga
     - Fallecidos en las últimas 24 horas
     - PCR acumulados en toda Galicia
 
-2. ### Cada área del SERGAS comunica a medios periodísticos datos diferentes sobre:
+2. ** Cada área del SERGAS comunica a medios periodísticos** datos diferentes sobre:
 * Hospitalizados
 * UCI
 * Y, no en todos los casos:
