@@ -74,6 +74,8 @@ Con el último cambio metodológico de Sanidad (25/05/2020), los datos oficiales
 
 Los casos nuevos notificados por la Consejería de Sanidad del Gobierno de Canarias para el día 29/05/2020 son 5. Sin embargo, teniendo en cuenta los casos acumulados notificados por islas el día 28/05/2020 y el 29/05/2020, el total son 7 casos nuevos. 
 
+El día 11/06/2020 presenta un desajuste en el número acumulado de casos. Según se indica en nota de prensa, hay dos casos menos con respecto a los notificados el 10/06/2020 debido a que dos se registraron duplicados. Por ello, Tenerife tiene un valor negativo en la columna de casos nuevos. Hay que señalar que, a pesar de ello, el dato acumulado no decrece, pues los casos por islas suman 2.379 y no 2.377, que son de los que se informa desde el gabinete de prensa. Por otro lado, el total de recuperados notificados en la nota de este mismo día es 2.212 cuando, al sumarlos por islas, hay 2.122. Este descuadre afecta a los casos nuevos, pues en nota de prensa se informa de 95 y el resultado es de 96. 
+
 Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
