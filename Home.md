@@ -76,6 +76,8 @@ Los casos nuevos notificados por la Consejería de Sanidad del Gobierno de Canar
 
 El día 11/06/2020 presenta un desajuste en el número acumulado de casos. Según se indica en nota de prensa, hay dos casos menos con respecto a los notificados el 10/06/2020 debido a que dos se registraron duplicados. Por ello, Tenerife tiene un valor negativo en la columna de casos nuevos. Hay que señalar que, a pesar de ello, el dato acumulado no decrece, pues los casos por islas suman 2.379 y no 2.377, que son de los que se informa desde el gabinete de prensa. Por otro lado, el total de recuperados notificados en la nota de este mismo día es 2.212 cuando, al sumarlos por islas, hay 2.122. Este descuadre afecta a los casos nuevos, pues en nota de prensa se informa de 95 y el resultado es de 96. 
 
+Los días 10/07/2020 y 12/07/2020 registran valores negativos en la columna correspondiente a «new_cases» en Tenerife y Fuerteventura, respectivamente. Para el primer día señalado, el 10/07/2020, las islas acumulan un caso menos de los difundidos por la Consejería de Sanidad, pasando de los 1456 casos totales acumulados del 09/07/2020, a 1455 en el día siguiente. Esto se debe a un reajuste en un caso de Tenerife. Dos días más tarde, el 12/07/2020 hay otro reajuste, esta vez en Fuerteventura, con 6 casos menos de los reportados en días anteriores. 
+
 Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
