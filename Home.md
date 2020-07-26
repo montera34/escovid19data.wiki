@@ -11,6 +11,7 @@
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
   * [Madrid](#madrid)
+  * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
 
 
@@ -249,6 +250,15 @@ Así explica en el README del repositorio:
 
 > Los datos del fichero `madrid-historico.csv` tienen preferencia a los de `madrid-series.csv`.
 
+## Navarra
+
+Lo más actualizado recientemente (26.07.2020) son las notas de prensa de navarra.es. Si se usa la URL https://www.navarra.es/es/noticias/2020/07/15/ se pueden todas las notas de prensa de ese día, y en una de ellas estarán los datos que corresponden con los datos del día anterior. La noticia ([ejemplo del 2020.07.15](https://www.navarra.es/es/noticias/2020/07/15/el-monasterio-de-iranzu-primer-destino-de-kultur-este-verano)) contiene el número de casos PCR+ y fallecidos que son volcados a la [pestaña de la hoja de cálculo compartida "Navarra"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=901214182). Las notas de prensa e información puntual se difunde a tavés de la cuenta de Twitter [@salud_na](https://twitter.com/salud_na)
+
+Hay información no actualizada y descargable en:
+* [Resumen de información disponible (gobiernoabierto.navarra.es)](https://gobiernoabierto.navarra.es/es/coronavirus/impacto-situacion)
+* [Catálogo de Datos COVID-19 (gobiernoabierto.navarra.es)](https://gobiernoabierto.navarra.es/es/open-data/datos/lista-catalogo?combine=covid&tid=All&term_node_tid_depth=All&field_datos_od_formato_nid=All&field_clasif_nubetags_tid=All).
+
+Previamente al 19.07.2020 los datos eran recogidos de las mismas fuentes por [@danielegrasso](https://twitter.com/danielegrasso) [en este repositorio](https://gitlab.com/elpais/datos/-/blob/master/20_Covid-19/covid-provincias/data_uniprovs.csv) junto con otras comunidades autónomas uniproviniciales.
 
 ## País Vasco
 
