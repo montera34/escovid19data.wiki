@@ -78,6 +78,8 @@ El día 11/06/2020 presenta un desajuste en el número acumulado de casos. Segú
 
 Los días 10/07/2020 y 12/07/2020 registran valores negativos en la columna correspondiente a «new_cases» en Tenerife y Fuerteventura, respectivamente. Para el primer día señalado, el 10/07/2020, las islas acumulan un caso menos de los difundidos por la Consejería de Sanidad, pasando de los 1456 casos totales acumulados del 09/07/2020, a 1455 en el día siguiente. Esto se debe a un reajuste en un caso de Tenerife. Dos días más tarde, el 12/07/2020 hay otro reajuste, esta vez en Fuerteventura, con 6 casos menos de los reportados en días anteriores. 
 
+Durante los días 25/07/2020 y 26/07/2020 -fin de semana- el dashboard (https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6) no ofreció los datos actualizados a las 14.00 horas. En su lugar fueron recogidos los de la posterior actualización, la de las 20.00 horas.
+
 Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
