@@ -11,6 +11,7 @@
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
   * [Madrid](#madrid)
+  * [Murcia](#murcia)
   * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
 
