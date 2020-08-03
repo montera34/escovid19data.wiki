@@ -41,6 +41,11 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 
 Datos de prevalencia en hospitales en Aragón. https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx
 
+## Asturias
+
+Datos se recogen de esta página https://app.transparenciaendatos.es/v/#!/5eb4344e16b9fc465933d217
+Como no parece posible exportar la tabla de abajo del todo de la página en CSV automáticamente (no hay una URL disponible) las decargamos a mano para procesarla.
+
 ## Canarias
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
@@ -104,8 +109,10 @@ El porcentaje total de sanitarios contagiados sobre el total de casos acumulados
 La Consejería de Sanidad, adaptándose al nuevo protocolo del Ministerio de Sanidad, comenzó a informar sobre el número de casos sospechosos el día 12/05/2020. Este índice no es acumulativo y corresponde a los casos sospechosos rastreados por los procesionales del CSC hasta las 20.00 horas del día anterior. Según establece el protocolo de Sanidad, estas personas serán estudiadas con PCR en las siguientes 24 horas, convirtiéndose en casos positivos o negativos en un período de entre 24 y 72 horas, tiempo que lleva la realización de pruebas, el traslado, tratamiento microbiológico y notificación de las mismas. 
 
 ¿Qué es un caso sospechoso? El protocolo del Ministerio establece que se considerará caso sospechoso a «cualquier persona con cuadro clínico de infección respiratoria aguda de aparición súbita de cualquier gravedad que cursa, entre otros, con fiebre, tos o sensación de falta de aire.» Otros síntomas atípicos como la pérdida de gusto, la pérdida de olfato, diarreas, dolores musculares, etc. también se valorarán bajo criterio clínico como posible caso sospechoso.
+# Cantabria
 
-
+De la web https://www.scsalud.es/coronavirus download CSV at the bottom descargamos el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv 
+No se actualiza en fun de semana.
 
 ## Cataluña
 
