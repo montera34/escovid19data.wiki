@@ -89,6 +89,10 @@ Los días 10/07/2020 y 12/07/2020 registran valores negativos en la columna corr
 
 Durante los días 25/07/2020 y 26/07/2020 -fin de semana- el dashboard (https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6) no ofreció los datos actualizados a las 14.00 horas. En su lugar fueron recogidos los de la posterior actualización, la de las 20.00 horas.
 
+El 01/08/2020 no hubo en todo el día una actualización en el dashboard que presenta los datos de la autonomía. Desde el día 02/08/2020 -incluido- en adelante, las tres actualizaciones diarias del portal desaparecen, quedando únicamente la de las 05.00h. Por lo tanto, no se pueden recopilar las cifras que presentaban a las 14.00h, como venía haciéndose, ni las de las 20.00h. 
+
+El día 03/08/2020 se produjo un nuevo contagio en La Gomera que, sin embargo, todavía no ha sido añadido al dashboard que muestra el recuento oficial, según informó la Consejería de Sanidad de Canarias. En este proyecto sí que ha sido contabilizado, quedando así un acumulado de 9 casos y 1 activo desde el 03/08/2020. Asimismo, desde el digital Telde Actualidad informan de la existencia de dos casos pendientes de asignación. Se puede consultar la noticia en el siguiente enlace: https://www.teldeactualidad.com/noticia/canarias/2020/08/03/2789.html
+
 Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
@@ -114,7 +118,7 @@ La Consejería de Sanidad, adaptándose al nuevo protocolo del Ministerio de San
 # Cantabria
 
 De la web https://www.scsalud.es/coronavirus download CSV at the bottom descargamos el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv 
-No se actualiza en fun de semana.
+No se actualiza en fin de semana.
 
 ## Cataluña
 
