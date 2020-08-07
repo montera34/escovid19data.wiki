@@ -89,7 +89,7 @@ Los días 10/07/2020 y 12/07/2020 registran valores negativos en la columna corr
 
 Durante los días 25/07/2020 y 26/07/2020 -fin de semana- el dashboard (https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6) no ofreció los datos actualizados a las 14.00 horas. En su lugar fueron recogidos los de la posterior actualización, la de las 20.00 horas.
 
-El 01/08/2020 no hubo en todo el día una actualización en el dashboard que presenta los datos de la autonomía. Desde el día 02/08/2020 -incluido- en adelante, las tres actualizaciones diarias del portal desaparecen, quedando únicamente la de las 05.00h. Por lo tanto, no se pueden recopilar las cifras que presentaban a las 14.00h, como venía haciéndose, ni las de las 20.00h. 
+El 01/08/2020 no hubo en todo el día una actualización en el dashboard que presenta los datos de la autonomía. Desde el día 02/08/2020 -incluido- hasta el 06/08/2020, las tres actualizaciones diarias del portal desaparecieron, quedando únicamente la de las 05.00h. Por lo tanto, no se pudieron recopilar las cifras que presentaban siempre a las 14.00h. El 07/08/2020 recuperaron la actualización de las 14.00h.
 
 El día 03/08/2020 se produjo un nuevo contagio en La Gomera que, sin embargo, no fue añadido al dashboard que muestra el recuento oficial, según informó la Consejería de Sanidad de Canarias. En este proyecto sí que ha sido contabilizado, quedando así un acumulado de 9 casos y 1 activo desde el 03/08/2020. Además, desde el digital «Telde Actualidad» informan de la existencia de dos casos pendientes de asignación en este mismo día. Se puede consultar la noticia en el siguiente enlace: https://www.teldeactualidad.com/noticia/canarias/2020/08/03/2789.html
 
