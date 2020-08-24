@@ -247,15 +247,25 @@ Fuente de datos (2020.04.28): Gobierno de Castilla-La Mancha 73%, RTVE 27%.
 
 ## Comunidad Valenciana
 
+**Actualmente**: Se utilizan las notas de prensa publicadas por la Generalitat Valenciana: [ejemplo de nota de prensa de 8.04.2020](https://www.gva.es/va/inicio/area_de_prensa/not_detalle_area_prensa?id=853677). Los datos se vuelcan en la pestaña común ["VAL" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0) por provincia.
+
 Hemos añadido hasta ahora los datos de las provincias de la Comunidad Valenciana, transcribiendo los valores que se publican en [las notas de prensa que publica a diario la Consejería de Salud](https://www.gva.es/es/inicio/area_de_prensa/ap_notas_prensa?zona=21&idioma=ES&tipoContenido=26&busquedadescripcion=Coronavirus|covid19|covid-19&busquedacategoria=0&busquedaorganismo=3.07&busquedafechaini=&busquedafechafin=&botonBuscar=Buscar).
 
 A mediados de mayo de 2020 han cambiado la manera de dar las cifras de CASOS DETECTADOS. Antes el total de casos detectados por cada provincia incluía PCR y test rápido. Ahora sólo incluye los PCR. Y luego dan el total regional incluyendo test rápidos
 
+Fuente de datos (2020.04.28): Generalitat Valenciana 87%, RTVE 13%
+
 ## Extremadura
+
+**Actualmente**: Se utilizan las notas de prensa publicadas por la Junta de Extremdura: [ejemplo de nota de prensa de 8.04.2020](http://www.juntaex.es/comunicacion/noticia?idPub=30056#.Xo29JnJS-Cg). Los datos se vuelcan en la pestaña ["EXT" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1346731584) por provincia, previo cálculo, pues en las notas de prensa aparecen por áreas de Salud.
+
+Fuente de datos (2020.04.28): Junta de Extremadura 81%, Prensa 10%, Falta Fuente 9%
 
 **¿Qué pasa con Extremadura entre el 27 y el 28 de abril?** Hay un salto en los confirmados que indica que algo falla. La razón es que la Junta de Extremadura estuvo dando cifras de casos confirmados por PCR y test hasta que hace unos días decidió publicar sólo PCR. En la base de datos del ISCIII están las dos cifras, pero como no viene por provincias no hemos podido ajustar la serie.
 
 ## Galicia
+
+**Actualmente**: El Área Sanitaria de Ourense, Verín e O Barco de Valdeorras ofrece datos de todas las áreas de Galicia, [que recopila @lipido en un repositorio] (https://github.com/lipido/galicia-covid19) desde el 2020.06.04.
 
 La información está dividida en siete áreas, que conceden fundamentalmente con:
 * Provincia de A Coruña:
@@ -271,6 +281,16 @@ La información está dividida en siete áreas, que conceden fundamentalmente co
     - Área sanitaria de Vigo
 
 Nota adicional: de hecho, algunos municipios de la provincia de Pontevedra pertenecen al área sanitaria de Santiago.
+
+
+
+**Histórico**:
+* Provincia de Ourense: todos los datos históricos están recogidos en el mismo repositorio citado, https://github.com/lipido/galicia-covid19
+* Provincias de A Coruña, Lugo y Pontevedra, **hasta 2020.06.03**: los datos de casos activos por área sanitaria proceden de las notas de prensa publicadas directamente por el SERGAS (en muchos casos, recopilados por Galiciancovid19). Todos los demás datos provienen de partes y comunicaciones transmitidas por cada área del SERGAS a diferentes medios. Estos medios publican los datos en forma de noticias, que han sido recopiladas y analizadas manualmente.
+
+Fuente de datos:
+* Desde 2020.06.04: Área Sanitaria de Ourense, Verín e O Barco de Valdeorras
+* Hasta 2020.06.03: galiciancovid19.info (33,4%), galiciapress.es (12,0%), Área Sanitaria de Ourense, Verín e O Barco de Valdeorras (10,3%), lavozdegalicia.es (9,1%), SERGAS (7,8%), laopinioncoruna.es (4,8%), elprogreso.es (3,5%), farodevigo.es (2,9%), 20minutos.es (2,3%), vigoe.es (1,8%), diariodeferrol.com (1,3%), lavanguardia.com (1,2%), europapress.es (1,2%), cope.es (1,1%), elidealgallego.com (0,9%), diariodepontevedra.es (0,8%), metropolitano.gal (0,8%), galiciaartabradigital.com (0,7%), diariodearousa.com (0,7%), atlantico.net (0,7%), elcorreogallego.es (0,5%), laregion.es (0,4%), elespanol.com (0,4%), vigoalminuto.com (0,4%), cadenaser.com (0,2%), redaccionmedica.com (0,1%), gcdiario.com (0,1%), moncloa.com (0,1%), abc.es (0,1%), telemarinas.com (0,1%) 
 
 ### Información obtenida a partir del 4 de junio
 
