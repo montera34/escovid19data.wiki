@@ -33,15 +33,42 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 
 ## Andalucía
 
+**Actualmente**: 
+Se utiliza [la serie histórica de casos acumulados](https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/operaciones/consulta/anual/38228?CodOper=b3_2314&codConsulta=38228) que publica la Junta de Andalucía. La volcamos manualmente en nuestra hoja de cálculo en la pestaña "[andalucía](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1472471361)" y descargamos directamente desde ahí.
+
+2020.08 Para los hospitalizados @congosto [ha desarrollado un script de Python](https://github.com/montera34/escovid19data/blob/master/analysis/descarga_andalucia.py) para conseguir los hospitalizados y de cuidados intensivos a partir de los datos originales que publica la junta de Andalucía. Están disponibles en https://github.com/montera34/escovid19data/raw/master/data/original/andalucia-hospitalizados.csv
+
+
+**Pasado**: Para los primeros días se usaron los datos que ofrecía RTVE en la [visualización hecha con Flourish](https://public.flourish.studio/visualisation/1451263/). Más tarde se usaron las notas de prensa de la Junta de Andalucía ([ver ejemplo](https://www.juntadeandalucia.es/organismos/saludyfamilias/actualidad/noticias/detalle/233232.html) del 13.03.2020).
+
+Fuente de datos (2020.04.28): Junta de Andalucía 100%.
+
 2020.05.07. Informa @congosto: En la web de estadística de la Junta de Andalucía (https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/informe/anual?CodOper=b3_2314&idNode=42348) se ha cambiado el formato. Hay tres cambios: 
 
 1. Los confirmados pasan a ser confirmados PCR. 
 1. Se añade una columna de confirmados totales y confirmados < 14 días. 
 1. Por eso han interrumpido la serie temporal y han escondido el enlace.
 
+2020.07.24. Hasta el 27 de julio de 2020 se actualizaba manualmente la [pestaña Andalucía](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1472471361) de la hoja de cálculo común.
+
+Pasó a usarse este CSV (https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/stpivot/stpivot/Print?cube=e31f8668-049c-4c17-a879-e097e9b3dfc8&type=3&foto=si&ejecutaDesde=&codConsulta=38228&consTipoVisua=JP) que alguardamos en (data/original/spain/andalucia/andalucia-instituto-estadistica-cartografia.csv) queda da casos los casos acumulados por PCR, hospitalizados (acumulados), fallecidos y curados.
+
+
 ## Aragón 
 
-Datos de prevalencia en hospitales en Aragón. https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx
+**Actualmente**: 
+**Casos PCR+*** Para los casos Se utilizan las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["aragon" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
+
+**Hospitalizados**: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón (https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
+
+**Pasado**: 
+Lo datos se vuelcan en la pestaña común ["provincias" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0). hasta el 24 de agosto de 2020. 
+
+Para los primeros días se usaron los datos que ofrecía RTVE en la [visualización hecha con Flourish](https://public.flourish.studio/visualisation/1451263/) y algunos periódicos.
+
+Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y RTVE 8%, Prensa 5%.
+
+Otros: 
 
 ## Asturias
 
