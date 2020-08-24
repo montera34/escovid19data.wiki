@@ -40,7 +40,7 @@ A la vista de [este gráfico que explora los datos de la variable `hospitalized`
 ## Andalucía
 
 **Actualmente**: 
-Se utiliza [la serie histórica de casos acumulados](https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/operaciones/consulta/anual/38228?CodOper=b3_2314&codConsulta=38228) que publica la Junta de Andalucía. La volcamos manualmente en nuestra hoja de cálculo en la pestaña "[andalucía](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1472471361)" y descargamos directamente desde ahí.
+Se utiliza [la serie histórica de casos acumulados](https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/operaciones/consulta/anual/38228?CodOper=b3_2314&codConsulta=38228) que publica la Junta de Andalucía. La volcamos manualmente en nuestra hoja de cálculo en la pestaña "[AND](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1472471361)" y descargamos directamente desde ahí.
 
 2020.08 Para los hospitalizados @congosto [ha desarrollado un script de Python](https://github.com/montera34/escovid19data/blob/master/analysis/descarga_andalucia.py) para conseguir los hospitalizados y de cuidados intensivos a partir de los datos originales que publica la junta de Andalucía. Están disponibles en https://github.com/montera34/escovid19data/raw/master/data/original/andalucia-hospitalizados.csv
 
@@ -63,7 +63,7 @@ Pasó a usarse este CSV (https://www.juntadeandalucia.es/institutodeestadisticay
 ## Aragón 
 
 **Actualmente**: 
-**Casos PCR+*** Para los casos Se utilizan las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["aragon" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
+**Casos PCR+*** Para los casos Se utilizan las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["ARA" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
 
 **Hospitalizados**: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón (https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
 
@@ -81,13 +81,13 @@ Como no parece posible exportar la tabla de abajo del todo de la página en CSV 
 
 ## Baleares
 
-Los datos se regogen en [la pestaña "Baleares"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+Los datos se regogen en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
 
 ## Canarias
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
 
-**Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["canarais" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
+**Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["CANA-islas" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
 
 Fuente de datos (2020.04.28): Gobierno de Canarias 100%.
 
@@ -241,7 +241,7 @@ Los valores totales por provincia de altas y fallecimientos son iguales en ambos
 
 ### Castilla-La Mancha
 
-**Actualmente**: Se utilizan las notas de prensa publicadas por el Castilla-La Mancha: [ejemplo de nota de prensa de 28.04.2020](https://www.castillalamancha.es/actualidad/notasdeprensa/contin%C3%BAa-la-tendencia-de-m%C3%A1s-altas-epidemiol%C3%B3gicas-y-menos-hospitalizados-en-castilla-la-mancha-en). Lo datos se vuelcan en la pestaña ["cyl" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=697710180) por provincia.
+**Actualmente**: Se utilizan las notas de prensa publicadas por el Castilla-La Mancha: [ejemplo de nota de prensa de 28.04.2020](https://www.castillalamancha.es/actualidad/notasdeprensa/contin%C3%BAa-la-tendencia-de-m%C3%A1s-altas-epidemiol%C3%B3gicas-y-menos-hospitalizados-en-castilla-la-mancha-en). Lo datos se vuelcan en la pestaña ["CLM" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=697710180) por provincia.
 
 Fuente de datos (2020.04.28): Gobierno de Castilla-La Mancha 73%, RTVE 27%.
 
@@ -398,7 +398,7 @@ El acumulado de fallecidos varía dependiendo de la fuente. En las actualizacion
 
 ## Navarra
 
-Lo más actualizado recientemente (26.07.2020) son las notas de prensa de navarra.es. Si se usa la URL https://www.navarra.es/es/noticias/2020/07/15/ se pueden todas las notas de prensa de ese día, y en una de ellas estarán los datos que corresponden con los datos del día anterior. La noticia ([ejemplo del 2020.07.15](https://www.navarra.es/es/noticias/2020/07/15/el-monasterio-de-iranzu-primer-destino-de-kultur-este-verano)) contiene el número de casos PCR+ y fallecidos que son volcados a la [pestaña de la hoja de cálculo compartida "Navarra"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=901214182). Las notas de prensa e información puntual se difunde a tavés de la cuenta de Twitter [@salud_na](https://twitter.com/salud_na)
+Lo más actualizado recientemente (26.07.2020) son las notas de prensa de navarra.es. Si se usa la URL https://www.navarra.es/es/noticias/2020/07/15/ se pueden todas las notas de prensa de ese día, y en una de ellas estarán los datos que corresponden con los datos del día anterior. La noticia ([ejemplo del 2020.07.15](https://www.navarra.es/es/noticias/2020/07/15/el-monasterio-de-iranzu-primer-destino-de-kultur-este-verano)) contiene el número de casos PCR+ y fallecidos que son volcados a la [pestaña de la hoja de cálculo compartida "NAV"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=901214182). Las notas de prensa e información puntual se difunde a tavés de la cuenta de Twitter [@salud_na](https://twitter.com/salud_na)
 
 Hay información no actualizada y descargable en:
 * [Resumen de información disponible (gobiernoabierto.navarra.es)](https://gobiernoabierto.navarra.es/es/coronavirus/impacto-situacion)
@@ -410,13 +410,23 @@ Previamente al 19.07.2020 los datos eran recogidos de las mismas fuentes por [@d
 
 Los datos actuales (desde mediadods de mayo) vienen de dos fuentes:
 
- * Irekia: las notas de prensa indican los PCR+ en cada provincia
+ * Irekia: las notas de prensa indican los PCR+ en cada provincia y de los no residentes 
  * Open Data Euskadi: para el total de PCR+ acumulado y hospitalizados https://opendata.euskadi.eus/catalogo
 /-/evolucion-del-coronavirus-covid-19-en-euskadi/
 
 Le hemos dedicado una página especial a gráficos por hospital lab.montera34.com/covid19/euskadi.html
 
+**Actualmente**: se recopila de las notas de prensa publiadas en Irekia, la página de datos abiertos del Gobierno Vasco: [ejemplo de nota de prensa de 29.04.2020](https://www.irekia.euskadi.eus/es/news/61544-actualizacion-datos-covid-euskadig). Los datos se vuelcan en la pestaña ["EUS" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1241486000) por provincia. De forma automatizada se capturan y procesan los datos de hospitalización y UCI de [Open Data Euskadi](https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/).
 
+Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, Irekia 2%
+
+## Ceuta
+
+Tienen su propia pestaña [CEU en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1496762111).
+
+## Melilla
+
+Tienen su propia pestaña [MEL en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1763340357).
 
 ## Uniprovinciales
 
