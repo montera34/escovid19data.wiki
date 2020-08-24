@@ -22,7 +22,7 @@
 
 # Hospitalizados
 
-**Actualmente** Todas las CCAA menos Canarias
+**Actualmente** Tenmos los datos de prevalencia de todas las CCAA menos Canarias y La Rioja de hospitalizados en planta y UCI. Faltan los UCI de Cantabria, además. No todas las series están completas.
 
 **Pasado**
 La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así porque la fuente de las comunidades autónomas uniproviniciales, y alguna otra comunidad, fue en su momento la del [ISCIII](https://covid19.isciii.es/) que mezclaba ambos valores. En el caso de Madrid y Galicia, por ejemplo ha pasado de ser datos acumulados, a ser datos del día, a volver a ser datos acumulados.
@@ -163,6 +163,42 @@ No se actualiza en fin de semana.
 
 ## Cataluña
 
+
+**Actualmente**: 
+
+* para los **casos** se usan los datos de [Transparencia de Catalunya](https://analisi.transparenciacatalunya.cat/Salut/Registre-de-test-de-COVID-19-realitzats-a-Cataluny/jj6z-iyrp/data). Puedes ver el resultado en [este CSV](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/output/spain/catalunya-cases-evolution-by-province.csv).
+
+* hospitalizados y fallecidos: se descarga de la web https://analisi.transparenciacatalunya.cat/es/Salut/Dades-di-ries-de-COVID-19-per-rees-de-gesti-assist/dmzh-fz47 (a su vez de https://dadescovid.cat/descarregues?drop_es_residencia=1) el [archivo CSV](https://analisi.transparenciacatalunya.cat/api/views/dmzh-fz47/rows.csv?accessType=DOWNLOAD&bom=true&format=true&delimiter=%3B&sorting=true) y se guarda en [/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv).
+
+La informacion de coorespondencia de AGA con provincias es de [este PDF](http://www.aceba.cat/files/doc386/aga-arees-gestio-assistencial.pdf) que hemos pasado a [CSV aquí](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/aga-provincias-catalunya.csv).
+
+Fuente de datos (2020.05.05):  Transparencia de Catalunya 100% 
+
+**Anteriormente**: 
+* para los **fallecidos** se ha volcado manualmente el contenido del [dashboard de Salut de la Generalitat](https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9) en la [pestaña cat_ de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=841105696) que está disponible en [este CSV](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/powerbi.csv). Se actualiza cada dos o tres días.
+La pega es que los datos de fallecimientos, al ser por región sanitaria no coinciden del todo con los límites geográficos de las provincia (ver siguiente tabla):
+
+| PUEBLO /ZONA           | COMARCA REAL      | PROVÍNCIA REAL | RS ASIGNADA       | PROVINCIA RS |
+|------------------------|-------------------|----------------|-------------------|--------------|
+| Tora I Biosca          | Segarra           | Lleida         | Catalunya Central | Barcelona    |
+| Vacarisses I Rellinars | Valles Occidental | Barcelona      | Catalunya Central | Barcelona    |
+| Espinelves             | Osona             | Girona         | Catalunya Central | Barcelona    |
+| Maresme Nord           | Maresme           | Barcelona      | Girona            | Girona       |
+| Viladrau               | Osona             | Girona         | Catalunya Central | Barcelona    |
+| Zona Baixa Segarra     | Anoia             | Barcelona      | Camp De Tarragona | Tarragona    |
+| Cunit                  | Baix Penedes      | Tarragona      | Barcelona Sud     | Barcelona    |
+| Gósol                  | Berguedà          | Lleida         | Catalunya Central | Barcelona    |
+| Solsonés               | Solsonés          | Lleida         | Catalunya Central | Barcelona    |
+
+Este sistema ha dejado de funcionar ya que el dashboard de Salut de la Generalitat ha dejado de diferenciar entre sospechosos y positivos y se ha pasado a recopilar de los PDF diarios.
+
+Fuente de datos (2020.05.05):  Salut de Catalunya 100% 
+
+* para otros datos como hospitalizados o cuidados intensivos hay una mezcla de fuentes periodísticas para Girona, Lleida y Tarragona. Falta indicar fuente para un 13%.
+
+Los datos de casos y fallecidos para la provincia de Barcelona se calculaban en base al total de Cataluña (de Minsiterio de Sanidad- Datadista) y restando los datos de las otras tres provincias. Para Girona se usaba [este repositorio](https://github.com/nachotronic/covid19/blob/master/casos_girona.csv) mantenido por [@nachotronic](https://twitter.com/nachotronic). Para Lleida el gráfico publicado en [esta noticia de segre.com](https://www.segre.com/es/noticias/lleida/2020/03/24/lleida_suma_morts_positius_coronavirus_sol_dia_102336_1092.html). Para Tarragona múltiples fuentes periodísticas. Barcelona se calculaba restando al total de la comunidad autónoma los datos de las otras tres provincias catalanas.
+
+
 Los valores de fallecidos diarios se obtienen del powerBi siguiente, al menos hasta el 14.05.2020: https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9
 
 Por otro lado, el canal de comunicación de Salut: https://canalsalut.gencat.cat/ca/salut-a-z/c/coronavirus-2019-ncov/ emite Notas de Prensa diarias con el valor total acumulado de casos y fallecidos (positivos y sospechosos de forma separada). Se puede usar para contrastar datos (comparar los totales).
@@ -179,7 +215,22 @@ Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de pr
 
 ## Castilla y León
 
-Hemos estado incluyendo los datos manualmente, desde la página de [datos abiertos de la Junta de Castilla y León](https://analisis.datosabiertos.jcyl.es/pages/coronavirus/). Para automatizar la tarea se pueden descargar los datos en formato CSV:
+**Actualmente*
+
+Descargamos estos tres archivos automáticamente:
+* Situación epidemiológica https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_a.csv
+* Hospitalizados https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_b.csv
+* Pruebbas https://analisis.datosabiertos.jcyl.es/explore/dataset/pruebas-realizados-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_pruebas-realizados-coronavirus.csv
+y se integran en la base de datos.
+
+** Pasado**
+Fuente de datos (2020.04.28): Junta de Castilla y León: 87%, RTVE 13%.
+
+Se copia pegan datos de [la página de datos abiertos](https://analisis.datosabiertos.jcyl.es/pages/coronavirus/) de la Junta de Castilla y León en la pestaña común ["provincias" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0) por provincia.
+
+Hemos estado incluyendo los datos manualmente, desde la página de [datos abiertos de la Junta de Castilla y León](https://analisis.datosabiertos.jcyl.es/pages/coronavirus/). 
+
+Para automatizar la tarea se pueden descargar los datos en formato CSV:
  * conjunto de datos de casos confirmados, nuevos casos, altas y fallecimientos. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
  * conjunto de datos de hospitalizados, altas y fallecimientos por hospitales. [CSV](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B) | [JSON](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=json&timezone=Europe/Madrid&lang=en)
 
