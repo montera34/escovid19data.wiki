@@ -68,12 +68,10 @@ Para los primeros días se usaron los datos que ofrecía RTVE en la [visualizaci
 
 Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y RTVE 8%, Prensa 5%.
 
-Otros: 
-
 ## Asturias
 
 Datos se recogen de esta página https://app.transparenciaendatos.es/v/#!/5eb4344e16b9fc465933d217
-Como no parece posible exportar la tabla de abajo del todo de la página en CSV automáticamente (no hay una URL disponible) las decargamos a mano para procesarla.
+Como no parece posible exportar la tabla de abajo del todo de la página en CSV automáticamente (no hay una URL disponible) las decargamos a mano para procesarla. Como solamente se actualiza una vez a la semana se cogen los datos de diferentes fuentes como la cuenta de Twitter del Gobierno del Principado de Asturias o https://coronavirus.asturias.es/ y se rellena [la pestaña Asturias](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=726334067) de la hoja de cálculo común.
 
 ## Canarias
 
