@@ -20,9 +20,12 @@
   * [Uniprovinciales](#uniprovinciales)
 
 
-## Hospitalizados
+# Hospitalizados
 
-La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así porque la fuente de las comunidades autónomas uniproviniciales, y alguna otra comunidad, es la del [ISCIII](https://covid19.isciii.es/) que mezcla ambos valores. En el caso de Madrid y Galicia, por ejemplo ha pasado de ser datos acumulados, a ser datos del día, a volver a ser datos acumulados.
+**Actualmente** Todas las CCAA menos Canarias
+
+**Pasado**
+La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así porque la fuente de las comunidades autónomas uniproviniciales, y alguna otra comunidad, fue en su momento la del [ISCIII](https://covid19.isciii.es/) que mezclaba ambos valores. En el caso de Madrid y Galicia, por ejemplo ha pasado de ser datos acumulados, a ser datos del día, a volver a ser datos acumulados.
 
 A la vista de [este gráfico que explora los datos de la variable `hospitalized`](https://code.montera34.com:4443/numeroteca/covid19/-/raw/master/img/spain/provincias/20200430/covid19_hospitalizados-provincia-log_ccaa.png) se aprecia que los datos son: 
 
@@ -82,6 +85,10 @@ Los datos se regogen en [la pestaña "Baleares"](https://docs.google.com/spreads
 ## Canarias
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
+
+**Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["canarais" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
+
+Fuente de datos (2020.04.28): Gobierno de Canarias 100%.
 
 ### Especificaciones de los datos por islas:
 
