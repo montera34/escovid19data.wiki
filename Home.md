@@ -9,6 +9,7 @@
   * [Canarias](#canarias)
   * [Cantabria](#cantabria)
   * [Castilla y León](#castilla-y-león)
+  * [Castilla - La Mancha](#castilla-la-mancha)
   * [Cataluña](#cataluña)
   * [Comunidad Valenciana](#comunidad-valenciana)
   * [Extremadura](#extremadura)
@@ -237,6 +238,12 @@ Para automatizar la tarea se pueden descargar los datos en formato CSV:
 Del segundo conjunto de datos se pueden sacar los datos de hospitalizaciones diarias en planta y en UCI. Los datos vienen desagregados por hospital, así que hay que sumar los hospitales de cada provincia (en los casos de Burgos, León y Valladolid) para obtener el total por provincia.
 
 Los valores totales por provincia de altas y fallecimientos son iguales en ambos conjuntos de datos, aunque en el segundo se dan desagregados por hospital con lo que es más rápido sacarlos del primero.
+
+### Castilla-La Mancha
+
+**Actualmente**: Se utilizan las notas de prensa publicadas por el Castilla-La Mancha: [ejemplo de nota de prensa de 28.04.2020](https://www.castillalamancha.es/actualidad/notasdeprensa/contin%C3%BAa-la-tendencia-de-m%C3%A1s-altas-epidemiol%C3%B3gicas-y-menos-hospitalizados-en-castilla-la-mancha-en). Lo datos se vuelcan en la pestaña ["cyl" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=697710180) por provincia.
+
+Fuente de datos (2020.04.28): Gobierno de Castilla-La Mancha 73%, RTVE 27%.
 
 ## Comunidad Valenciana
 
