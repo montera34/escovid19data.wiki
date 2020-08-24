@@ -5,6 +5,7 @@
   * [Andalucía](#andalucía)
   * [Aragón](#aragón)
   * [Asturias](#asturias)
+  * [Baleares](#baleares)
   * [Canarias](#canarias)
   * [Cantabria](#cantabria)
   * [Castilla y León](#castilla-y-león)
@@ -16,6 +17,7 @@
   * [Murcia](#murcia)
   * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
+  * [Uniprovinciales](#uniprovinciales)
 
 
 ## Hospitalizados
@@ -73,11 +75,15 @@ Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y
 Datos se recogen de esta página https://app.transparenciaendatos.es/v/#!/5eb4344e16b9fc465933d217
 Como no parece posible exportar la tabla de abajo del todo de la página en CSV automáticamente (no hay una URL disponible) las decargamos a mano para procesarla. Como solamente se actualiza una vez a la semana se cogen los datos de diferentes fuentes como la cuenta de Twitter del Gobierno del Principado de Asturias o https://coronavirus.asturias.es/ y se rellena [la pestaña Asturias](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=726334067) de la hoja de cálculo común.
 
+## Baleares
+
+Los datos se regogen en [la pestaña "Baleares"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+
 ## Canarias
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
 
-Especificaciones de los datos por islas: 
+### Especificaciones de los datos por islas:
 
 Fuente: Consejería de Sanidad del Gobierno de Canarias. Los datos son proporcionados diariamente a través de las notas de prensa disponibles en la web del Gobierno de Canarias. En ellas ofrecen las cifras de la estadística oficial que se envía al Ministerio de Sanidad.
 Adicionalmente, y salvo alguna excepción, cada día hay un informe de seguimiento epidemiológico con datos meramente informativos y no oficiales, pues la hora del cierre estadístico es diferente a la de la estadística oficial. La información de estos informes es más completa, pero nunca ha sido utilizada para evitar mezclar sus cifras con las cifras sanitarias oficiales de las notas de prensa. * Debido al descuadre que queda explicado más adelante, desde el día 25/05/2020 en adelante se están utilizando los datos procedentes del mapa disponible en el siguiente enlace: https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6. Aquí, actualizan los datos tres veces al día —a las 05.00 horas, a las 14.00 horas y a las 20.00 horas— pero en el proyecto se recogen los correspondientes a las 14.00 horas y según la declaración del caso. En dicha actualización, los casos, fallecimientos y recuperados por islas coinciden con los totales de la estadística oficial de las notas de prensa. En el dashboard mencionado se especificaban, por un lado, los datos según la declaración del caso y por otro, según el área de residencia, algo que quedó suprimido el día 22/08/2020. Según explica el Servicio Canario de Salud, los datos según la fecha de la declaración del caso coincidían con la fecha de diagnóstico, sin embargo, debido al incremento de rastreos se ha incrementado distancia temporal entre la fecha de declaración y la fecha de diagnóstico, por lo que a partir del 22 de agosto de 2020 únicamente se reflejan los casos por fecha de diagnóstico. Este cambio propició un reajuste de los datos de fallecidos en Tenerife y Gran Canaria y también de los casos acumulados en Tenerife.
@@ -118,11 +124,11 @@ El 01/08/2020 no hubo en todo el día una actualización en el dashboard que pre
 
 El día 03/08/2020 se produjo un nuevo contagio en La Gomera que, sin embargo, no fue añadido al dashboard que muestra el recuento oficial, según informó la Consejería de Sanidad de Canarias. En este proyecto sí que ha sido contabilizado, quedando así un acumulado de 9 casos y 1 activo desde el 03/08/2020. Además, desde el digital «Telde Actualidad» informan de la existencia de dos casos pendientes de asignación en este mismo día. Se puede consultar la noticia en el siguiente enlace: https://www.teldeactualidad.com/noticia/canarias/2020/08/03/2789.html
 
-Especificaciones de los datos a nivel autonómico:
+### Especificaciones de los datos a nivel autonómico:
 
 Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
 
-Aclaraciones y descuadres:
+### Aclaraciones y descuadres:
 
 La columna titulada «Total pruebas PCR/Ac» contiene el dato acumulado total de test PCR y de anticuerpos que se han realizado. El día 24/04/2020 el Gobierno de  Canarias comenzó a darlo con periodicidad diaria en las notas de prensa. 
 
@@ -134,15 +140,18 @@ Los datos de la columna «PCR+» proceden de la serie del Centro Nacional de Epi
 
 Los datos de la columna de «sanitarios infectados» provienen de las notas de prensa que publican en la web del Gobierno de Canarias. Comenzaron a ofrecer la cifra el 26/03/2020 y son datos acumulados.A partir del 28/05/2020 dejaron de informar al respecto. 
 
-
 El porcentaje total de sanitarios contagiados sobre el total de casos acumulados es un cálculo que se ha realizado a partir de los datos oficiales recabados.
 
 La Consejería de Sanidad, adaptándose al nuevo protocolo del Ministerio de Sanidad, comenzó a informar sobre el número de casos sospechosos el día 12/05/2020. Este índice no es acumulativo y corresponde a los casos sospechosos rastreados por los procesionales del CSC hasta las 20.00 horas del día anterior. Según establece el protocolo de Sanidad, estas personas serán estudiadas con PCR en las siguientes 24 horas, convirtiéndose en casos positivos o negativos en un período de entre 24 y 72 horas, tiempo que lleva la realización de pruebas, el traslado, tratamiento microbiológico y notificación de las mismas. 
 
 ¿Qué es un caso sospechoso? El protocolo del Ministerio establece que se considerará caso sospechoso a «cualquier persona con cuadro clínico de infección respiratoria aguda de aparición súbita de cualquier gravedad que cursa, entre otros, con fiebre, tos o sensación de falta de aire.» Otros síntomas atípicos como la pérdida de gusto, la pérdida de olfato, diarreas, dolores musculares, etc. también se valorarán bajo criterio clínico como posible caso sospechoso.
-# Cantabria
 
-De la web https://www.scsalud.es/coronavirus download CSV at the bottom descargamos el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv 
+## Cantabria
+
+De la web https://www.scsalud.es/coronavirus descargamos descargamos el CSV del final de la página el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv a mano por que nos da el error "Peer certificate cannot be authenticated with given CA certificate" al intentar descargarlo desde R.
+
+No tenemos datos de UCI.
+
 No se actualiza en fin de semana.
 
 ## Cataluña
@@ -324,4 +333,16 @@ Le hemos dedicado una página especial a gráficos por hospital lab.montera34.co
 
 
 
+## Uniprovinciales
+
+Comunidades uniprovinciales: Asturias, Baleares, Cantabria, Madrid, Murcia, Navara y La Rioja (Ceuta y Melilla)
+
+**Actualmente**: Ver información en la wiki sobre cada provincia. Si no está actualizada cada línea (una línea corresponde a los datos de una provincia en un determinado día) indica la fuente o fuentes del dato original.
+
+**Pasado**: 
+* Desde el 21 de mayo de 2020, que el ISCIII ha dejado de publicar, se usan los datos publicados por las comunidades autónomas que recopila Daniele Grasso [eneste repositorio](https://gitlab.com/elpais/datos/-/blob/master/20_Covid-19/covid-provincias/data_uniprovs.csv). Se dejó de usar esta fuente el 20 de julio de 2020.
+* Se tomaba la serie histórica del Instituto de Salud Carlos III (https://covid19.isciii.es/resources/serie_historica_acumulados.csv) hasta que dejóde publicarse el 20 de mayo de 2020. 
+* Se usan para algunas comunidades autónomas los datos de fallecidos previos al 8 de marzo de 2020 [Datadista](https://github.com/datadista/datasets/tree/master/COVID%2019)
+
+Se usaba al principio los datos de RTVE, luego se sustituyó por los datos de los PDF del Ministerio de Sanidad que recopila Datadista.
 
