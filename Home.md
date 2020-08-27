@@ -406,7 +406,7 @@ Hay información no actualizada y descargable en:
 
 Previamente al 19.07.2020 los datos eran recogidos de las mismas fuentes por [@danielegrasso](https://twitter.com/danielegrasso) [en este repositorio](https://gitlab.com/elpais/datos/-/blob/master/20_Covid-19/covid-provincias/data_uniprovs.csv) junto con otras comunidades autónomas uniproviniciales.
 
-En la nota de prensa diaria ([ejemplo de 2020.07.27])(https://www.navarra.es/es/noticias/2020/08/27/navarra-registra-78-casos-confirmados-por-covid-19-y-otros-175-positivos-del-cribado-especial-en-una-empresa-de-tudela) se indica el número de hospitalizados como suma de los hospitalizados en planta + hospitalizados domiciliarios + UCI. En la columna `hospitalized` de la hoja excel de datos se incluyen solo los hospitalizados en planta.
+En la nota de prensa diaria, (ejemplo de 2020.07.27)[https://www.navarra.es/es/noticias/2020/08/27/navarra-registra-78-casos-confirmados-por-covid-19-y-otros-175-positivos-del-cribado-especial-en-una-empresa-de-tudela] se indica el número de hospitalizados como suma de los hospitalizados en planta + hospitalizados domiciliarios + UCI. En la columna `hospitalized` de la hoja excel de datos se incluyen solo los hospitalizados en planta.
 
 ## País Vasco
 
