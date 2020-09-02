@@ -134,7 +134,10 @@ El día 03/08/2020 se produjo un nuevo contagio en La Gomera que, sin embargo, n
 
 ### Especificaciones de los datos a nivel autonómico:
 
-Fuente: Todos los datos proceden de las notas de prensas diarias que publica el Gobierno de Canarias. Los informes diarios del Ministerio de Sanidad y las series del CNE se han utilizado para comprobar si el número de casos acumulados, fallecidos, recuperados, hospitalizados y personas en UCI coincidían con los proporcionados en las notas de prensa.
+Fuente de todos los datos exceptuando los referentes a las hospitalizaciones: Hasta el día 25/05/2020, los datos procedían de las notas de prensas diarias que publicaba el Gobierno de Canarias. A partir de la fecha indicada, se comenzaron a extraer del dashboard del siguiente enlace: https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6.
+
+La fuente de la serie de hospitalizaciones, personas en UCI y el total es esta: https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/6c18fb18eae64df2a5ecca8c4bd846c3. En la columna «hospitalizados» no se incluye a las personas ingresadas en UCI, para los que hay una columna específica. En ambos casos, y tal y como se indica en la fuente, el Servicio Canario de Salud del Gobierno de Canarias contabiliza de manera conjunta los casos confirmados por coronavirus y los sospechosos pendientes de confirmación.
+
 
 ### Aclaraciones y descuadres:
 
