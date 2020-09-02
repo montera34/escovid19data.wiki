@@ -267,7 +267,7 @@ Fuente de datos (2020.04.28): Junta de Extremadura 81%, Prensa 10%, Falta Fuente
 
 **Actualmente**: El Área Sanitaria de Ourense, Verín e O Barco de Valdeorras ofrece datos de todas las áreas de Galicia, [que recopila @lipido en un repositorio] (https://github.com/lipido/galicia-covid19) desde el 2020.06.04.
 
-La información está dividida en siete áreas, que conceden fundamentalmente con:
+La información está dividida en siete áreas, que coinciden fundamentalmente con:
 * Provincia de A Coruña:
     - Área sanitaria de Coruña y Cee
     - Área sanitaria de Santiago y Barbanza
@@ -307,7 +307,7 @@ Posteriormente, se acumulan, para cada provincia, los datos de todas las áreas 
 * Total de pruebas PCR hechas hasta la fecha en el Área Sanitaria.
 
 Y además, se compilan datos históricos por provincia de:
-* Casos acumulados
+* Casos acumulados (tanto PCR+, como anticuerpos, sin distinción)
 * Altas acumuladas
 * Fallecidos acumulados
 
