@@ -8,10 +8,8 @@ Visitado el 10 de septiembre de 2020
 
 ## Estudios científicos
 Banco de España: \
-Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. 2022 \
+**Eduardo Gutiérrez y Enrique Moral-Benito** (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles \
 https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf \
-Autores: Eduardo Gutiérrez y Enrique Moral-Benito
-
 ## Artículos, noticias y reportajes sobre escovid19data
 
 **Tania Alonso Cascallana** (2020) "Así son y así trabajan los voluntarios que ordenan los números de la pandemia" en *noboot*\
