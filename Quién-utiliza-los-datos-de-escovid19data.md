@@ -8,11 +8,7 @@ Visitado el 10 de septiembre de 2020
 
 ## Estudios científicos
 
-Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles   HTML
-Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. 2022 Los resultados sugieren que aquellos municipios más afectados por el cesede las actividades no esenciales habrían sufrido mayores pérdidas de empleo, pero, a lavez, habrían experimentado una propagación menos virulenta de la pandemia durante elmes de abril.
-Autores: Eduardo Gutiérrez y Enrique Moral-Benito
-Tipo: Publicaciones seriadas | Documentos Similares
-Inicio Publicaciones Publicaciones seriadas Documentos Ocasionales|Inicio Canal RSS|Inicio
+
 
 ## Artículos, noticias y reportajes sobre escovid19data
 
