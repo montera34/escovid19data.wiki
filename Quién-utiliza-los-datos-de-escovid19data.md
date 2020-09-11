@@ -11,7 +11,6 @@ Banco de España: \
 Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. 2022 Los resultados sugieren que aquellos municipios más afectados por el cesede las actividades no esenciales habrían sufrido mayores pérdidas de empleo, pero, a lavez, habrían experimentado una propagación menos virulenta de la pandemia durante elmes de abril.\
 https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf \
 Autores: Eduardo Gutiérrez y Enrique Moral-Benito
-Tipo: Publicaciones seriadas | Documentos Similares
 
 ## Artículos, noticias y reportajes sobre escovid19data
 
