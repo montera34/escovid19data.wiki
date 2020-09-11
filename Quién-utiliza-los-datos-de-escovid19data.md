@@ -7,8 +7,7 @@ https://www.espanje.nl/eu-kleurcode-lidstaten/ \
 Visitado el 10 de septiembre de 2020
 
 ## Estudios científicos
-Banco de España: \
-**Eduardo Gutiérrez y Enrique Moral-Benito** (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles \
+**Eduardo Gutiérrez y Enrique Moral-Benito** Banco de España (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. \
 https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf \
 ## Artículos, noticias y reportajes sobre escovid19data
 
