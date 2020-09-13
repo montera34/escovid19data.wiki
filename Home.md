@@ -429,6 +429,8 @@ Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, 
 ## Ceuta
 
 Tienen su propia pestaña [CEU en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1496762111).
+Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La tabla tiene el siguiente formato:
+![](https://twitter.com/Ingesa_Ceuta/status/1304728343384862720/photo/1)
 
 ## Melilla
 
