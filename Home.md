@@ -431,11 +431,11 @@ Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, 
 Tienen su propia pestaña [CEU en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1496762111).
 Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La asignación de datos a la tabla es la siguiente:
 * Positivos acumulados de Covid-19 en Ceuta->`cases_acumulated`
-* Positivos por PCR->`cases_Acumulated_PCR
+* Positivos por PCR->`cases_Acumulated_PCR`
 * Positivos por test rápido-> not_used
 * Números de casos activos de COVID-19->`activos`
 * Nuevos positivos hoy-> `new_cases`
-* Casos activos en domicilio->
+* Casos activos en domicilio-> not_used
 * Nuevos curados hoy-> not_used
 * Personas en planta-> not_used
 * En el hospital hoy en día->`hospitalized`
