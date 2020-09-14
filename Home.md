@@ -438,10 +438,10 @@ Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta).
 * Casos activos en domicilio-> not_used
 * Nuevos curados hoy-> not_used
 * Personas en planta-> not_used
-* En el hospital hoy en día->`hospitalized`
-* Personas en urgencias-> not_used
+* En el hospital hoy en día-> Este número menos UCI a `hospitalized`
+* Personas en urgencias-> not_used 
 * Personas en la UCI del HUCE-> `intensive_care`
-* Fallecidos acumulados->`decesased`
+* Fallecidos acumulados->`deceased`
 * Total de curados->`recovered`
 
 Tal como se menciona la fecha en la publicación de twitter se entiende que son datos epidemiológicos del día de publicación.
@@ -449,6 +449,21 @@ Tal como se menciona la fecha en la publicación de twitter se entiende que son 
 ## Melilla
 
 Tienen su propia pestaña [MEL en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1763340357).
+Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Melilla?s=20). Publican una tabla de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La correspondencia de datos entre la tabla y la excel es la siguiente:
+* Nuevos positivos hoy->`PCR`
+* Positivos acumulados(diagnóstico PCR)->`cases_acumulated`
+* En el hospital en el día de hoy-> `hospitalized`
+* En UCI en el día de hoy->`intensive_care`
+* Fallecidos en el día de hoy->not_used
+* Fallecidos acumulados desde el inicio:`deceased`
+* Nuevos curados en el día de hoy-> not_used
+* Curados acumulados desde el inicio-> `recovered`
+* Personas que tienen COVID-19 activo en el día de hoy-> `activos`
+* Pruebas diagnóstico PCR-> not_used
+* Test rápidos-> not_used
+
+En el mensaje se menciona que los datos son del día anterior hasta las 24:00, luego se etiquetan bajo el día anterior.
+
 
 ## Uniprovinciales
 
