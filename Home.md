@@ -23,7 +23,7 @@
 
 # Hospitalizados
 
-**Actualmente** Tenmos los datos de prevalencia de todas las CCAA menos Canarias y La Rioja de hospitalizados en planta y UCI. Faltan los UCI de Cantabria, además. No todas las series están completas.
+**Actualmente** Tenemos los datos de prevalencia de todas las CCAA de las últimas semanas. No todas las series están completas. En algunos casos para las fechas anteriores a mayo hay en la variable 'hospitalized' datos de hospitalizados acumulados.
 
 **Pasado**
 La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así porque la fuente de las comunidades autónomas uniproviniciales, y alguna otra comunidad, fue en su momento la del [ISCIII](https://covid19.isciii.es/) que mezclaba ambos valores. En el caso de Madrid y Galicia, por ejemplo ha pasado de ser datos acumulados, a ser datos del día, a volver a ser datos acumulados.
