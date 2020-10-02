@@ -20,6 +20,7 @@
   * [Murcia](#murcia)
   * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
+  * [La Rioja](#la-rioja)
   * [Uniprovinciales](#uniprovinciales)
 
 
@@ -94,13 +95,23 @@ Por último, existe una página que recopila datos históricos, muestra gráfico
 
 ## Baleares
 
-(actualizado a 2020-10-02)
+Existe un directorio de notas de prensa (ordenadas por novedad, las más recientes primero) en [http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19](http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19)
 
-Los datos se recogen en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+(Desde el 2020-09-12)
 
-No obstante, el 12 de septiembre cambiaron el formato de las notas de prensa, dejando de dar el número de casos activos, para ofrecer en su lugar el número de "personas atendidas por el Servicio de Salud". Este dato era también ofrecido en las notas anteriores, pero no se incluía en la pestaña porque no quedaba claro a qué se refería y, literalmente, las notas de prensa señalaban: "Entre estos casos se incluye a personas con la infección superada." Este dato es el que ahora muestran las notas de prensa, lo que impediría seguir con el histórico de activos usando esta fuente.
+El 12 de septiembre cambiaron el formato de las notas de prensa, con ejemplos como [http://www.caib.es/pidip2front/jsp/adjunto?codi=2489030&idioma=es](http://www.caib.es/pidip2front/jsp/adjunto?codi=2489030&idioma=es), en formato PDF (y también, mediante gráficos).
+
+Se siguen recogiendo manualmente en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779)
+
+En este nuevo formato, dejaron de dar el número de casos activos, para ofrecer en su lugar el número de "personas atendidas por el Servicio de Salud". Este dato era también ofrecido en las notas anteriores, pero no se incluía en la pestaña porque no quedaba claro a qué se refería: literalmente, las notas de prensa señalaban: "Entre estos casos se incluye a personas con la infección superada." Este dato es el que ahora muestran las notas de prensa, lo que impediría seguir con el histórico de activos usando esta fuente.
 
 Pero, se ha encontrado el número de casos activos en un dashboard, [https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4](https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4), que incluye los demás datos, pero que es actualizado a veces con retraso, y que no permite acceder a los datos históricos ni remite a una fuente abierta. Se toman manualmente estos activos, cuando es posible.
+
+(Hasta el 2020-09-11)
+
+Los datos se ofrecen a diario mediante notas de prensa, accesibles en el directorio de notas de prensa (ordenadas por novedad, las más recientes primero) en [http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19](http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19)
+Se extraen manualmente, recogiéndose en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+
 
 
 
@@ -449,6 +460,32 @@ Le hemos dedicado una página especial a gráficos por hospital lab.montera34.co
 **Actualmente**: se recopila de las notas de prensa publiadas en Irekia, la página de datos abiertos del Gobierno Vasco: [ejemplo de nota de prensa de 29.04.2020](https://www.irekia.euskadi.eus/es/news/61544-actualizacion-datos-covid-euskadig). Los datos se vuelcan en la pestaña ["EUS" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1241486000) por provincia. De forma automatizada se capturan y procesan los datos de hospitalización y UCI de [Open Data Euskadi](https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/).
 
 Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, Irekia 2%
+
+
+## La Rioja
+
+_(A partir del 2020-08-11)_
+
+Los datos completos se encuentran en las crónicas publicadas en el periódico La Rioja.com. El proceso consiste en:
+
+* Buscar en Google por "larioja.com coronavirus", con fecha de publicación en el día que corresponda.
+* Hallar la crónica de los datos para ese día
+* Y extraer manualmente, los datos para rellenar la pestaña ["RIO" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1586363928)
+
+Estos datos se contrastan, en los casos en los que se dispone de información oficial (ver a continuación) con la información directa de la sección sobre "Coronavirus" del Gobierno de La Rioja.
+
+_(A partir del 2020-08-03) _
+
+La publicación de datos empieza a sufrir retrasos, y deja de ser publicada el 2020-08-18 (aunque siguen publicándose algunos datos sueltos). Por ello, se pasa a tomar datos de la sección sobre "Coronavirus" del portal de Actualidad del Gobierno de La Rioja [https://actualidad.larioja.org/coronavirus/datos](https://actualidad.larioja.org/coronavirus/datos) .
+
+No obstante, los únicos datos publicados diariamente son los datos acumulados de "Confirmados", "Fallecidos", "Hospitalizados" y "Personas en UCI", sin desglose diario.
+
+Sí se publican algunos de estos datos diarios, pero de forma semanal, mediante gráficos en Datawrapper, que permiten su extracción manual.
+
+_(Hasta el 2020-08-02)_
+
+Los datos se recogían de la sección Dato abierto del Gobierno de La Rioja ([https://web.larioja.org/dato-abierto/datoabierto?filtros={%22tags%22%3A[%22Covid-19%22]}#listado](https://web.larioja.org/dato-abierto/datoabierto?filtros={%22tags%22%3A[%22Covid-19%22]}#listado)
+
 
 ## Ceuta
 
