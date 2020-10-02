@@ -11,7 +11,7 @@
   * [Castilla y León](#castilla-y-león)
   * [Castilla - La Mancha](#castilla-la-mancha)
   * [Cataluña](#cataluña)
-  * [Ceuta] (#ceuta)
+  * [Ceuta](#ceuta)
   * [Comunidad Valenciana](#comunidad-valenciana)
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
