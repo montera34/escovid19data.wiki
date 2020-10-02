@@ -462,7 +462,7 @@ Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, 
 
 ## La Rioja
 
-_(A partir del 2020-08-11)_
+**Actualmente** (A partir del 2020-08-11)
 
 Los datos completos se encuentran en las crónicas publicadas en el periódico La Rioja.com. El proceso consiste en:
 
@@ -472,7 +472,7 @@ Los datos completos se encuentran en las crónicas publicadas en el periódico L
 
 Estos datos se contrastan, en los casos en los que se dispone de información oficial (ver a continuación) con la información directa de la sección sobre "Coronavirus" del Gobierno de La Rioja.
 
-_(A partir del 2020-08-03) _
+**(A partir del 2020-08-03)**
 
 La publicación de datos empieza a sufrir retrasos, y deja de ser publicada el 2020-08-18 (aunque siguen publicándose algunos datos sueltos). Por ello, se pasa a tomar datos de la sección sobre "Coronavirus" del portal de Actualidad del Gobierno de La Rioja [https://actualidad.larioja.org/coronavirus/datos](https://actualidad.larioja.org/coronavirus/datos) .
 
@@ -480,7 +480,7 @@ No obstante, los únicos datos publicados diariamente son los datos acumulados d
 
 Sí se publican algunos de estos datos diarios, pero de forma semanal, mediante gráficos en Datawrapper, que permiten su extracción manual.
 
-_(Hasta el 2020-08-02)_
+**(Hasta el 2020-08-02)**
 
 Los datos se recogían de la sección Dato abierto del Gobierno de La Rioja ([https://web.larioja.org/dato-abierto/datoabierto?filtros={%22tags%22%3A[%22Covid-19%22]}#listado](https://web.larioja.org/dato-abierto/datoabierto?filtros={%22tags%22%3A[%22Covid-19%22]}#listado)
 
