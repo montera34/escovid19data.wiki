@@ -11,10 +11,12 @@
   * [Castilla y León](#castilla-y-león)
   * [Castilla - La Mancha](#castilla-la-mancha)
   * [Cataluña](#cataluña)
+  * [Ceuta] (#ceuta)
   * [Comunidad Valenciana](#comunidad-valenciana)
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
   * [Madrid](#madrid)
+  * [Melilla] (#melilla)
   * [Murcia](#murcia)
   * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
@@ -237,6 +239,7 @@ El PowerBi ha sufrido varias modificaciones durante el mes de Mayo:
 
 Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de prensa. El incremento diario se supone que es en la fecha del último día (sin consolidación de datos).
 
+
 ## Castilla y León
 
 **Actualmente*
@@ -267,6 +270,12 @@ Los valores totales por provincia de altas y fallecimientos son iguales en ambos
 **Actualmente**: Se utilizan las notas de prensa publicadas por el Castilla-La Mancha: [ejemplo de nota de prensa de 28.04.2020](https://www.castillalamancha.es/actualidad/notasdeprensa/contin%C3%BAa-la-tendencia-de-m%C3%A1s-altas-epidemiol%C3%B3gicas-y-menos-hospitalizados-en-castilla-la-mancha-en). Lo datos se vuelcan en la pestaña ["CLM" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=697710180) por provincia.
 
 Fuente de datos (2020.04.28): Gobierno de Castilla-La Mancha 73%, RTVE 27%.
+
+
+## Ceuta
+
+Los datos se recogen manualmente del Twitter de la sede de INGESA en Ceuta, [https://twitter.com/ingesa_ceuta](https://twitter.com/ingesa_ceuta). Suelen publicar al menos dos notas diarias, casi todos los días de la semana. La información se publica en un gráfico, por lo que se recoge a mano en la pestaña ["CLM" de la hoja de cálculo común]
+
 
 ## Comunidad Valenciana
 
@@ -384,8 +393,6 @@ Eso supone que se hayan tenido que peinar, para cada día y cada área distinta,
 * El 15 y 16 de mayo, los números totales de casos acumulados DESCIENDEN. La Xunta afirma que, “de acuerdo con las nuevas indicaciones del Ministerio de Sanidad”, el Sergas ha estado contando “episodios”, y no “casos”. Cada episodio es un análisis confirmado, pero puede haber varios “episodios” para una misma persona.
 
 
-
-
 ## Madrid
 
 Hay un repositorio que mantiene [@alfonsotwr](https://mobile.twitter.com/alfonsotwr) con datos de Madrid https://github.com/alfonsotwr/snippets/blob/master/covidia-cam/madrid-series.csv Alimentamos la base de datos con los hospitalizados y UCI de prevalencia.
@@ -405,6 +412,13 @@ Así explica en el README del repositorio:
 > Las columnas `CASOS_PCR`, `Hospitalizados`, `UCI` y `Fallecidos` del fichero `madrid-historico.csv` corresponden a las series actualizadas por el Instituto de Salud Carlos III (ISCIII) en las series publicadas el 21 de mayo de 2020.
 
 > Los datos del fichero `madrid-historico.csv` tienen preferencia a los de `madrid-series.csv`.
+
+
+## Melilla
+
+Los datos se recogen manualmente del Twitter de la sede de INGESA en Ceuta, [https://twitter.com/ingesa_ceuta](https://twitter.com/ingesa_ceuta). Suelen publicar al menos dos notas diarias, casi todos los días de la semana.
+
+
 
 ## Murcia
 
