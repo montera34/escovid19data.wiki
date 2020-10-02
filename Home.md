@@ -96,7 +96,7 @@ Por último, existe una página que recopila datos históricos, muestra gráfico
 
 (actualizado a 2020-10-02)
 
-Los datos se regogen en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+Los datos se recogen en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
 
 No obstante, el 12 de septiembre cambiaron el formato de las notas de prensa, dejando de dar el número de casos activos, para ofrecer en su lugar el número de "personas atendidas por el Servicio de Salud". Este dato era también ofrecido en las notas anteriores, pero no se incluía en la pestaña porque no quedaba claro a qué se refería y, literalmente, las notas de prensa señalaban: "Entre estos casos se incluye a personas con la infección superada." Este dato es el que ahora muestran las notas de prensa, lo que impediría seguir con el histórico de activos usando esta fuente.
 
