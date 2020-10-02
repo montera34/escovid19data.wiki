@@ -79,8 +79,6 @@ Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y
 
 ## Asturias
 
-(actualizado a 2020-10-02)
-
 Los datos son publicados a diario a través de la cuenta de Twitter del Gobierno de Asturias, [https://twitter.com/GobAsturias](https://twitter.com/GobAsturias), en forma de imagen. Se publican cada día, pero indicando claramente que son datos recogidos el día anterior.
 
 Además, aparecen en la página https://coronavirus.asturias.es/inicio . Aquí, se muestran los mismos datos, pero NO se indica que son del día anterior sino que solo se indica la fecha de publicación. Se están a la tabla con **fecha del día anterior**.
@@ -97,7 +95,7 @@ Por último, existe una página que recopila datos históricos, muestra gráfico
 
 Existe un directorio de notas de prensa (ordenadas por novedad, las más recientes primero) en [http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19](http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19)
 
-(Desde el 2020-09-12)
+****Actualmente****: desde el 2020-09-12
 
 El 12 de septiembre cambiaron el formato de las notas de prensa, con ejemplos como [http://www.caib.es/pidip2front/jsp/adjunto?codi=2489030&idioma=es](http://www.caib.es/pidip2front/jsp/adjunto?codi=2489030&idioma=es), en formato PDF (y también, mediante gráficos).
 
@@ -107,7 +105,7 @@ En este nuevo formato, dejaron de dar el número de casos activos, para ofrecer 
 
 Pero, se ha encontrado el número de casos activos en un dashboard, [https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4](https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4), que incluye los demás datos, pero que es actualizado a veces con retraso, y que no permite acceder a los datos históricos ni remite a una fuente abierta. Se toman manualmente estos activos, cuando es posible.
 
-(Hasta el 2020-09-11)
+**(Hasta el 2020-09-11)**
 
 Los datos se ofrecen a diario mediante notas de prensa, accesibles en el directorio de notas de prensa (ordenadas por novedad, las más recientes primero) en [http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19](http://www.caib.es/pidip2front/jsp/es/ficha_emergencia/informaciones-covid-19)
 Se extraen manualmente, recogiéndose en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
