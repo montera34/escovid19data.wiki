@@ -16,7 +16,7 @@
   * [Extremadura](#extremadura)
   * [Galicia](#galicia)
   * [Madrid](#madrid)
-  * [Melilla] (#melilla)
+  * [Melilla](#melilla)
   * [Murcia](#murcia)
   * [Navarra](#navarra)
   * [País Vasco](#país-vasco)
@@ -272,10 +272,6 @@ Los valores totales por provincia de altas y fallecimientos son iguales en ambos
 Fuente de datos (2020.04.28): Gobierno de Castilla-La Mancha 73%, RTVE 27%.
 
 
-## Ceuta
-
-Los datos se recogen manualmente del Twitter de la sede de INGESA en Ceuta, [https://twitter.com/ingesa_ceuta](https://twitter.com/ingesa_ceuta). Suelen publicar al menos dos notas diarias, casi todos los días de la semana. La información se publica en un gráfico, por lo que se recoge a mano en la pestaña ["CLM" de la hoja de cálculo común]
-
 
 ## Comunidad Valenciana
 
@@ -414,11 +410,6 @@ Así explica en el README del repositorio:
 > Los datos del fichero `madrid-historico.csv` tienen preferencia a los de `madrid-series.csv`.
 
 
-## Melilla
-
-Los datos se recogen manualmente del Twitter de la sede de INGESA en Ceuta, [https://twitter.com/ingesa_ceuta](https://twitter.com/ingesa_ceuta). Suelen publicar al menos dos notas diarias, casi todos los días de la semana.
-
-
 
 ## Murcia
 
@@ -462,7 +453,7 @@ Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, 
 ## Ceuta
 
 Tienen su propia pestaña [CEU en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1496762111).
-Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La correspondencia de datos entre la tabla y la excel es la siguiente:
+Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla en forma gráfica, de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La correspondencia de datos entre la tabla y la excel es la siguiente:
 * Positivos acumulados de Covid-19 en Ceuta->`cases_acumulated`
 * Positivos por PCR->`cases_Acumulated_PCR`
 * Positivos por test rápido-> not_used
