@@ -30,7 +30,7 @@ La variable `hospitalized` mezcla valores acumulados y diarios. Esto es así por
 
 A la vista de [este gráfico que explora los datos de la variable `hospitalized`](https://code.montera34.com:4443/numeroteca/covid19/-/raw/master/img/spain/provincias/20200430/covid19_hospitalizados-provincia-log_ccaa.png) se aprecia que los datos son: 
 
-- Acumulados para: Aragón, Andalucía, Astudias, Baleares, Cantabria, Ceuta?, Melilla?, Murcia, Navarra, La Rioja.
+- Acumulados para: Aragón, Andalucía, Asturias, Baleares, Cantabria, Ceuta?, Melilla?, Murcia, Navarra, La Rioja.
 - De prevalencia para : Castilla-La Mancha, Castilla y León, C. Valenciana, Extremadura, País Vasco. 
 - Mezcla acumulados-prevalencia para: Madrid.
 - Sin datos: Canarias. Cataluña. Galicia.
@@ -76,12 +76,31 @@ Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y
 
 ## Asturias
 
-Datos se recogen de esta página https://app.transparenciaendatos.es/v/#!/5eb4344e16b9fc465933d217
-Como no parece posible exportar la tabla de abajo del todo de la página en CSV automáticamente (no hay una URL disponible) las decargamos a mano para procesarla. Como solamente se actualiza una vez a la semana se cogen los datos de diferentes fuentes como la cuenta de Twitter del Gobierno del Principado de Asturias o https://coronavirus.asturias.es/ y se rellena [la pestaña Asturias](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=726334067) de la hoja de cálculo común.
+(actualizado a 2020-10-02)
+
+Los datos son publicados a diario a través de la cuenta de Twitter del Gobierno de Asturias, en forma de imagen. Se publican cada día, pero indicando claramente que son datos recogidos el día anterior.
+
+Además, aparecen en la página https://coronavirus.asturias.es/inicio . Aquí, se muestran los mismos datos, pero NO se indica que son del día anterior sino que solo se indica la fecha de publicación. Se están a la tabla con **fecha del día anterior**.
+
+Por lo tanto, los datos se introducen **manualmente** en la pestaña "AST" del documento en Google Drive.
+
+Por último, existe una página que recopila datos históricos, muestra gráficos y permite descargarse un CSV histórico, en https://app.transparenciaendatos.es/v/#!/5eb4344e16b9fc465933d217 . Sin embargo, no utilizamos esta opción porque:
+
+1. No permite descargar ese CSV automáticamente: solo haciendo clic en un botón correspondiente, por lo que resulta difícil de automatizar.
+1. En el histórico, no se incluyen datos que sí se muestran en las otras fuentes: casos activos, fallecidos y recuperados.
+
 
 ## Baleares
 
+(actualizado a 2020-10-02)
+
 Los datos se regogen en [la pestaña "BAL"](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=2018496779) de la hoja de cálculo común de notas de prensa como [esta](http://www.caib.es/pidip2front/jsp/es/ficha-convocatoria/strongspan-stylecolor1c697dcovid-19nbspspanla-consejeriacutea-de-salud-y-consumo-informa-que-en-las-islas-baleares-hay-1741-casos-activos-de-sars-cov-2strong).
+
+No obstante, el 12 de septiembre cambiaron el formato de las notas de prensa, dejando de dar el número de casos activos, para ofrecer en su lugar el número de "personas atendidas por el Servicio de Salud". Este dato era también ofrecido en las notas anteriores, pero no se incluía en la pestaña porque no quedaba claro a qué se refería y, literalmente, "incluía personas que habían sido 
+
+Se ha encontrado el número de casos activos en un dashboard, [https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4](https://covid19ib.maps.arcgis.com/apps/opsdashboard/index.html#/c1cde29b86bd431287fd4225bb4193a4), que incluye los demás datos, pero que es actualizado a veces con retraso, y que no permite acceder a los datos históricos ni remite a una fuente abierta.
+
+
 
 ## Canarias
 
