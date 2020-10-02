@@ -78,7 +78,7 @@ Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y
 
 (actualizado a 2020-10-02)
 
-Los datos son publicados a diario a través de la cuenta de Twitter del Gobierno de Asturias, en forma de imagen. Se publican cada día, pero indicando claramente que son datos recogidos el día anterior.
+Los datos son publicados a diario a través de la cuenta de Twitter del Gobierno de Asturias, [https://twitter.com/GobAsturias](https://twitter.com/GobAsturias), en forma de imagen. Se publican cada día, pero indicando claramente que son datos recogidos el día anterior.
 
 Además, aparecen en la página https://coronavirus.asturias.es/inicio . Aquí, se muestran los mismos datos, pero NO se indica que son del día anterior sino que solo se indica la fecha de publicación. Se están a la tabla con **fecha del día anterior**.
 
