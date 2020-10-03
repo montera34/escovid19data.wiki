@@ -71,7 +71,7 @@ _Casos PCR+_: Para los casos se utilizan los datos del portal de transparencia d
 
 _Acumulados de hospitalizados, en UCI, PCR+, fallecidos y altas epidemiológicas_: se utilizan los resumenes diarios de situación COVID-19 para profesionales. Solo se cuelgan los días laborables en [https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon](https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon) 
 
-__Hospitalizados prevalentes__: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón [https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx](https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
+_Hospitalizados prevalentes_: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón [https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx](https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
 
 
 **Pasado**: 
