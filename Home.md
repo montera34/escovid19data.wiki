@@ -65,13 +65,21 @@ Pasó a usarse este CSV (https://www.juntadeandalucia.es/institutodeestadisticay
 
 ## Aragón 
 
-**Actualmente**: 
-**Casos PCR+*** Para los casos Se utilizan las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["ARA" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
+**Actualmente**
 
-**Hospitalizados**: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón (https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
+_Casos PCR+_: Para los casos se utilizan los datos del portal de transparencia del Gobierno de Aragón, [https://transparencia.aragon.es/COVID19](https://transparencia.aragon.es/COVID19). Los datos se vuelcan en la pestaña [ARA de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669).
+
+_Acumulados de hospitalizados, en UCI, PCR+, fallecidos y altas epidemiológicas_: se utilizan los resumenes diarios de situación COVID-19 para profesionales. Solo se cuelgan los días laborables en [https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon](https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon) 
+
+__Hospitalizados prevalentes__: Se usa la hoja de cálculo de datos de prevalencia por hospitales en Aragón [https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx](https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
+
 
 **Pasado**: 
-Lo datos se vuelcan en la pestaña común ["provincias" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0). hasta el 24 de agosto de 2020. 
+Los datos se volcaban en la pestaña común ["provincias" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0). hasta el 24 de agosto de 2020.   
+
+_Casos PCR+_ Para los casos se utilizaban las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["ARA" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
+
+_Hospitalizados_: Se usaba la hoja de cálculo de datos de prevalencia por hospitales en Aragón (https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
 
 Para los primeros días se usaron los datos que ofrecía RTVE en la [visualización hecha con Flourish](https://public.flourish.studio/visualisation/1451263/) y algunos periódicos.
 
