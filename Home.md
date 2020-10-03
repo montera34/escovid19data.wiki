@@ -75,6 +75,7 @@ _Hospitalizados prevalentes_: Se usa la hoja de cálculo de datos de prevalencia
 
 
 **Pasado**: 
+
 Los datos se volcaban en la pestaña común ["provincias" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=0). hasta el 24 de agosto de 2020.   
 
 _Casos PCR+_ Para los casos se utilizaban las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["ARA" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
