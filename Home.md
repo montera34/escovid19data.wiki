@@ -65,7 +65,7 @@ Pasó a usarse este CSV (https://www.juntadeandalucia.es/institutodeestadisticay
 
 ## Aragón 
 
-**Actualmente**
+**Actualmente:**
 
 _Casos PCR+_: Para los casos se utilizan los datos del portal de transparencia del Gobierno de Aragón, [https://transparencia.aragon.es/COVID19](https://transparencia.aragon.es/COVID19). Los datos se vuelcan en la pestaña [ARA de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669).
 
