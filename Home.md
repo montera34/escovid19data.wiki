@@ -80,8 +80,6 @@ Los datos se volcaban en la pestaña común ["provincias" de la hoja de cálculo
 
 _Casos PCR+_ Para los casos se utilizaban las notas de prensa publicadas en Aragonhoy.net (Gobierno de Aragón): [ejemplo de nota de prensa de 28.04.2020](http://www.aragonhoy.net/index.php/mod.noticias/mem.detalle/area.1379/id.259392). Lo datos se vuelcan en la pestaña ["ARA" de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669). 
 
-_Hospitalizados_: Se usaba la hoja de cálculo de datos de prevalencia por hospitales en Aragón (https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx).
-
 Para los primeros días se usaron los datos que ofrecía RTVE en la [visualización hecha con Flourish](https://public.flourish.studio/visualisation/1451263/) y algunos periódicos.
 
 Fuente de datos (2020.04.28): Gobierno de Aragón 66%, RTVE 21%, G. de Aragón y RTVE 8%, Prensa 5%.
