@@ -198,10 +198,7 @@ La Consejería de Sanidad, adaptándose al nuevo protocolo del Ministerio de San
 ## Cantabria
 
 De la web https://www.scsalud.es/coronavirus descargamos descargamos el CSV del final de la página el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv a mano por que nos da el error "Peer certificate cannot be authenticated with given CA certificate" al intentar descargarlo desde R.
-
-No tenemos datos de UCI.
-
-No se actualiza en fin de semana.
+El archivo descagado diariamente se guarda en https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/cantabria/COVID19_historico.csv
 
 ## Cataluña
 
