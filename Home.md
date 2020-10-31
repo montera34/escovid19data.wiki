@@ -426,13 +426,15 @@ Así explica en el README del repositorio:
 ## Murcia
 
 **Actualmente**
-[El Portal Sanitario de la Región de Murcia] fue actualizado y contiene información a nivel municipal; no obstante, los datos diarios a nivel regional son más completos en el [portal de Twitter del Gobierno de la Comunidad] que en los informes diarios que hay en PDF en el Portal. Por este motivo, se recopila la información de los informes que comparten en Twitter. 
+
+[El Portal Sanitario de la Región de Murcia](http://www.murciasalud.es/pagina.php?id=458869) fue actualizado y contiene información a nivel municipal; no obstante, los datos diarios a nivel regional son más completos en el [portal de Twitter del Gobierno de la Comunidad](https://twitter.com/regiondemurcia?lang=es) que en los informes diarios que hay en PDF en el Portal. Por este motivo, se recopila la información de los informes que comparten en Twitter. 
 
 En ellos, a partir del día 27 de octubre de 2020 se comenzaron a incluir los casos positivos detectados mediante PCR y Antígenos*, pero sin su correspondiente desglose. Lo mismo ocurrió con la información sobre casos activos y personas curadas. 
 
-*Anteriormente las cifras sólo contemplaban positivos y recuperados detectados mediante PCR. 
+*Antes de este cambio las cifras sólo contemplaban positivos y recuperados detectados mediante PCR. 
 
 **Anteriormente**
+
 El Portal Sanitario de la Región de Murcia proporciona los datos diarios sobre COVID-19 en el apartado de «Actualización Epidemiológica». Se encuentra en el siguiente enlace: https://www.murciasalud.es/pagina.php?id=458869. Este contiene un PDF en el que se indican los casos confirmados totales, un desglose del total de casos confirmados por PCR, los casos activos y recuperados con su correspondiente desglose también, así como el dato acumulado de fallecidos. Las pruebas diagnósticas totales diarias realizadas en la autonomía quedan reflejadas en este mismo documento. Para extraer los PCR totales diarios hay que recurrir a las  ocasionales notas de prensa del Portal Sanitario de la Región de Murcia, disponibles aquí: https://www.murciasalud.es/noticias.php. 
 
 Cabe destacar que todas las actualizaciones epidemiológicas diarias, ofrecidas en formato PDF, se publican en la misma URL. De esta manera, no se puede volver a acceder a PDF de días anteriores a no ser que previamente hayan sido descargados o cambiando la fecha en la misma URL. En el siguiente enlace se pueden consultar los documentos que contienen las actualizaciones epidemiológicas: https://archive.org/download/actualizacion-epidemiologica-murcia-covid. Están disponibles desde el 15/07/2020 en adelante. El fin de semana del 25/07/2020 y 26/07/2020, el Portal Sanitario de la Región de Murcia no publicó la actualización epidemiológica de estos dos días, por lo que estos PDF faltan en el repositorio. 
