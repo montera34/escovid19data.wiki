@@ -429,9 +429,9 @@ Así explica en el README del repositorio:
 
 [El Portal Sanitario de la Región de Murcia](http://www.murciasalud.es/pagina.php?id=458869) fue actualizado y contiene información a nivel municipal; no obstante, los datos diarios a nivel regional son más completos en el [portal de Twitter del Gobierno de la Comunidad](https://twitter.com/regiondemurcia?lang=es) que en los informes diarios que hay en PDF en el Portal. Por este motivo, se recopila la información de los informes que comparten en Twitter. 
 
-En ellos, a partir del día 27 de octubre de 2020 se comenzaron a incluir los casos positivos detectados mediante PCR y Antígenos*, pero sin su correspondiente desglose. Lo mismo ocurrió con la información sobre casos activos y personas curadas. 
+En ellos, a partir del día 27 de octubre de 2020 se comenzaron a incluir los casos positivos detectados mediante PCR y Antígenos*, pero sin su correspondiente desglose. Lo mismo ocurrió con la información sobre casos activos. 
 
-*Antes de este cambio las cifras sólo contemplaban positivos y recuperados detectados mediante PCR. 
+*Antes de este cambio las cifras sólo contemplaban positivos y activos detectados mediante PCR. 
 
 **Anteriormente**
 
