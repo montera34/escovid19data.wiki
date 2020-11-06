@@ -460,11 +460,13 @@ En la nota de prensa diaria, [ejemplo de 2020.07.27](https://www.navarra.es/es/n
 
 ## País Vasco
 
-Los datos actuales (desde mediadods de mayo) vienen de dos fuentes:
+Los datos actuales (desde mediados de mayo) vienen de dos fuentes:
 
- * Irekia: las notas de prensa indican los PCR+ en cada provincia y de los no residentes 
- * Open Data Euskadi: para el total de PCR+ acumulado y hospitalizados https://opendata.euskadi.eus/catalogo
+ * Irekia (https://www.irekia.euskadi.eus/es/news): las notas de prensa indican los casos en cada provincia y de los no residentes.
+ * Open Data Euskadi: para el total de casos acumulados y hospitalizados se utilizan las series https://opendata.euskadi.eus/catalogo
 /-/evolucion-del-coronavirus-covid-19-en-euskadi/
+
+Para los fallecidos: hay datos para todo Euskadi, datos por hospitales (sólo fallecidos en hospitales), datos por municipios. Los que usamos de momento son los que agregamos por provinicas de los hospitales. Tenemos que pasar a agregar los de los municipios.
 
 Le hemos dedicado una página especial a gráficos por hospital lab.montera34.com/covid19/euskadi.html
 
