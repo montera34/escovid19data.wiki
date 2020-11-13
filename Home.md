@@ -1,3 +1,10 @@
+## Escovid19data: Capturando colaborativamente datos de COVID-19 por provincias en España
+
+Otras páginas de la wiki:
+* [Especificaciones y aclaraciones sobre la base de datos por provincias Escovid19data](https://github.com/montera34/escovid19data/wiki)
+* [FAQ Preguntas más frecuentes](https://github.com/montera34/escovid19data/wiki/FAQ-Preguntas-m%C3%A1s-frecuentes)
+* [Quién utiliza los datos de Escovid19data](https://github.com/montera34/escovid19data/wiki/Qui%C3%A9n-utiliza-los-datos-de-escovid19data)
+
 # Especificaciones y aclaraciones sobre la base de datos por provincias Escovid19data
 
 * [Hospitalizados](#hospitalizados)
