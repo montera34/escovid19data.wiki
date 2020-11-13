@@ -17,7 +17,7 @@ Visitado el 10 de septiembre de 2020
 * Covid-19: la malinterpretación de los datos de la pandemia daña la confianza del público (VV.AA.) https://blogs.publico.es/otrasmiradas/40110/covid-19-la-malinterpretacion-de-los-datos-de-la-pandemia-dana-la-confianza-del-publico/
 * Autonomías y Covid-19: ¿datos para comunicar o para confundir?  (David Rodríguez Mateos) https://theconversation.com/profiles/david-rodriguez-mateos-1170231
 
-## Estudios científicos
+## Estudios y proyectos científicos (Academia)
 
 * **Eduardo Gutiérrez y Enrique Moral-Benito** Banco de España (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. \
 https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf \
@@ -26,8 +26,9 @@ https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/Do
 * "Regional correlations of COVID-19 in Spain" (pre-print) por Daniel Oto-Peralías https://osf.io/tjdgw/download
 * Paez, A., Lopez, F. A., Menezes, T., Cavalcanti, R., & Pitta, M. G. D. R. A Spatio‐Temporal Analysis of the Environmental Correlates of COVID‐19 Incidence in Spain. Geographical Analysis. https://onlinelibrary.wiley.com/doi/full/10.1111/gean.12241. Los datos finalmente usados, recopilando diferentes bases de datos [pueden verse en este repositorio](https://github.com/paezha/covid19-environmental-correlates).
 * Martorell-Marugán, J., Villatoro-García, J. A., García-Moreno, A., López-Domínguez, R., Requena, F., Merelo, J. J., ... & Carmona-Sáez, P. (2020). DatAC: A visual analytics platform to explore climate and air quality indicators associated with the COVID-19 pandemic in Spain. Science of The Total Environment, 141424. https://doi.org/10.1016/j.scitotenv.2020.141424 Se usan los datos de Escovid19data en la herramienta DatAC (https://covid19.genyo.es). En esta herramienta de visualización y análisis integramos los datos de COVID-19 con datos de factores ambientales como contaminantes y variables meteorológicas. El artículo describiendo la herramienta ha sido recientemente publicado en la revista Science of the Total Environment y puede consultarse aquí: https://doi.org/10.1016/j.scitotenv.2020.141424
+* "Aplicaciónde la IA a la predicción inmediata de series temporales para optimizar la gestión de recursos en epidemias de José Luis Aznarte" Mellado. Proyecto de la UNED (UNIVERSIDAD  NACIONAL  DE  EDUCACION  A  DISTANCIA) financiado por el Ministerio de Ciencia e Innovación a cargo del Fondo - COVID19 desde la Dirección del Instituto de Salud Pública Carlos III. En este vídeo se explica el proyecto y cómo se usan los datos de Escovid19data https://www.institutoroche.es/jornadas/97-algoritmos-para-la-salud-big-data-clinico-inteligencia-artificial-y-su-traslacion-a-la-medicina-personalizada-de-precision/multimedia/511
 
-## Artículos, noticias y reportajes sobre escovid19data
+## Artículos, noticias y reportajes sobre Escovid19data
 
 * **Tania Alonso Cascallana** (2020) "Así son y así trabajan los voluntarios que ordenan los números de la pandemia" en *noboot*\
 https://www.nobbot.com/personas/escovid19data/ \
