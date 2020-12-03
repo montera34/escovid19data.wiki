@@ -3,7 +3,7 @@
 Si has llegado hasta aquí, podrás encontrar algunas ídeas sobre:
 
 1. [Los fallecidos son material sensible](#los-fallecidos-son-material-sensible)
-2. `[¿Qué fallecidos se están contando: a nivel nacional (I)?](#2)`
+2. [¿Qué fallecidos se están contando: a nivel nacional (I)?](#2)
 3. [¿Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data?](#3)
 4. [¿Son fiables los datos de fallecidos en escovid19data?](#4)
 5. [¿Son fiables los datos de fallecidos en escovid19data?](#5)
@@ -17,7 +17,7 @@ Sin ir más lejos, en la primera ola, existieron serias dudas sobre [cómo se es
 
 Por su parte, la OMS estableció unos criterios para contar el [número de casos por Covid-19](https://www.newtral.es/factcheck-pedro-sanchez-fallecidos-coronavirus-oms-echo/20200714/), incluyendo además los casos "sospechosos"
 
-Pero, no solo en España, sino en muchos otros países, la [forma de contar los fallecidos(https://maldita.es/maldita-te-explica/2020/04/17/datos-muertos-coronavirus-recuento/)] es diferente.
+Pero, no solo en España, sino en muchos otros países, la [forma de contar los fallecidos](https://maldita.es/maldita-te-explica/2020/04/17/datos-muertos-coronavirus-recuento/)] es diferente.
 
 
 
@@ -40,9 +40,12 @@ Eso significa:
 - que esos datos **se comunican por las CCAA** (CCAA), [de forma individualizada](https://cnecovid.isciii.es/covid19/#documentaci%C3%B3n-y-datos), a RENAVE, la Red Nacional de Vigilancia Epidemiológica que comparten Sanidad y las CCAA (mediante el SiViEs)
 - y que esos datos pueden cambiar (si las CCAA lo actualizan en el SiViEs en días posteriores).
 
-Por otra parte, solo en los últimos días (desde el [confirmar], Sanidad ha añadido un enlace, al final de la explicación del PDF, a **un fichero CSV [2]** que contiene los datos actualizados, para cada día, del número de fallecidos en cada día por CCAA.
+Por otra parte, Sanidad ha ido ofreciendo históricos sobre el número de fallecidos, por CCAA:
+* durante meses, lo ofrecía justo a continuación de los datos de fallecidos [2], mediante un [enlace](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov-China/documentos/Fallecidos_COVID19.xlsx) desde el [informe diario](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/documentos/Actualizacion_253_COVID-19.pdf), junto a los datos de fallecidos (al final de la página 5, normalmente). 
+ 
+* y desde el 19 de noviembre de 2020, Sanidad ha integrado un fichero histórico actualizado (se supone) en [formato CSV](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov-China/documentos/Datos_Casos_COVID19.csv) que también incluye, junto al número de fallecidos, el número de casos, de hospitalizados y de personas en la UCI. Se puede encontrar ese enlace al final de la explicación inicial del PDF, página 1.
 
-Es decir, el PDF original ofrece una foto que puede variar.
+Es decir, el PDF original ofrece una foto diaria que podría luego variar, si se revisaba ese fichero histórico, al cmabo de unos días.
 
 <a name="3"></a>
 ## Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data
@@ -89,7 +92,9 @@ A partir de esos datos, @numeroteca, además de coordinar , actualiza diariament
 <a name="4"></a>
 ## La pregunta del millón: ¿son fiables los datos sobre fallecidos de escovid19data?
 
-Escovid19data toma los datos que publican cada día, las CCAA en sus diversas fuentes (*). Las preguntas que están en el aire son:
+Escovid19data toma los datos que publican cada día, las CCAA en sus diversas fuentes (*). Puedes acceder a las mismas (que han ido variando a lo largo de la pandemia) en el [fichero diario de datos](https://raw.githubusercontent.com/montera34/escovid19data/master/data/output/covid19-provincias-spain_consolidated.csv) que escovid19data compila (al final de los datos de cada día). 
+
+Las preguntas que están en el aire son:
 
 1. ¿Esos datos pueden variar en el futuro? Es decir, ¿es posible que las CCAA reporten 
 posteriormente un número mayor de datos de los que indican a un día concreto?
@@ -109,9 +114,7 @@ _(Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no)_
 
 ## Comparación de los datos de _escovid19data_ con los de _Sanidad_
 
-Hasta el 18 de noviembre, Sanidad solo ofrecía los datos de fallecidos en sus PDF, que podrían sufrir modificaciones.
 
-Pero, desde el 19 de noviembre de 2020, Sanidad incluye en sus PDF un enlace a un fichero CSV histórico que se actualiza continuamente.
 
 Eso suponía resolver varias preguntas:
 
