@@ -213,7 +213,7 @@ Se publica:
 * Serie de fallecidos acumulados para todo Euskadi. Acumulados diarios del 24/02/2020 al 15/07/2020. Luego los datos pasan a publicarse semanalmente ¿por qué?
 * Serie de fallecidos diarios para todo Euskadi: “Casos positivos fallecidos en Euskadi por fecha de fallecimiento”. Datos diarios desde el 01/03/2020.
 * Serie de fallecidos diarios por hospitales en Euskadi. Datos diarios desde el 01/03/2020 desagregados por hospitales.
-* Acumulados de fallecidos en cada municipio de Euskadi. No se ofrece la serie de datos temporales, se da el dato de la última fecha disponible con periodicidad semanal. @numeroteca, que es madrina de esta CCAA, analiza [en este post se explica cómo se ha calculado la serie por provincias a patir de este datos](http://numeroteca.org/2020/11/25/fallecidos-euskadi-provinicias-datos/). 
+* Acumulados de fallecidos en cada municipio de Euskadi. No se ofrece la serie de datos temporales, se da el dato de la última fecha disponible con periodicidad semanal. @numeroteca, que es madrina de esta CCAA, analiza [en este post se explica cómo se ha calculado la serie por provincias a partir de estos datos](http://numeroteca.org/2020/11/25/fallecidos-euskadi-provinicias-datos/). 
 
 # 6. (En el futuro) Las extrapolaciones con otras fuentes nacionales de fallecidos
 
