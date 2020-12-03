@@ -1,6 +1,6 @@
 (Actualizado: 03/12/2020)
 
-Si has llegado hasta aquí, podrás encontrar algunas ídeas sobre:
+Si has llegado hasta aquí, podrás encontrar algunas ideas sobre:
 
 1. [Los fallecidos son material sensible](#los-fallecidos-son-material-sensible)
 2. [¿Qué fallecidos se están contando: a nivel nacional (I)?](#2)
@@ -103,14 +103,14 @@ posteriormente un número mayor de datos de los que indican a un día concreto?
 
 Esta pregunta es complicada de responder: muchas de las CCAA no ofrecen un histórico de sus fallecidos, sino solo los datos diarios.
 
-## Variación de los datos de fallecidos en las CCAA.
+## Variación de los datos de fallecidos en las CCAA
 
-Había una pregunta pendiente en el aire:  ¿es posible que las CCAA reporten 
+Había una pregunta pendiente:  ¿es posible que las CCAA reporten 
 posteriormente un número mayor de datos de los que indican a un día concreto?
 
 Esta pregunta es complicada de responder: muchas de las CCAA no ofrecen un histórico de sus fallecidos, sino solo los datos diarios.
 
-_(Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no)_
+(Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no).
 
 # 5. Comparación de los datos de _escovid19data_ con los de _Sanidad_
 
@@ -202,7 +202,6 @@ En el caso de Castilla y León, hay una trayectoria inversa a la de Cataluña, y
 - Los datos de Sanidad son mayores que los de esCovid19data
 - Pero ambas trayectorias de fallecimientos acumulados son paralelas: se bifurcan a finales de abril (¿coincidiendo con algún cambio de criterio?) y a partir de ahí, se comportan de la misma manera.
 
-Pendiente: averiguar qué ocurrió a finales de abril. ¿Quién llevaba esa CCAA?__
 
 ## El caso del País Vasco
 
