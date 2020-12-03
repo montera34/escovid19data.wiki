@@ -54,7 +54,7 @@ La información de Sanidad proviene de las CCAA, pero solo ofrece datos a este n
 
 Esa información es ofrecida en cada CCAA, de forma distinta y diversa. De ahí surgió **escovid19data**, que recoge los **datos** directamente de **cada CCAA**, **a diario y por provincia**, incluyendo el [número de fallecidos](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html#fallecidos) (entre otros datos). 
 
-A partir de esos datos, @numeroteca, además de coordinar , actualiza diariamente [un sitio web con numerosos recursos](https://lab.montera34.com/covid19/) basados en estos datos, Por ejemplo:
+A partir de esos datos, [@numeroteca](http://twitter.com/numeroteca), además de coordinar , actualiza diariamente [un sitio web con numerosos recursos](https://lab.montera34.com/covid19/) basados en estos datos, Por ejemplo:
 
 1. Mediante **tablas por CCAA** de: 
 
@@ -114,7 +114,7 @@ _(Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no)_
 
 ## Comparación de los datos de _escovid19data_ con los de _Sanidad_
 
-
+Hemos comparado tanto los distintos datos de los PDF de Sanidad (que han sido obtenidos mediante scraping por @mharias) como los datos del CSV histórico de Sanidad (a 28/11/2020).
 
 Eso suponía resolver varias preguntas:
 
@@ -130,7 +130,7 @@ Ello puede comprobarse porque la diferencia, en el acumulado de casos, que es mu
 
 ![Sanidad_fallecidos-CSV_vs_PDF-2020-11-28_20-03-05](https://user-images.githubusercontent.com/65197444/100553476-581d6b80-328e-11eb-911e-f08fbab4beba.jpg)
 
-_Fuente: @mharias_
+_Fuente: [@mharias](https://twitter.com/walyt)_
 
 
 ## escovid19data y el fichero histórico CSV de Sanidad: vidas casi paralelas
@@ -141,7 +141,7 @@ Hemos hecho la comparación porque, como se ha descrito, los datos del CSV son, 
 
 ![escovid19data-vs-csv-sanidad-fallecidos-26-11-2020](https://user-images.githubusercontent.com/65197444/100554290-04ae1c00-3294-11eb-90da-4f5fc4bcad29.jpg)
 
-_Fuente: @mharias_
+_Fuente: [@mharias](https://twitter.com/walyt)_
 
 Puede comprobarse que los datos coinciden en buena parte de las CCAA: es decir, que los datos que ofrecen diariamente cada una de ellas coinciden, a medio plazo, con los que ofrece Sanidad.
 
