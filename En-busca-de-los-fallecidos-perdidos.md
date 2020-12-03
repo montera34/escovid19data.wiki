@@ -52,7 +52,7 @@ Es decir, el PDF original ofrece una foto diaria que podría luego variar, si se
 
 La información de Sanidad proviene de las CCAA, pero solo ofrece datos a este nivel de agregación. Es decir, que compara la realidad de toda una CCAA (ya sea Andalucía o La Rioja), pero no desagrega por provincias.
 
-Esa información es ofrecida en cada CCAA, de forma distinta y diversa. De ahí surgió **escovid19data**, que recoge los **datos** directamente de **cada CCAA**, **a diario y por provincia**, incluyendo el [número de fallecidos](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html#fallecidos) (entre otros datos). 
+Esa información es ofrecida en cada CCAA, de forma distinta y diversa. De ahí surgió **[escovid19data](https://github.com/montera34/escovid19data)**, que recoge los **datos** directamente de **cada CCAA**, **a diario y por provincia**, incluyendo el [número de fallecidos](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html#fallecidos) (entre otros datos). 
 
 A partir de esos datos, [@numeroteca](http://twitter.com/numeroteca), además de coordinar , actualiza diariamente [un sitio web con numerosos recursos](https://lab.montera34.com/covid19/) basados en estos datos, Por ejemplo:
 
