@@ -48,7 +48,7 @@ Por otra parte, Sanidad ha ido ofreciendo históricos sobre el número de fallec
 Es decir, el PDF original ofrece una foto diaria que podría luego variar, si se revisaba ese fichero histórico, al cmabo de unos días.
 
 <a name="3"></a>
-## Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data
+# Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data
 
 La información de Sanidad proviene de las CCAA, pero solo ofrece datos a este nivel de agregación. Es decir, que compara la realidad de toda una CCAA (ya sea Andalucía o La Rioja), pero no desagrega por provincias.
 
@@ -90,7 +90,7 @@ A partir de esos datos, [@numeroteca](http://twitter.com/numeroteca), además de
 
 
 <a name="4"></a>
-## La pregunta del millón: ¿son fiables los datos sobre fallecidos de escovid19data?
+# La pregunta del millón: ¿son fiables los datos sobre fallecidos de escovid19data?
 
 Escovid19data toma los datos que publican cada día, las CCAA en sus diversas fuentes (*). Puedes acceder a las mismas (que han ido variando a lo largo de la pandemia) en el [fichero diario de datos](https://raw.githubusercontent.com/montera34/escovid19data/master/data/output/covid19-provincias-spain_consolidated.csv) que escovid19data compila (al final de los datos de cada día). 
 
@@ -112,7 +112,7 @@ Esta pregunta es complicada de responder: muchas de las CCAA no ofrecen un hist�
 
 _(Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no)_
 
-## Comparación de los datos de _escovid19data_ con los de _Sanidad_
+# 5. Comparación de los datos de _escovid19data_ con los de _Sanidad_
 
 Hemos comparado tanto los distintos datos de los PDF de Sanidad (que han sido obtenidos mediante scraping por @mharias) como los datos del CSV histórico de Sanidad (a 28/11/2020).
 
@@ -155,7 +155,7 @@ No obstante, esto no ocurre en todas las CCAA: algunas de ellas sí presentan di
 
 Existen dos tipos de discrepancias: mayores (los datos tienen grandes variaciones) y menores (que pueden deberse a algunos ajustes). Han de tenerse en cuenta las escalas de los gráficos.
 
-# La gran diferencia: Cataluña
+## La gran diferencia: Cataluña
 
 Cataluña es la gran excepción: el número de fallecidos que reporta esta comunidad (y que recoge escovid19data) es el doble de los datos que se reflejan en Sanidad. Así puede observarse en la gráfica:
 
@@ -181,7 +181,7 @@ Más sorprendente es que, contando los fallecimientos según el propio criterio 
 
 ![catalunya-sanidad-26-11-2020](https://user-images.githubusercontent.com/65197444/100555319-e992da80-329a-11eb-99b3-39eb8a3b73d5.jpg)
 
-# La incógnita: Madrid
+## La incógnita: Madrid
 
 Por su parte, Madrid opta en sus propios datos por ofrece distintas cifras sobre fallecimientos, como se observa aquí:
 
@@ -195,7 +195,7 @@ Pero a continuación, ofrece los datos de fallecidos marcados así en su certifi
 El dato de Sanidad es más próximos al de "Fallecidos Hospitales", como se observa en el gráfico. No obstante, ha de observarse la escala: la diferencia actual está en torno a los _200 fallecidos_, que todavía no han sido incorporados a SiViEs. 
 _No queda claro si los fallecidos en otras ubicaciones han sido o no incorporados a SiViEs, por ejemplo, porque no tengan una confirmación de Covid._
 
-_## Castilla y León: una discrepancia paralela
+## Castilla y León: una discrepancia paralela
 
 En el caso de Castilla y León, hay una trayectoria inversa a la de Cataluña, y única en toda España:
 
