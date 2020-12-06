@@ -135,6 +135,8 @@ La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por prov
 
 Fuente de datos (2020.04.28): Gobierno de Canarias 100%.
 
+**Importante**: Según informa en un [comunicado la Consejería de Sanidad del Gobierno de Canarias](https://www3.gobiernodecanarias.org/noticias/sanidad-registra-hoy-provisionalmente-152-nuevos-casos-de-covid-19/), a partir del 2020.12.05, fecha inclusive, el [dashboard](https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6)que contiene los datos epidemiológicos de las Islas dejará de actualizarse los fines de semana y festivos. Este cambio se debe, según señala el Gobierno de Canarias, a que el Centro Coordinador de Alertas y Emergencias Sanitarias (CCAES), desde el mismo 2020.12.05, «no recepcionará información de las CC.AA. sobre datos epidemiológicos los fines de semana y festivos». Por lo tanto, a partir de este momento, la información epidemiológica referente a los días no laborales se recogerá de las notas de prensa publicadas en el Portal de Noticias del Gobierno de Canarias. Los datos proporcionados en ellas son provisionales y, según señalan en el mismo comunicado, serán revisarados y consolidados según los protocolos. Destacar que en las notas de prensa de los fines de semana y festivos no se proporcionan los casos cerrados por alta médica, por lo que tampoco se pueden calcular los casos activos.
+
 ### Especificaciones de los datos por islas:
 
 Fuente: Consejería de Sanidad del Gobierno de Canarias. Los datos son proporcionados diariamente a través de las notas de prensa disponibles en la web del Gobierno de Canarias. En ellas ofrecen las cifras de la estadística oficial que se envía al Ministerio de Sanidad.
