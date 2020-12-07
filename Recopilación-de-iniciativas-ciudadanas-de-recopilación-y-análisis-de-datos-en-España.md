@@ -21,8 +21,8 @@ Recopilan datos de diversas fuentes, analizan y comparten gráficos en Twitter, 
 
 * @covid19_m Médicos de 61 hospitales comparten información sobre COVID-19 en la Comunidad de Madrid https://twitter.com/covid19_m 
 * @ngbpadel2 tablas de evolución de diferentes variables de la pandemia (20.800 seguidores) https://twitter.com/ngbpadel2
-* @Homosensatus (2.296 seguidores) análisis variados y tablas de contabilidad de fallecimientos por CCAA.
-* @mianrey tuits de análisis por comunidades autónomas https://twitter.com/mianrey (25.900 seguidores)
+* @Homosensatus análisis variados y tablas de contabilidad de fallecimientos por CCAA. https://twitter.com/homosensatus/
+* @mianrey tuits de análisis por comunidades autónomas https://twitter.com/mianrey 
 * @buceadorestadi3 Analiza exceso de fallecidos. Momo e INE. https://twitter.com/buceadorestadi3
 
 # Publican análisis
