@@ -6,10 +6,11 @@ Si has llegado hasta aquí, podrás encontrar algunas ideas sobre:
 2. [¿Qué fallecidos se están contando: a nivel nacional (I)?](#2)
 3. [¿Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data?](#3)
 4. [¿Son fiables los datos de fallecidos en escovid19data?](#4)
-5. [¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)](#5)
-6. [(En el futuro): las extrapolaciones con otras fuentes nacionales de fallecidos](#6)
+5. [Comparación de los datos de escovid19data con los de Sanidad](#5)
+6. [¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)](#6)
+7. [(En el futuro): las extrapolaciones con otras fuentes nacionales de fallecidos](#7)
 
-# Los fallecidos son material sensible
+# 1. Los fallecidos son material sensible
 
 El número de fallecidos por Covid en España es, sin duda, el dato más sensible de la pandemia en el país. Y, como todos los datos, ha sido empleado para múltiples usos: unos mejores, y otros, mejorables.
 
@@ -24,7 +25,7 @@ Pero, no solo en España, sino en muchos otros países, la [forma de contar los 
 A continuación, se muestran las distintas fuentes, indicando con un número entre corchetes (por ejemplo, [1]) la primera referencia a cada una de ellas.
 
 <a name="2"></a>
-# ¿Qué fallecidos se están contando: a nivel nacional (I)? 
+# 2. ¿Qué fallecidos se están contando: a nivel nacional (I)? 
 
 En España, existen **varias fuentes sobre** (no solo) el número de **fallecidos**. A nivel nacional, la más conocida es el ya clásico **informe diario** (de lunes a viernes) del **Ministerio de Sanidad** (**Sanidad**  **[1]**), y en concreto, del CCAES.  Se ofrece en formato PDF (por ejemplo, el [informe del 29 de noviembre de 2020](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/documentos/Actualizacion_260_COVID-19.pdf)).
 
@@ -48,7 +49,7 @@ Por otra parte, Sanidad ha ido ofreciendo históricos sobre el número de fallec
 Es decir, el PDF original ofrece una foto diaria que podría luego variar, si se revisaba ese fichero histórico, al cmabo de unos días.
 
 <a name="3"></a>
-# Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data
+# 3. Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data
 
 La información de Sanidad proviene de las CCAA, pero solo ofrece datos a este nivel de agregación. Es decir, que compara la realidad de toda una CCAA (ya sea Andalucía o La Rioja), pero no desagrega por provincias.
 
@@ -90,7 +91,7 @@ A partir de esos datos, [@numeroteca](http://twitter.com/numeroteca), además de
 
 
 <a name="4"></a>
-# La pregunta del millón: ¿son fiables los datos sobre fallecidos de escovid19data?
+# 4. La pregunta del millón: ¿son fiables los datos sobre fallecidos de escovid19data?
 
 Escovid19data toma los datos que publican cada día, las CCAA en sus diversas fuentes (*). Puedes acceder a las mismas (que han ido variando a lo largo de la pandemia) en el [fichero diario de datos](https://raw.githubusercontent.com/montera34/escovid19data/master/data/output/covid19-provincias-spain_consolidated.csv) que escovid19data compila (al final de los datos de cada día). 
 
@@ -112,6 +113,8 @@ Esta pregunta es complicada de responder: muchas de las CCAA no ofrecen un hist�
 
 (Pendiente: revisar qué CCAA sí incluye ese histórico, y cuáles no).
 
+
+<a name="5"></a>
 # 5. Comparación de los datos de _escovid19data_ con los de _Sanidad_
 
 Hemos comparado tanto los distintos datos de los PDF de Sanidad (que han sido obtenidos mediante scraping por @mharias) como los datos del CSV histórico de Sanidad (a 28/11/2020).
@@ -150,7 +153,7 @@ En otras palabras: en buena parte de las CCAA, los datos de escovid19data son m�
 No obstante, esto no ocurre en todas las CCAA: algunas de ellas sí presentan discrepancias entre los datos de escovid19data y los datos de Sanidad. Se describen a continuación cuáles son y algunas posibles causas. 
 
 
-<a name="5"></a>
+<a name="6"></a>
 #¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)?
 
 Existen dos tipos de discrepancias: mayores (los datos tienen grandes variaciones) y menores (que pueden deberse a algunos ajustes). Han de tenerse en cuenta las escalas de los gráficos.
@@ -214,7 +217,8 @@ Se publica:
 * Serie de fallecidos diarios por hospitales en Euskadi. Datos diarios desde el 01/03/2020 desagregados por hospitales.
 * Acumulados de fallecidos en cada municipio de Euskadi. No se ofrece la serie de datos temporales, se da el dato de la última fecha disponible con periodicidad semanal. @numeroteca, que es madrina de esta CCAA, analiza [en este post se explica cómo se ha calculado la serie por provincias a partir de estos datos](http://numeroteca.org/2020/11/25/fallecidos-euskadi-provinicias-datos/). 
 
-# 6. (En el futuro) Las extrapolaciones con otras fuentes nacionales de fallecidos
+<a name="7"></a>
+# 7. (En el futuro) Las extrapolaciones con otras fuentes nacionales de fallecidos
 
 Queda pendiente (para un análisis futuro) una revisión de estos datos con dos extrapolaciones a nivel autonómico... hechas por fuentes nacionales:
 
