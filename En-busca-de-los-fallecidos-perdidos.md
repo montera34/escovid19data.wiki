@@ -6,7 +6,7 @@ Si has llegado hasta aquí, podrás encontrar algunas ideas sobre:
 2. [¿Qué fallecidos se están contando: a nivel nacional (I)?](#2)
 3. [¿Qué fallecidos se estan contando a nivel autonómico y provincial: escovid19data?](#3)
 4. [¿Son fiables los datos de fallecidos en escovid19data?](#4)
-5. [¿Son fiables los datos de fallecidos en escovid19data?](#5)
+5. [¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)](#5)
 6. [(En el futuro): las extrapolaciones con otras fuentes nacionales de fallecidos](#6)
 
 # Los fallecidos son material sensible
