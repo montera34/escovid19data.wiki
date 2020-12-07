@@ -154,7 +154,7 @@ No obstante, esto no ocurre en todas las CCAA: algunas de ellas sí presentan di
 
 
 <a name="6"></a>
-#¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)?
+# 6. ¿Por qué hay discrepancias en algunas CCAA (Cataluña, Madrid, País Vasco, Castilla y León)?
 
 Existen dos tipos de discrepancias: mayores (los datos tienen grandes variaciones) y menores (que pueden deberse a algunos ajustes). Han de tenerse en cuenta las escalas de los gráficos.
 
@@ -176,7 +176,7 @@ Es decir, que incluye a personas que no han sido diagnosticadas expresamente con
 ![defunciones-covid-cat](https://user-images.githubusercontent.com/65197444/100555446-d16f8b00-329b-11eb-8250-d19f4e1542e3.jpg)
 Fuente: [Dades Covid, Generalitat de Catalunya](https://dadescovid.cat/?lang=cas)
 
-Para ello, toma en cuenta el criterio de la OMS. 
+Para ello, toma en cuenta el antes mencionado [criterio de la OMS](https://www.newtral.es/factcheck-pedro-sanchez-fallecidos-coronavirus-oms-echo/20200714/). 
 
 No obstante, si se observa el gráfico de Cataluña, las dos gráficas (en azul, escovid19data, es decir, datos de Salut (la consejería encargada del tema en Cataluña); y en rosa, Sanidad) son prácticamente paralelas. El salto se produce entre finales de abril y finales de mayo, cuando se duplican los datos de Salut, para luego seguir una evolución muy similar.
 
