@@ -10,17 +10,20 @@ Visitado el 10 de septiembre de 2020
 * ABC: Las provincias que mejor y peor llegan para pasar a la siguiente fase de la desescalada (Luís Cano) https://www.abc.es/sociedad/abci-coronavirus-provincias-mejor-y-peor-llegan-para-pasar-siguiente-fase-desescalada-202005051948_noticia.html
 * El País: Residencias, UCI y aglomeración: los puntos débiles de cada provincia para enfrentar al virus en la nueva fase (Borja Andrino, Daniele Grasso, Kiko Llaneras)  https://elpais.com/sociedad/2020-05-10/residencias-uci-y-aglomeracion-los-puntos-debiles-de-cada-provincia-para-enfrentar-al-virus-en-la-nueva-fase.html
 * El País: Lo que inquieta del estudio de prevalencia en España: ¿Un muerto por cada 100 infectados? (Borja Andrino, Daniele Grasso, Kiko Llaneras) https://elpais.com/sociedad/2020-05-13/lo-que-inquieta-del-estudio-de-prevalencia-en-espana-un-muerto-por-cada-100-infectados.html 
-* El País: El mapa del riesgo de rebrote en España: consulta la situación de tu provincia (Borja Andrino, Daniele Grasso, Kiko Llaneras, Luís Sevillano, Ignacio Povedano, Fernando Hernández) https://elpais.com/especiales/2020/coronavirus-covid-19/fases-desescalada/riesgo-de-rebrotes/
+* 2020-06-04. El País: El mapa del riesgo de rebrote en España: consulta la situación de tu provincia (Borja Andrino, Daniele Grasso, Kiko Llaneras, Luís Sevillano, Ignacio Povedano, Fernando Hernández) https://elpais.com/especiales/2020/coronavirus-covid-19/fases-desescalada/riesgo-de-rebrotes/
 * El País: Asteriscos, incoherencias y opacidad: 15 problemas de Sanidad con la gestión de datos del coronavirus  (Borja Andrino, Daniele Grasso, Kiko Llaneras) https://elpais.com/sociedad/2020-05-26/asteriscos-incoherencias-y-opacidad-15-problemas-del-ministerio-con-la-gestion-de-datos-del-coronavirus.html
-* ¿Qué dicen los datos de agosto sobre la nueva expansión del coronavirus en España? (Kiko Llaneras, Artur Galocha) https://elpais.com/sociedad/2020-08-22/que-dicen-los-datos-de-agosto-sobre-la-nueva-expansion-del-coronavirus-en-espana.html 
-* La democratización de los datos mejorará la toma de decisiones (DIego López-de-Ipiña González-de-Artaza, Diego Casado-Mansilla, JAvier García-Zubía, Mario Castro Ponce)  https://theconversation.com/la-democratizacion-de-los-datos-mejorara-la-toma-de-decisiones-140366
-* Covid-19: la malinterpretación de los datos de la pandemia daña la confianza del público (VV.AA.) https://blogs.publico.es/otrasmiradas/40110/covid-19-la-malinterpretacion-de-los-datos-de-la-pandemia-dana-la-confianza-del-publico/
-* Autonomías y Covid-19: ¿datos para comunicar o para confundir?  (David Rodríguez Mateos) https://theconversation.com/profiles/david-rodriguez-mateos-1170231
+* 2020-08-23. El País: ¿Qué dicen los datos de agosto sobre la nueva expansión del coronavirus en España? (Kiko Llaneras, Artur Galocha) https://elpais.com/sociedad/2020-08-22/que-dicen-los-datos-de-agosto-sobre-la-nueva-expansion-del-coronavirus-en-espana.html 
+* La democratización de los datos mejorará la toma de decisiones (Diego López-de-Ipiña González-de-Artaza, Diego Casado-Mansilla, JAvier García-Zubía, Mario Castro Ponce)  https://theconversation.com/la-democratizacion-de-los-datos-mejorara-la-toma-de-decisiones-140366
+* 2020-11-05. Covid-19: la malinterpretación de los datos de la pandemia daña la confianza del público (VV.AA.) https://blogs.publico.es/otrasmiradas/40110/covid-19-la-malinterpretacion-de-los-datos-de-la-pandemia-dana-la-confianza-del-publico/
+* 2020-11-12. Autonomías y Covid-19: ¿datos para comunicar o para confundir?  (David Rodríguez Mateos) https://theconversation.com/profiles/david-rodriguez-mateos-1170231
+* 2020-11-23. Gráficos para entender por qué la segunda ola en España no tiene nada que ver con la primera https://es.noticias.yahoo.com/coronavirus-espa%C3%B1a-exceso-fallecidos-segunda-ola-periodismo-datos-graficos-101944127.html 
+* 2020-11-27. La curva se aplana en toda España y los ingresados en UCI descienden un 10% (Marta Ley) https://www.elconfidencial.com/espana/2020-11-27/ingresados-uci-descienden_2850287/
+* 2020-11-30. La cifra de muertos por COVID-19 de Catalunya sigue sin cuadrar con la de Sanidad nueve meses después (Pau Rodríguez, Raúl Sánchez ) https://www.eldiario.es/catalunya/cifra-muertos-covid-19-catalunya-sigue-cuadrar-sanidad-nueve-meses-despues_1_6470669.html
 
 ## Estudios y proyectos científicos (Academia)
 
-* **Eduardo Gutiérrez y Enrique Moral-Benito** Banco de España (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. \
-https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf \
+* Eduardo Gutiérrez y Enrique Moral-Benito. Banco de España (2020) Medidas de contención, evolución del empleo y propagación del Covid-19 en los municipios españoles. 
+https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/DocumentosOcasionales/20/Fich/do2022.pdf 
 * Briz-Redón, Á., & Serrano-Aroca, Á. (2020). A spatio-temporal analysis for exploring the effect of temperature on COVID-19 early evolution in Spain. Science of The Total Environment, 138811. https://www.sciencedirect.com/science/article/pii/S0048969720323287
 * "Effects of mobility and multi-seeding on the propagation of the COVID-19 in Spain" (pre-print) Mattia Mazzoli, David Mateo, Alberto Hernando, Sandro Meloni y Jose Javier Ramasco. https://www.medrxiv.org/content/10.1101/2020.05.09.20096339v2
 * "Regional correlations of COVID-19 in Spain" (pre-print) por Daniel Oto-Peralías https://osf.io/tjdgw/download
@@ -30,10 +33,10 @@ https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/Do
 
 ## Artículos, noticias y reportajes sobre Escovid19data
 
-* **Tania Alonso Cascallana** (2020) "Así son y así trabajan los voluntarios que ordenan los números de la pandemia" en *noboot*\
-https://www.nobbot.com/personas/escovid19data/ \
-Visitado el 10 de semtiembre de 2020
-* El País: EsCovid19data: los voluntarios que llevan tres meses poniendo orden en los datos de la pandemia (Montse Hidalgo Pérez) https://elpais.com/tecnologia/2020-06-08/escovid19data-los-voluntarios-que-llevan-tres-meses-poniendo-orden-en-los-datos-de-la-pandemia.html
+* 2020-06-08. El País: EsCovid19data: los voluntarios que llevan tres meses poniendo orden en los datos de la pandemia (Montse Hidalgo Pérez) https://elpais.com/tecnologia/2020-06-08/escovid19data-los-voluntarios-que-llevan-tres-meses-poniendo-orden-en-los-datos-de-la-pandemia.html
+* 2020-08-26. El Confidencial: Guillermo Cid (2020) "El caos de datos del covid: los voluntarios que destapan lo que Sanidad no cuenta" https://www.elconfidencial.com/tecnologia/2020-08-26/tuiteros-datos-coronavirus-espana-covid-gobierno_2724595/
+* 2020-09-07. Nobbot: Tania Alonso Cascallana (2020) "Así son y así trabajan los voluntarios que ordenan los números de la pandemia"  https://www.nobbot.com/personas/escovid19data/
+
 
 ## Visualizaciones y uso de los datos
 
