@@ -1,8 +1,7 @@
 # ¿De dónde surgió la idea de crear EsCovid19Data?
 
-Poco antes de declararse el Estado de Alarma por la pandemia, en marzo de 2020, nos dimos cuenta de que no existía información detallada sobre la COVID-19. Lo único que había en un principio eran los PDF que pulicaba ekl Ministerio de Sanidad y que Datadista había empezado a publicar como datos abiertos. Tras un llamamiento inicial por Twitter creamos un grupo de colaboradores para recopilar los datos por provincias. Cada persona se encargaba, y se encarga, de conseguir los datos de una comunidad autónoma o provincia.
+Poco antes de declararse el Estado de Alarma por la pandemia, en marzo de 2020, nos dimos cuenta de que no existía información detallada sobre la COVID-19. Lo único que había en un principio eran los PDF que pulicaba el Ministerio de Sanidad y que Datadista había empezado a publicar como datos abiertos. Tras un llamamiento inicial por Twitter creamos un grupo de colaboradores para recopilar los datos por provincias. Cada persona se encargaba, y se encarga, de conseguir los datos de una comunidad autónoma o provincia.
 El número de personas aumentando con nuevas personas dando relevo a otras que llevaban desde el principio. Las provincias de cada comunidad autónoma son “amadrinadas” por una persona: es decir, esa persona se ocupa de recopilar los datos de esa comunidad autónoma.
-
 
 Han colaborado de alguna forma u otra en el proyecto (indicando fuentes, creando scripts que recopilan información, actualizando a mano hojas de cálculo, encontrando nuevas fuentes, encontrando errores…) el listado de personas indicado en la [sección "sobre la iniciativa" del repositorio](https://github.com/montera34/escovid19data#sobre-la-iniciativa).
 
