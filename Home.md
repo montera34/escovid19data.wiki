@@ -564,5 +564,4 @@ Comunidades uniprovinciales: Asturias, Baleares, Cantabria, Madrid, Murcia, Nava
 Se usaba al principio los datos de RTVE, luego se sustituyó por los datos de los PDF del Ministerio de Sanidad que recopila Datadista.
 
 ## Datos Comunicados por Sanidad
-Adicionalmente añadimos los datos de fallecidos comunicados diariamente por Sanidad por pdf.
-[En este fichero](https://github.com/montera34/escovid19data/blob/master/data/original/datos_sanidad.csv)
+Adicionalmente, y con el objetivo original de compararlas con los comunicados por las Comunidades Autónomas,  añadimos los datos de fallecidos comunicados diariamente por Sanidad por pdf. Los presentamos en dos formatos: formato tabla con una fila por cada [{día, comunidad}](https://github.com/montera34/escovid19data/data/original/datos_sanidad_tabla.csv) y en formato [matriz](https://github.com/montera34/escovid19data/data/original/datos_sanidad_matriz.csv), con fecha en Y y comunidades en X.
