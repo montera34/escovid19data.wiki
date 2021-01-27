@@ -70,7 +70,9 @@ Periodistas y análistas en general
 * EEUU (USA) https://covidtracking.com
 * Italia son de la administración https://github.com/pcm-dpc/ 
 * Brasil https://twitter.com/turicas y su web https://brasil.io/covid19 
+* Eslovenia https://covid-19.sledilnik.org/en/stats
 * Iniciativa conjunta de exceso de mortalidad de varios países ¿¿??
+
 
 
 ---
