@@ -531,6 +531,9 @@ Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta).
 
 Tal como se menciona la fecha en la publicación de twitter se entiende que son datos epidemiológicos del día de publicación.
 
+Actualización 28 de Enero:
+Aparece esta [noticia](https://ceutaahora.com/art/5677/ingesa-y-ciudad-vuelven-a-unificar-criterios-y-a-informar-en-comun-de-la-situacion-del-covid-19), por la que parece que se unifican dos series de datos. Con las nuevas publicaciones perdemos la visibilidad de `activos`, `casos acumulados PCR`y los `recovered`
+
 ## Melilla
 
 Tienen su propia pestaña [MEL en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1763340357).
