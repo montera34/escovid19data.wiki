@@ -568,3 +568,27 @@ Se usaba al principio los datos de RTVE, luego se sustituyó por los datos de lo
 
 ## Datos Comunicados por Sanidad
 Adicionalmente, y con el objetivo original de compararlas con los comunicados por las Comunidades Autónomas,  añadimos los datos de fallecidos comunicados diariamente por Sanidad por pdf. Los presentamos en dos formatos: formato tabla con una fila por cada [{día, comunidad}](https://github.com/montera34/escovid19data/data/original/datos_sanidad_tabla.csv) y en formato [matriz](https://github.com/montera34/escovid19data/data/original/datos_sanidad_matriz.csv), con fecha en Y y comunidades en X.
+
+## Datos de vacunaciones
+Hemos empezado a recopilar los datos de vacunaciones publicados de Lunes a Viernes por Sanidad en esta [dirección](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/vacunaCovid19.htm).
+
+Esos datos lo leemos y replicamos en . Dejamos dos tipos de ficheros :
+1. Fichero diario con el formato: 
+`estado_vacunacion_añomesdía.csv`.
+Con formato año cuatro dígitos, mes y día de dos dígitos.
+2. Fichero de datos acumulados con el nómbre de fichero : `estado_vacunacion_.csv`
+
+Los campos del `csv`son los siguientes: 
+
+ * `date_pub`: fecha de publicación del informe
+ * `ccaa` : Comunidad/Ciudad autónoma	
+ * `Dosis entregadas Pfizer`: dosis entregadas a la Comunidad/Ciudad 	
+ * `Dosis entregadas Moderna`: idem	
+ * `Dosis entregadas AstraZeneca`:idem	
+ * `Dosis entregadas`: suma de las entregadas de los tres fabricantes	
+ * `Dosis administradas	% sobre entregadas`	
+ * `Total pauta completada`: total de pautas completadas o dobles vacunaciones	
+ * `Última fecha de actualización de datos`: fecha indicada en la tabla como última con actualización	
+ * `Fecha de la ultima vacuna registrada`: este campo no está en uso actualmente	
+ * `source_name`: nombre la fuente `Sanidad` en todos los casos	
+ * `source` : link al fichero original de los datos
