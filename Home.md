@@ -572,21 +572,21 @@ Adicionalmente, y con el objetivo original de compararlas con los comunicados po
 ## Datos de vacunaciones
 Hemos empezado a recopilar los datos de vacunaciones publicados de Lunes a Viernes por Sanidad en esta [dirección](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/vacunaCovid19.htm).
 
-Esos datos lo leemos y replicamos en . Dejamos dos tipos de ficheros :
+Esos datos son leídos y replicados [aquí](https://github.com/montera34/escovid19data/tree/master/data/original/vacunas). Dejamos dos tipos de ficheros :
 1. Fichero diario con el formato: 
 `estado_vacunacion_añomesdía.csv`.
 Con formato año cuatro dígitos, mes y día de dos dígitos.
 2. Fichero de datos acumulados con el nómbre de fichero : `estado_vacunacion_.csv`
 
-Los campos del `csv`son los siguientes: 
+Los campos del `csv` son los siguientes: 
 
  * `date_pub`: fecha de publicación del informe
  * `ccaa` : Comunidad/Ciudad autónoma	
- * `Dosis entregadas Pfizer`: dosis entregadas a la Comunidad/Ciudad 	
- * `Dosis entregadas Moderna`: idem	
- * `Dosis entregadas AstraZeneca`:idem	
+ * `Dosis entregadas Pfizer` : dosis entregadas a la Comunidad/Ciudad 	
+ * `Dosis entregadas Moderna` : idem	
+ * `Dosis entregadas AstraZeneca` : idem	
  * `Dosis entregadas`: suma de las entregadas de los tres fabricantes	
- * `Dosis administradas	% sobre entregadas`	
+ * `Dosis administradas	% sobre entregadas`:cociente de vacunas administradas sobre vacunas entregadas	
  * `Total pauta completada`: total de pautas completadas o dobles vacunaciones	
  * `Última fecha de actualización de datos`: fecha indicada en la tabla como última con actualización	
  * `Fecha de la ultima vacuna registrada`: este campo no está en uso actualmente	
