@@ -473,15 +473,23 @@ En la nota de prensa diaria, [ejemplo de 2020.07.27](https://www.navarra.es/es/n
 
 Los datos actuales (desde mediados de mayo) vienen de dos fuentes:
 
- * Irekia (https://www.irekia.euskadi.eus/es/news): las notas de prensa indican los casos en cada provincia y de los no residentes.
+ * Irekia (https://www.irekia.euskadi.eus/es/news): las notas de prensa indican los casos en cada provincia y de los no residentes. Se recopilan diariamente en la hoja de cálculo común, sobre todo en los fines de semana que es cuando no se actualizan los datos en Open Data Euskadi.
  * Open Data Euskadi: para el total de casos acumulados y hospitalizados se utilizan las series https://opendata.euskadi.eus/catalogo
 /-/evolucion-del-coronavirus-covid-19-en-euskadi/
 
-Para los fallecidos: hay datos para todo Euskadi, datos por hospitales (sólo fallecidos en hospitales), datos por municipios. Los que usamos de momento son los que agregamos por provinicas de los hospitales. Tenemos que pasar a agregar los de los municipios.
+
 
 Le hemos dedicado una página especial a gráficos por hospital lab.montera34.com/covid19/euskadi.html
 
-**Actualmente**: se recopila de las notas de prensa publiadas en Irekia, la página de datos abiertos del Gobierno Vasco: [ejemplo de nota de prensa de 29.04.2020](https://www.irekia.euskadi.eus/es/news/61544-actualizacion-datos-covid-euskadig). Los datos se vuelcan en la pestaña ["EUS" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1241486000) por provincia. De forma automatizada se capturan y procesan los datos de hospitalización y UCI de [Open Data Euskadi](https://opendata.euskadi.eus/catalogo/-/evolucion-del-coronavirus-covid-19-en-euskadi/).
+**Actualmente**: se recopila de las notas de prensa publiadas en Irekia, la página de datos abiertos del Gobierno Vasco: [ejemplo de nota de prensa de 29.04.2020](https://www.irekia.euskadi.eus/es/news/61544-actualizacion-datos-covid-euskadig). Los datos se vuelcan en la pestaña ["EUS" de la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1241486000) por provincia. 
+No hay datos por provincias asistenciales (hospitalizados y UCI prevalentes) desde el 1 de diciebmre 2020.
+Los fallecidos se construyen a partir de los datos de fallecidos acumulados por municipios que se publican semanalmente (ampliar información: numeroteca.org/2020/11/25/fallecidos-euskadi-provinicias-datos/). Los miércoles se publican los datos de la semana anterior lunes-domingo.
+
+
+**Anteriormente**: 
+Datos de hospitalizados, ingresos, altas, UCI estaban disponibles por hospitales hasta el 2020-12-01, desde entonces no hay datosasistenciales por provincia (https://opendata.euskadi.eus/contenidos/ds_informes_estudios/covid_19_2020/opendata/datos-asistenciales.xlsx).
+
+Para los fallecidos: hay datos para todo Euskadi, datos por hospitales (sólo fallecidos en hospitales).
 
 Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, Irekia 2%
 
