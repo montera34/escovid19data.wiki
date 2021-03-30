@@ -54,6 +54,8 @@ Estamos ampliando el equipo y viendo si troceando el código es más fácil pode
 
 Empieza instalando lo que hay y vemos.
 
+Para poder colaborar necesitarás cuenta en el gitlab de montera34 (https://code.montera34.com) y en github.com.
+
 
 
 
