@@ -78,6 +78,24 @@ luego da igual el orden
 
 Estos archivos generan las imágenes en png de img/spain/ que luego pueden verse en la web https://lab.montera34.com/covid19/
 
+4. Más gráficos
+
+Luego hay que ejecutar más archivos de /analysis con otros gráficos:
+
+* `charts_catalunya.R`
+* `charts_euskadi.R`
+* `euskadi_por-edades.R`
+* `evolution_italia.R`
+* `evolution_france.R`
+
+Y los martes:
+
+* `charts_madrid.R`
+
+Por último unos .Rmd más:
+
+* pendiente
+
 # Mejoras
 
 Estamos evaluando reestructurar y optimizar el código así como construir un dashboard en Shiny. Un dashboard que permitiría "ir hacia artás en el tiempo" para ver cómo estaban los datos en un determinado momento. Un dahshboard o dashboards.
