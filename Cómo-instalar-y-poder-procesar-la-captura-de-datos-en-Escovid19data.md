@@ -54,7 +54,14 @@ Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a l
 
 # 2. Comprobaciones
 
+Esta fase sirve a para visualizar en primera instancia que no hay problemas con los datos.
 
+En el directorio `/reports` encontrarás los siguientes archivos:
+
+* informe-escovid19data.Rmd Puedes ver una versión del archivo que genera en[informe-escovid19data.html](https://lab.montera34.com/covid19-r/reports/informe-escovid19data.html)
+* tablas-escovid19data.Rmd Puedes ver una versión del archivo que genera en [tablas-escovid19data.html](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html)
+
+Vamos a generar con ello unos .html con Knitter.
 
 
 # Mejoras
