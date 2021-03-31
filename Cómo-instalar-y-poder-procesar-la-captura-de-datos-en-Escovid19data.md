@@ -58,11 +58,25 @@ Esta fase sirve a para visualizar en primera instancia que no hay problemas con 
 
 En el directorio `/reports` encontrarás los siguientes archivos:
 
-* informe-escovid19data.Rmd Puedes ver una versión del archivo que genera en[informe-escovid19data.html](https://lab.montera34.com/covid19-r/reports/informe-escovid19data.html)
+* informe-escovid19data.Rmd Puedes ver una versión del archivo que genera en [informe-escovid19data.html](https://lab.montera34.com/covid19-r/reports/informe-escovid19data.html)
 * tablas-escovid19data.Rmd Puedes ver una versión del archivo que genera en [tablas-escovid19data.html](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html)
 
 Vamos a generar con ello unos .html con Knitter.
 
+# 3. Generar gráficos
+
+Una vez comprobados los datos hay que ejecutar del directorio /analysis los siguientes scripts:
+
+* `charts_spain_provinces.R`
+* luego `comparativa-bases-de-datos.R` (este último solo correr desde "# ////// Comparativa casos escovid19data y RENAVE ISCIII -----------", la línea 619 hasta el final). pronto lo limpiaré para que se ejecutarlo todo de una vez.
+
+luego da igual el orden
+
+* `charts_spain.R`
+* `charts_spain_ccaa.R`
+* `charts_spain_experiments.R`
+
+Estos archivos generan las imágenes en png de img/spain/ que luego pueden verse en la web https://lab.montera34.com/covid19/
 
 # Mejoras
 
