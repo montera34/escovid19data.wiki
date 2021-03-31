@@ -61,7 +61,9 @@ En el directorio `/reports` encontrarás los siguientes archivos:
 * informe-escovid19data.Rmd Puedes ver una versión del archivo que genera en [informe-escovid19data.html](https://lab.montera34.com/covid19-r/reports/informe-escovid19data.html)
 * tablas-escovid19data.Rmd Puedes ver una versión del archivo que genera en [tablas-escovid19data.html](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html)
 
-Vamos a generar con ello unos .html con Knitter.
+Vamos a generar con ello unos .html con Knitter. Abre los .Rmd y pulsa el botón de "knit".
+
+Antes tienes que instalar la tipografái [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed?preview.text_type=custom).
 
 # 3. Generar gráficos
 
