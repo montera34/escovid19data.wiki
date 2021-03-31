@@ -4,7 +4,7 @@ Los datos se descargan de múltiples fuentes. Tanto los descargados automáticam
 
 # Instalación
 
-##  Necesitas tener instalado
+## Necesitas tener instalado
 
 * Git
 * R
@@ -36,17 +36,28 @@ Deberían quedar los dos en el mismo directorio:
 
 /covid19
 
-# Captura datos
+# 1. Captura datos
 
 1. Abre el proyecto de Rstudio de `/covid19`. Tienes que abrir el archivo /covid19.Rproj desde Rstudio.
 1. Una vez en el proeyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
-1. Seleccionar todo el código y... ctrl + enter (ejecuta) o pulsa el botón Run de Rstudio. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos.
+1. Seleccionar todo el código con ctrl + a y... ctrl + enter o pulsa el botón Run de Rstudio para ejecutar. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos. Puede tardar 5 minutos, depende del procesador de tu ordenador y de la velocidad de descarga.
 
 Cosas no automatizadas: las descargas de datos de Andalucía y Cantabria, que da problemas de certificados y debemos descargar desde el navegador.
-Tampoco está automatizado el procesado de datos de las vacunaciones 
+
+* **Cantabria**: descarga el archivo https://serviweb.scsalud.es:10443/ficheros/COVID19_historico.csv en la carpeta `data/original/spain/cantabria/COVID19_historico.csv` con el mismo nombre.
+* **Andalucía**: descarga el archivo https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/stpivot/stpivot/Print?cube=e31f8668-049c-4c17-a879-e097e9b3dfc8&type=3&foto=si&ejecutaDesde=&codConsulta=38228&consTipoVisua=JP en la carpeta 
+`data/original/spain/andalucia` con el nombre `andalucia-instituto-estadistica-cartografia_2.csv`.
 
 
-## Mejoras
+Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a los commits de escovid19data https://github.com/montera34/escovid19data/commits/master y busca el último de las vacunas. Por ejemplo este Es este: https://github.com/montera34/escovid19data/commit/73a62031dcc3b0fbe2f860d42973943a42c62a1d. Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo al final  del archivo data/original/spain/vacunaciones.csv
+
+
+# 2. Comprobaciones
+
+
+
+
+# Mejoras
 
 Estamos evaluando reestructurar y optimizar el código así como construir un dashboard en Shiny. Un dashboard que permitiría "ir hacia artás en el tiempo" para ver cómo estaban los datos en un determinado momento. Un dahshboard o dashboards.
 Algo que se puede hace ahora, lo de viajar al pasado, viendo las versiones anteriores de los gráficos en PNG pero que no parece la mejor de las soluciones. 
@@ -55,6 +66,8 @@ Estamos ampliando el equipo y viendo si troceando el código es más fácil pode
 Empieza instalando lo que hay y vemos.
 
 Para poder colaborar necesitarás cuenta en el gitlab de montera34 (https://code.montera34.com) y en github.com.
+
+Hemos creado un issue para esto: https://github.com/montera34/escovid19data/issues/34
 
 
 
