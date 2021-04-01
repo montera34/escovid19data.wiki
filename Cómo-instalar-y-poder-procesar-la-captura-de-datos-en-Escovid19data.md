@@ -1,4 +1,4 @@
-Esta es una guía para explciar cómo correr los scripts de Escovid19data.
+Esta es una guía para explicar cómo correr los scripts de Escovid19data.
 
 Los datos se descargan de múltiples fuentes. Tanto los descargados automáticamente de repositorios de datos abiertos como los que se recopilan manualmente en una hoja de cálculo online compartida son luego procesados con este [script de R](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/analysis/process_spain_provinces_data.R) en otro repositorio. 
 
