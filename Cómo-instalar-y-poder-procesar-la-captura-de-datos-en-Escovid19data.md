@@ -24,17 +24,14 @@ En `/covid19` también se generan todos los gráficos que se peuden ver en la we
 
 Para clonar con git los repositorios usa:
 
-`git clone https://code.montera34.com/numeroteca/covid19.git`
+`git clone https://code.montera34.com/numeroteca/covid19.git` --> Guarda los ficheros en un directorio **/covid19**
 
-`git clone https://github.com/montera34/escovid19data.git`
+`git clone https://github.com/montera34/escovid19data.git` --> Guarda los ficheros en un directorio **/escovid19data**
 
-El primero trardará un rato, pesa más de 25GB.
+Ambos directorios deberán estar dentro de un directorio común.
 
-Deberían quedar los dos en el mismo directorio:
+El primero tardará un rato, pesa más de 25GB.
 
-/escovid19data
-
-/covid19
 
 # 1. Captura datos
 
