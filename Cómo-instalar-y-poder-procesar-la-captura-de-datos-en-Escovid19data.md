@@ -34,7 +34,7 @@ El primero tardará un rato, pesa más de 25GB.
 
 
 
-# 0. Cosas no automatizadas: las descargas de datos de Andalucía y Cantabria
+# 0. Cosas no automatizadas: las descargas de datos de Andalucía y Cantabria, y las vacunaciones
 
 Ambas CCAA dan problemas de certificados, y debemos descargar manualmente desde el navegador.
 
