@@ -65,7 +65,7 @@ En el directorio `/reports` encontrarás los siguientes archivos:
 
 Vamos a generar con ello unos .html con Knitter. Abre los .Rmd y pulsa el botón de "knit".
 
-Antes tienes que instalar la tipografái [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed?preview.text_type=custom).
+Antes tienes que instalar la tipografía [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed?preview.text_type=custom).
 
 # 3. Generar gráficos
 
