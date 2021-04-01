@@ -80,7 +80,42 @@ luego da igual el orden
 
 Estos archivos generan las imágenes en png de img/spain/ que luego pueden verse en la web https://lab.montera34.com/covid19/
 
-4. Más gráficos
+# 4. Subir cambios al repositorio 
+
+Una vez todos los datos y gráficos están listos hay que subirlos a los repositorios, 'commit' en la jerga de git.
+
+Te vas al repositorio /escovid19data:
+
+`cd escovid19data`
+
+Una vez allí haces:
+
+`git pull`
+
+para descargarte todo lo nuevo que se haya commiteado por otras personas.
+
+Ahora añade tus archivos modificados:
+
+`git add .`
+
+Que añade para commitear todos (eso es lo que significa el ".") los archivos que han cambiado.
+
+Antes de hacerlo puedes mirar cuáles son con:
+
+`git status`
+
+Ahora que estás seguro de que son los archivos que quieres subir escribe la descripción del commit:
+
+`git commit -m "actualiza datos provincias 2021-03-31"
+
+Ahora queda subir los archivos con:
+
+`git push`
+
+Haz lo mismo en el repositorio /covid19.
+
+
+# 5. Más gráficos
 
 Luego hay que ejecutar más archivos de /analysis con otros gráficos:
 
