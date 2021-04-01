@@ -106,7 +106,7 @@ Antes de hacerlo puedes mirar cuáles son con:
 
 Ahora que estás seguro de que son los archivos que quieres subir escribe la descripción del commit:
 
-`git commit -m "actualiza datos provincias 2021-03-31"
+`git commit -m "actualiza datos provincias 2021-03-31"`
 
 Ahora queda subir los archivos con:
 
