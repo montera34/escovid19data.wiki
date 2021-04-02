@@ -49,7 +49,7 @@ Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a l
 # 1. Captura datos
 
 1. Abre el proyecto de Rstudio de `/covid19`. Tienes que abrir el archivo /covid19.Rproj desde Rstudio.
-1. Una vez en el proeyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
+1. Una vez en el proyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
 1. Seleccionar todo el código con ctrl + a y... ctrl + enter o pulsa el botón Run de Rstudio para ejecutar. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos. Puede tardar 5 minutos, depende del procesador de tu ordenador y de la velocidad de descarga.
 
 
