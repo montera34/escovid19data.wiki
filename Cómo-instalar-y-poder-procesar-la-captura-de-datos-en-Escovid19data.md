@@ -32,7 +32,27 @@ Ambos directorios deberán estar dentro de un directorio común.
 
 El primero tardará un rato, pesa más de 25GB.
 
+## 00. Actualizar los directorios locales desde los repos en línea
 
+Recordar hacer un `git pull` antes de empezar, en ambos directorios en local.
+
+Desde el cliente Git Bash, te vas al repositorio /covid19:
+
+`cd covid19`
+
+Una vez allí haces:
+
+`git pull`
+
+para descargarte todo lo nuevo que se haya commiteado por otras personas.
+
+Y haces lo mismo con el directorio /escovid19data
+
+ `cd escovid19data`
+
+Una vez allí haces:
+
+`git pull`
 
 # 0. Cosas no automatizadas: las descargas de datos de Andalucía y Cantabria, y las vacunaciones
 
