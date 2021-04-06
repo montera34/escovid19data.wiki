@@ -82,6 +82,7 @@ En el directorio `/reports` encontrarás los siguientes archivos:
 
 * informe-escovid19data.Rmd Puedes ver una versión del archivo que genera en [informe-escovid19data.html](https://lab.montera34.com/covid19-r/reports/informe-escovid19data.html)
 * tablas-escovid19data.Rmd Puedes ver una versión del archivo que genera en [tablas-escovid19data.html](https://lab.montera34.com/covid19-r/reports/tablas-escovid19data.html)
+* data-escovid19data.Rmd Rmd Puedes ver una versión del archivo que genera en [data-escovid19data.html](https://lab.montera34.com/covid19-r/reports/data-escovid19data.html)
 
 Vamos a generar con ello unos .html con Knitter. Abre los .Rmd y pulsa el botón de "knit".
 
@@ -142,8 +143,8 @@ Haz lo mismo en el repositorio /covid19.
 Luego hay que ejecutar más archivos de /analysis con otros gráficos:
 
 * `charts_catalunya.R`
-* `charts_euskadi.R`
-* `euskadi_por-edades.R`
+* `charts_euskadi.R` Se pueden correr diariamente "Totales Euskadi" y "Casos de no residentes en Euskadi". En los días laborables "Zonas de salud", "Municipios", que es cuando se actualizan los datos.
+* `euskadi_por-edades.R`. En días laborables.
 * `evolution_italia.R`
 * `evolution_france.R`
 
@@ -153,7 +154,8 @@ Y los martes:
 
 Por último unos .Rmd más:
 
-* pendiente
+* `madrid-escovid19data.Rmd` correr los martes los martes.
+* `euskadi-escovid19data.Rmd` correr los días laborables.
 
 # Mejoras
 
