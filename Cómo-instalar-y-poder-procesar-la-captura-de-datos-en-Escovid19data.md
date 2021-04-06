@@ -63,7 +63,7 @@ Ambas CCAA dan problemas de certificados, y debemos descargar manualmente desde 
 
 Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a los commits de escovid19data https://github.com/montera34/escovid19data/commits/master y busca el último de las vacunas. Por ejemplo: este: https://github.com/montera34/escovid19data/commit/73a62031dcc3b0fbe2f860d42973943a42c62a1d. 
 
-Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo **al final**  del archivo data/original/spain/vacunaciones.csv
+Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo **al final**  del archivo `data/original/spain/vacunaciones.csv`
 
 
 # 1. Captura datos
