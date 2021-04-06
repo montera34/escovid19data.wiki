@@ -61,7 +61,7 @@ Ambas CCAA dan problemas de certificados, y debemos descargar manualmente desde 
 `data/original/spain/andalucia` con el nombre `andalucia-instituto-estadistica-cartografia_2.csv`.
 
 
-Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a los commits de escovid19data https://github.com/montera34/escovid19data/commits/master y busca el último de las vacunas. Por ejemplo este Es este: https://github.com/montera34/escovid19data/commit/73a62031dcc3b0fbe2f860d42973943a42c62a1d. Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo **al final**  del archivo data/original/spain/vacunaciones.csv
+Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a los commits de escovid19data https://github.com/montera34/escovid19data/commits/master y busca el último de las vacunas. Por ejemplo este Es este: https://github.com/montera34/escovid19data/commit/73a62031dcc3b0fbe2f860d42973943a42c62a1d. Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo al final  del archivo data/original/spain/vacunaciones.csv
 
 
 # 1. Captura datos
@@ -70,11 +70,6 @@ Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a l
 1. Una vez en el proyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
 1. Seleccionar todo el código con ctrl + a y... ctrl + enter o pulsa el botón Run de Rstudio para ejecutar. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos. Puede tardar 5 minutos, depende del procesador de tu ordenador y de la velocidad de descarga.
 
-Cuando termines, comprueba si aparecen líneas con **CCAA** y **fecha duplicada** en el fichero vacunaciones.csv.
-
-Si es así, esas fechas duplicadas estarán en la **9ª columna**, `Última fecha de actualización de datos`.
-
-En ese caso, se ha de eliminar la fila con la fecha de publicación más antigua.
 
 
 # 2. Comprobaciones
@@ -133,8 +128,6 @@ Antes de hacerlo puedes mirar cuáles son con:
 Ahora que estás seguro de que son los archivos que quieres subir escribe la descripción del commit:
 
 `git commit -m "actualiza datos provincias 2021-03-31"`
-
-(siempre con fecha del día anterior)
 
 Ahora queda subir los archivos con:
 
