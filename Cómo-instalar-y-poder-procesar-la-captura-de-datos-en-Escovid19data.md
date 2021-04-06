@@ -70,7 +70,7 @@ Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a l
 1. Una vez en el proyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
 1. Seleccionar todo el código con ctrl + a y... ctrl + enter o pulsa el botón Run de Rstudio para ejecutar. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos. Puede tardar 5 minutos, depende del procesador de tu ordenador y de la velocidad de descarga.
 
-Cuando termines, comprueba si aparecen líneas con **CCAA **y **fecha duplicada** en el fichero vacunaciones.csv.
+Cuando termines, comprueba si aparecen líneas con **CCAA** y **fecha duplicada** en el fichero vacunaciones.csv.
 
 Si es así, esas fechas duplicadas estarán en la **9ª columna**, `Última fecha de actualización de datos`.
 
@@ -133,6 +133,8 @@ Antes de hacerlo puedes mirar cuáles son con:
 Ahora que estás seguro de que son los archivos que quieres subir escribe la descripción del commit:
 
 `git commit -m "actualiza datos provincias 2021-03-31"`
+
+(siempre con fecha del día anterior)
 
 Ahora queda subir los archivos con:
 
