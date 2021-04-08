@@ -60,12 +60,6 @@ Ambas CCAA dan problemas de certificados, y debemos descargar manualmente desde 
 * **Andalucía**: descarga el archivo https://www.juntadeandalucia.es/institutodeestadisticaycartografia/badea/stpivot/stpivot/Print?cube=e31f8668-049c-4c17-a879-e097e9b3dfc8&type=3&foto=si&ejecutaDesde=&codConsulta=38228&consTipoVisua=JP en la carpeta 
 `data/original/spain/andalucia` con el nombre `andalucia-instituto-estadistica-cartografia_2.csv`.
 
-
-Tampoco está automatizado el procesado de datos de las **vacunaciones**: ve a los commits de escovid19data https://github.com/montera34/escovid19data/commits/master y busca el último de las vacunas. Por ejemplo: este: https://github.com/montera34/escovid19data/commit/73a62031dcc3b0fbe2f860d42973943a42c62a1d. 
-
-Copia las filas en verde (las añadidas al final del archivo data/original/vacunas/estado_vacunacion_.csv) y pégalas en el archivo **al final**  del archivo `data/original/spain/vacunaciones.csv`
-
-
 # 1. Captura datos
 
 1. Abre el proyecto de Rstudio de `/covid19`. Tienes que abrir el archivo /covid19.Rproj desde Rstudio.
