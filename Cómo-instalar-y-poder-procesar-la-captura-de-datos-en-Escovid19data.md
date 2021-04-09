@@ -159,7 +159,7 @@ En la carpeta `/dashboard`
 
 
 Y en la carpeta `/analysis`
-* `madrid-escovid19data.Rmd` correr los martes los martes.
+* `madrid-escovid19data.Rmd` correr los martes.
 * `euskadi-escovid19data.Rmd` correr los días laborables.
 
 # Mejoras
