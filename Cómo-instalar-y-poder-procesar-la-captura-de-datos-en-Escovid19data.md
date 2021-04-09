@@ -153,6 +153,12 @@ Y los martes:
 
 Por último unos .Rmd más:
 
+En la carpeta `/dashboard`
+* `index.Rmd`
+* `ccaa.Rmd`
+
+
+Y en la carpeta `/analysis`
 * `madrid-escovid19data.Rmd` correr los martes los martes.
 * `euskadi-escovid19data.Rmd` correr los días laborables.
 
