@@ -102,7 +102,35 @@ luego da igual el orden
 
 Estos archivos generan las imágenes en png de img/spain/ que luego pueden verse en la web https://lab.montera34.com/covid19/
 
-# 4. Subir cambios al repositorio 
+
+
+# 4. Más gráficos
+
+Luego hay que ejecutar más archivos de /analysis con otros gráficos:
+
+* `charts_catalunya.R`
+* `charts_euskadi.R` Se pueden correr diariamente "Totales Euskadi" y "Casos de no residentes en Euskadi". En los días laborables "Zonas de salud", "Municipios", que es cuando se actualizan los datos.
+* `euskadi_por-edades.R`. En días laborables.
+* `evolution_italia.R`
+* `evolution_france.R`
+
+Y los martes:
+
+* `charts_madrid.R`
+
+Por último unos .Rmd más:
+
+En la carpeta `/dashboard`
+* `index.Rmd`
+* `ccaa.Rmd`
+
+
+Y en la carpeta `/analysis`
+* `madrid-escovid19data.Rmd` correr los martes.
+* `euskadi-escovid19data.Rmd` correr los días laborables.
+
+
+# 5. Subir cambios al repositorio 
 
 Una vez todos los datos y gráficos están listos hay que subirlos a los repositorios, 'commit' en la jerga de git.
 
@@ -136,31 +164,6 @@ Ahora queda subir los archivos con:
 
 Haz lo mismo en el repositorio /covid19.
 
-
-# 5. Más gráficos
-
-Luego hay que ejecutar más archivos de /analysis con otros gráficos:
-
-* `charts_catalunya.R`
-* `charts_euskadi.R` Se pueden correr diariamente "Totales Euskadi" y "Casos de no residentes en Euskadi". En los días laborables "Zonas de salud", "Municipios", que es cuando se actualizan los datos.
-* `euskadi_por-edades.R`. En días laborables.
-* `evolution_italia.R`
-* `evolution_france.R`
-
-Y los martes:
-
-* `charts_madrid.R`
-
-Por último unos .Rmd más:
-
-En la carpeta `/dashboard`
-* `index.Rmd`
-* `ccaa.Rmd`
-
-
-Y en la carpeta `/analysis`
-* `madrid-escovid19data.Rmd` correr los martes.
-* `euskadi-escovid19data.Rmd` correr los días laborables.
 
 # Mejoras
 
