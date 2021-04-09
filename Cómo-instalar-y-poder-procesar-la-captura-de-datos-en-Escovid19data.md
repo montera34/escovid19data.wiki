@@ -66,12 +66,21 @@ Ambas CCAA dan problemas de certificados, y debemos descargar manualmente desde 
 1. Una vez en el proyecto abre el archivo `/analysis/process_spain_provinces_data.R`. 
 1. Seleccionar todo el código con ctrl + a y... ctrl + enter o pulsa el botón Run de Rstudio para ejecutar. El script irá descargando los diferenes datos de las diversas fuentes e integrándolos todos en una única base de datos. Puede tardar 5 minutos, depende del procesador de tu ordenador y de la velocidad de descarga.
 
-Una vez completado, revisa si aparece una **mención a líneas duplicadas** en el archivo `vacunaciones.csv`.
+<!-- Una vez completado, revisa si aparece una **mención a líneas duplicadas** en el archivo `vacunaciones.csv`.
 
 Esos duplicados corresponden a filas de una CCAA que tiene una **fecha duplicada en la 9ª columna**, "`Última fecha de actualización de los datos`". 
 
-En ese caso, se debe borrar la fila con la fecha de publicación más antigua.
+En ese caso, se debe borrar la fila con la fecha de publicación más antigua. -->
 
+> Los viernes, hay que modificar la línea:
+
+`> # ahora esto no funciona desde 2020-12-01 porque no hay datos de hospitales`
+
+`>     daily_deaths_avg3 = ifelse(ccaa=="País Vasco" & date > as.Date("**2021-04-04**"), daily_deaths_avg3_hosp_eus  , daily_deaths_avg3), `
+
+`>     daily_deaths_avg7 = ifelse(ccaa=="País Vasco" & date > as.Date("**2021-04-04**"), daily_deaths_avg7_hosp_eus  , daily_deaths_avg7),`
+
+> añadiendo 7 días más a la fecha.
 
 # 2. Comprobaciones
 
