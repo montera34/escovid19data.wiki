@@ -134,7 +134,7 @@ En la carpeta `/dashboard`
 * `ccaa.Rmd`
 
 
-Y en la carpeta `/analysis`
+Y en la carpeta `/reports`
 * `madrid-escovid19data.Rmd` correr los martes.
 * `euskadi-escovid19data.Rmd` correr los días laborables.
 
