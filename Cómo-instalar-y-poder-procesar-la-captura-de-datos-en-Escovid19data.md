@@ -72,7 +72,11 @@ Esos duplicados corresponden a filas de una CCAA que tiene una **fecha duplicada
 
 En ese caso, se debe borrar la fila con la fecha de publicación más antigua. -->
 
-> Los viernes, hay que modificar la línea:
+## Modificaciones de los viernes:
+
+Los viernes, hay que modificar líneas en dos scripts:
+
+En **`/analysis/process_spain_provinces_data.R`**, la línea:
 
 `> # ahora esto no funciona desde 2020-12-01 porque no hay datos de hospitales`
 
@@ -81,6 +85,14 @@ En ese caso, se debe borrar la fila con la fecha de publicación más antigua. -
 `>     daily_deaths_avg7 = ifelse(ccaa=="País Vasco" & date > as.Date("**2021-04-04**"), daily_deaths_avg7_hosp_eus  , daily_deaths_avg7),`
 
 > añadiendo 7 días más a la fecha.
+
+Y además, en el fichero **`charts_spain_ccaa.R`**, hay que cambiar todas las referencias a:
+
+`> País Vasco no actualiza desde 2021-04-04"`
+
+(la fecha va a variar) añadiendo 7 días más a la fecha.
+
+
 
 # 2. Comprobaciones
 
