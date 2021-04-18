@@ -130,7 +130,9 @@ Estos archivos generan las imágenes en png de img/spain/ que luego pueden verse
 Luego hay que ejecutar más archivos de /analysis con otros gráficos:
 
 * `charts_catalunya.R`
-* `charts_euskadi.R` Se pueden correr diariamente "Totales Euskadi" y "Casos de no residentes en Euskadi". En los días laborables "Zonas de salud", "Municipios", que es cuando se actualizan los datos.
+* `charts_euskadi.R`:
+    * Diariamente, todo el script (incluídos "Zonas de salud", "Municipios", que solo se actualizan en días laborables).
+    * En fin de semana, solo hasta el **final de la sección "Casos de no residentes en Euskadi**" (incluída). 
 * `euskadi_por-edades.R`. En días laborables.
 * `evolution_italia.R`
 * `evolution_france.R`
