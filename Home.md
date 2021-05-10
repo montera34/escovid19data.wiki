@@ -540,7 +540,14 @@ Fuente de datos (2020.04.28): Osakidetza 61%, Gobierno de Euskadi 28%, RTVE 9%, 
 
 ## La Rioja
 
-**Actualmente** (A partir del 2020-08-11)
+**Actualmente**
+
+Desde el 2020-11-12, la Consejería de Salud y Portavoz de Gobierno de La Rioja ofrece un fichero público en Google Drive, https://docs.google.com/spreadsheets/d/11dMDMmOq3t2Hb35BH33X0wG4xqv8SQC1av3RM1EdXRY/edit#gid=2020928623, donde incluye una cincuentena de variables actualizadas, en teoría, diariamente, incluyendo datos sobre hospitalizados, UCI (en ambos casos, desagregados por hospitales), casos, recuperados y fallecidos, que se recopilan manualmente.
+
+No obstante, la frecuencia de actualización de casos, recuperados y fallecidos es muy desigual, sin ofrecer datos en estos tres casos durante varios días consecutivos, de manera frecuente.
+
+
+**Anteriormente: del 2020-08-11 al 2020-11-11**
 
 Los datos completos se encuentran en las crónicas publicadas en el periódico La Rioja.com. El proceso consiste en:
 
