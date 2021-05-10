@@ -574,12 +574,13 @@ Los datos se recogían de la sección Dato abierto del Gobierno de La Rioja ([ht
 
 Tienen su propia pestaña [CEU en la hoja de cálculo común](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1496762111).
 
-**Actualimente**
+**Actualmente**
 
-Desde el 24 de febrero de 2021, Ingesa Ceuta ha dejado de ofrecer datos a diario, por lo que los datos se recogen de los informes de actualizaciones, de lunes a viernes (salvo días festivos) ofrecido por el Ministerio de Sanidad ([https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/situacionActual.htm](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/situacionActual.htm), y ahí, pinchar en el enlace "Actualización nº... : enfermedad por SARS-CoV-2 (COVID-19) [y la fecha], que ofrece datos del día anterior.
+Desde el 24 de febrero de 2021, Ingesa Ceuta ha dejado de ofrecer datos a diario, por lo que los datos se recogen de forma manual a partir de los informes de actualizaciones, de lunes a viernes (salvo días festivos) ofrecido por el Ministerio de Sanidad ([https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/situacionActual.htm](https://www.mscbs.gob.es/profesionales/saludPublica/ccayes/alertasActual/nCov/situacionActual.htm), y ahí, pinchar en el enlace _Actualización nº... : enfermedad por SARS-CoV-2 (COVID-19) [y la fecha]_, que ofrece datos del día anterior.
 
-**Anteriormente, hasta el 21 de febrero de 2021**
-Los datos se recogen diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla en forma gráfica, de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La correspondencia de datos entre la tabla y la excel es la siguiente:
+**Anteriormente**
+
+Hasta el 21 de febrero de 2021, los datos se recogían diariamente de [twitter](https://twitter.com/Ingesa_Ceuta). Publican una tabla en forma gráfica, de la que se extraen los datos a copiar en la pestaña de la hoja excel referenciada. La correspondencia de datos entre la tabla y la excel es la siguiente:
 * Positivos acumulados de Covid-19 en Ceuta->`cases_acumulated`
 * Positivos por PCR->`cases_Acumulated_PCR`
 * Positivos por test rápido-> not_used
