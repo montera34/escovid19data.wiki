@@ -136,6 +136,20 @@ Se extraen manualmente, recogiéndose en [la pestaña "BAL"](https://docs.google
 
 ## Canarias
 
+**Actualmente**
+
+La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, sino por islas, y en varios tableros de información pública que no permiten la descarga automática. Se emplea un script para hacer scraping de los datos, tanto diariamente como los históricos. Esos dos tableros son:
+
+- El **tablero de capacidad asistencial de la Covid-19 en Canarias**, [https://grafcan1.maps.arcgis.com/apps/dashboards/6c18fb18eae64df2a5ecca8c4bd846c3](https://grafcan1.maps.arcgis.com/apps/dashboards/6c18fb18eae64df2a5ecca8c4bd846c3), que ofrece datos desagregados de hospitalizados y de pacientes UCI para cada hospital canario. El script los recoge y los agrupa por provincias.
+
+- El **tablero Covid-19 Canarias**, [https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6](https://grafcan1.maps.arcgis.com/apps/opsdashboard/index.html#/156eddd4d6fa4ff1987468d1fd70efb6), que recopila el número de casos y de fallecidos, tanto diariamente como de forma histórica. El script los recoge y los agrupa por provincias.
+
+El script agrupa esos cuatro datos en una línea diaria por provincia. 
+
+
+
+**Hasta diciembre de 2020**
+
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
 
 **Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["CANA-islas" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
