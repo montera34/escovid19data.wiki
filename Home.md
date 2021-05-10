@@ -74,6 +74,13 @@ Pasó a usarse este CSV (https://www.juntadeandalucia.es/institutodeestadisticay
 
 **Actualmente:**
 
+Se utiliza un script que toma los datos de dos fuentes:
+- El Mapa de casos de COVID-19 en Aragón, [https://datacovid.salud.aragon.es/covid/](https://datacovid.salud.aragon.es/covid/), que recopila datos de casos y fallecidos, tanto diariamente como históricamente, por zonas básicas de salud en Aragón (y el script las agrupa por provincias).
+- Un fichero CSV, [https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx](https://www.aragon.es/documents/20127/38742837/casos_coronavirus_hospitales.xlsx) que contiene el histórico de los datos, desagregados por hospitales y días, del número de camas ocupadas y de camas UCI ocupadas por pacientes de Covid-19. Los datos son ofrecidos por el portal de información del Gobierno de Aragón, Aragón Hoy.
+
+
+**Hasta diciembre de 2020**
+
 _Casos PCR+_: Para los casos se utilizan los datos del portal de transparencia del Gobierno de Aragón, [https://transparencia.aragon.es/COVID19](https://transparencia.aragon.es/COVID19). Los datos se vuelcan en la pestaña [ARA de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=866121669).
 
 _Acumulados de hospitalizados, en UCI, PCR+, fallecidos y altas epidemiológicas_: se utilizan los resumenes diarios de situación COVID-19 para profesionales. Solo se cuelgan los días laborables en [https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon](https://www.aragon.es/-/procedimiento-de-actuacion-frente-a-casos-de-infeccion-por-el-nuevo-coronavirus-en-aragon) 
