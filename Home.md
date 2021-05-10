@@ -292,12 +292,28 @@ Desde de la fecha del 14 de mayo se decide capturar los datos de las notas de pr
 
 ## Castilla y León
 
-**Actualmente*
+**Actualmente**
+
+Descargamos estos seis archivos automáticamente:
+
+- Situación epidemiológica, [https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B),
+- Hospitalizados por coronavirus, [https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B)
+- Pruebas realizadas por coronavirus, [https://analisis.datosabiertos.jcyl.es/explore/dataset/pruebas-realizados-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B](https://analisis.datosabiertos.jcyl.es/explore/dataset/pruebas-realizados-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B)
+- Muertes en residencias, [https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-enfermos-en-residencias-por-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B](https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-enfermos-en-residencias-por-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B)
+- Mortalidad por tramos de edad y sexo, [https://analisis.datosabiertos.jcyl.es/explore/dataset/mortalidad-por-tramos-de-edad-y-sexo/download/?format=csv&timezone=Europe/Berlin&lang=en&use_labels_for_header=true&csv_separator=%3B](https://analisis.datosabiertos.jcyl.es/explore/dataset/mortalidad-por-tramos-de-edad-y-sexo/download/?format=csv&timezone=Europe/Berlin&lang=en&use_labels_for_header=true&csv_separator=%3B)
+- Y un histórico anterior, de positivos medidos por PCR, [https://datosabiertos.jcyl.es/web/jcyl/risp/es/salud/situacion-epidemiologica-coronavirus/1284940407131.csv](https://datosabiertos.jcyl.es/web/jcyl/risp/es/salud/situacion-epidemiologica-coronavirus/1284940407131.csv)
+
+
+
+
+
+
+**Hasta noviembre de 2021**
 
 Descargamos estos tres archivos automáticamente:
 * Situación epidemiológica https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-epidemiologica-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_a.csv
 * Hospitalizados https://analisis.datosabiertos.jcyl.es/explore/dataset/situacion-de-hospitalizados-por-coronavirus-en-castilla-y-leon/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_b.csv
-* Pruebbas https://analisis.datosabiertos.jcyl.es/explore/dataset/pruebas-realizados-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_pruebas-realizados-coronavirus.csv
+* Pruebas https://analisis.datosabiertos.jcyl.es/explore/dataset/pruebas-realizados-coronavirus/download/?format=csv&timezone=Europe/Madrid&lang=en&use_labels_for_header=true&csv_separator=%3B en data/original/spain/cyl/covid19_cyl_pruebas-realizados-coronavirus.csv
 y se integran en la base de datos.
 
 ** Pasado**
