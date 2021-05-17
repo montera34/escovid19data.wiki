@@ -36,7 +36,9 @@ https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/Do
 * 2020-06-08. El País: EsCovid19data: los voluntarios que llevan tres meses poniendo orden en los datos de la pandemia (Montse Hidalgo Pérez) https://elpais.com/tecnologia/2020-06-08/escovid19data-los-voluntarios-que-llevan-tres-meses-poniendo-orden-en-los-datos-de-la-pandemia.html
 * 2020-08-26. El Confidencial: Guillermo Cid (2020) "El caos de datos del covid: los voluntarios que destapan lo que Sanidad no cuenta" https://www.elconfidencial.com/tecnologia/2020-08-26/tuiteros-datos-coronavirus-espana-covid-gobierno_2724595/
 * 2020-09-07. Nobbot: Tania Alonso Cascallana (2020) "Así son y así trabajan los voluntarios que ordenan los números de la pandemia"  https://www.nobbot.com/personas/escovid19data/
-
+* 2020-12-16. Abrir datos abiertos | Medialab-Prado Madrid https://www.medialab-prado.es/noticias/abrir-datos-abiertos
+* 2021-03-19. Spotify – Episodio 1. Datos abiertos durante la pandemia. - Estapodcast | Podcast on Spotify https://open.spotify.com/episode/5mz3RAaPqA4eAKOYlMUhbc
+* 2021-05-17. Libro blanco de la covid19 175 propuestas para el futuro · Boulevard Magazine https://www.eitb.eus/es/radio/radio-euskadi/programas/boulevard/detalle/8056506/libro-blanco-de-covid19-175-propuestas-para-futuro/
 
 ## Visualizaciones y uso de los datos
 
