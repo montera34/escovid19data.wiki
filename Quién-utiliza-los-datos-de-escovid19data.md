@@ -39,6 +39,7 @@ https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/PublicacionesSeriadas/Do
 * 2020-12-16. Abrir datos abiertos | Medialab-Prado Madrid https://www.medialab-prado.es/noticias/abrir-datos-abiertos
 * 2021-03-19. Spotify – Episodio 1. Datos abiertos durante la pandemia. - Estapodcast | Podcast on Spotify https://open.spotify.com/episode/5mz3RAaPqA4eAKOYlMUhbc
 * 2021-05-17. Libro blanco de la covid19 175 propuestas para el futuro · Boulevard Magazine https://www.eitb.eus/es/radio/radio-euskadi/programas/boulevard/detalle/8056506/libro-blanco-de-covid19-175-propuestas-para-futuro/
+* 2021-05-19. esCOVID19data, compromís amb les dades de la pandèmia - Arxivers la DaDa https://arxivers.com/ladada/escovid19data-compromis-amb-les-dades-de-la-pandemia/
 
 ## Visualizaciones y uso de los datos
 
