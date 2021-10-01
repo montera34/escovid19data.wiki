@@ -159,7 +159,7 @@ El script agrupa esos cuatro datos en una línea diaria por provincia.
 
 La Consejería de Sanidad del Gobierno de Canarias no proporciona datos por provincias, pero sí ofrece algunos por islas que posibilitan su cálculo. Las cifras oficiales que establecen una diferenciación por islas incluyen los casos de coronavirus detectados por pruebas PCR, los fallecidos y los casos nuevos. Desde el día 25/05/2020 se añadió el número de recuperados y el de casos activos. Pese a ello, hay mucha información que no presenta dicho desglose. Los datos sanitarios oficiales permiten conocer únicamente a nivel regional el total de hospitalizados, las personas en UCI, los sanitarios contagiados, los casos sospechosos y el total de pruebas de detección. Por este motivo, en una pestaña se encuentran los datos relativos a cada isla y en otra los de todo el Archipiélago.
 
-**Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["CANA-islas" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
+**Actualmente**: Se utilizan las notas de prensa publicadas por el Gobierno de Canarias: [ejemplo de nota de prensa de 28.04.2020](https://www3.gobiernodecanarias.org/noticias/la-consejeria-de-sanidad-registra-1887-casos-acumulados-de-coronavirus-covid-19/). Lo datos se vuelcan en la pestaña ["CANA-islas" de la hoja de cálculo común]https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=1123937706) por isla. Luego el script las agrega por provincias. Puedes usar el CSV por islas del repositorio en este archivo https://code.montera34.com/numeroteca/covid19/-/blob/master/data/original/spain/canarias/canarias.csv
 
 Fuente de datos (2020.04.28): Gobierno de Canarias 100%.
 
@@ -235,23 +235,23 @@ La Consejería de Sanidad, adaptándose al nuevo protocolo del Ministerio de San
 ## Cantabria
 
 De la web https://www.scsalud.es/coronavirus descargamos descargamos el CSV del final de la página el archivo https://www.scsalud.es/documents/2162705/9255280/2020_covid19_historico.csv a mano por que nos da el error "Peer certificate cannot be authenticated with given CA certificate" al intentar descargarlo desde R.
-El archivo descagado diariamente se guarda en https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/cantabria/COVID19_historico.csv
+El archivo descagado diariamente se guarda en https://code.montera34.com/numeroteca/covid19/-/blob/master/data/original/spain/cantabria/COVID19_historico.csv
 
 ## Cataluña
 
 
 **Actualmente**: 
 
-* para los **casos** se usan los datos de [Transparencia de Catalunya](https://analisi.transparenciacatalunya.cat/Salut/Registre-de-test-de-COVID-19-realitzats-a-Cataluny/jj6z-iyrp/data). Puedes ver el resultado en [este CSV](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/output/spain/catalunya-cases-evolution-by-province.csv).
+* para los **casos** se usan los datos de [Transparencia de Catalunya](https://analisi.transparenciacatalunya.cat/Salut/Registre-de-test-de-COVID-19-realitzats-a-Cataluny/jj6z-iyrp/data). Puedes ver el resultado en [este CSV](https://code.montera34.com/numeroteca/covid19/-/blob/master/data/output/spain/catalunya-cases-evolution-by-province.csv).
 
-* hospitalizados y fallecidos: se descarga de la web https://analisi.transparenciacatalunya.cat/es/Salut/Dades-di-ries-de-COVID-19-per-rees-de-gesti-assist/dmzh-fz47 (a su vez de https://dadescovid.cat/descarregues?drop_es_residencia=1) el [archivo CSV](https://analisi.transparenciacatalunya.cat/api/views/dmzh-fz47/rows.csv?accessType=DOWNLOAD&bom=true&format=true&delimiter=%3B&sorting=true) y se guarda en [/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv).
+* hospitalizados y fallecidos: se descarga de la web https://analisi.transparenciacatalunya.cat/es/Salut/Dades-di-ries-de-COVID-19-per-rees-de-gesti-assist/dmzh-fz47 (a su vez de https://dadescovid.cat/descarregues?drop_es_residencia=1) el [archivo CSV](https://analisi.transparenciacatalunya.cat/api/views/dmzh-fz47/rows.csv?accessType=DOWNLOAD&bom=true&format=true&delimiter=%3B&sorting=true) y se guarda en [/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv](https://code.montera34.com/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/Dades_di_ries_de_COVID-19_per__rees_de_gesti__assistencials__AGA_.csv).
 
-La informacion de coorespondencia de AGA con provincias es de [este PDF](http://www.aceba.cat/files/doc386/aga-arees-gestio-assistencial.pdf) que hemos pasado a [CSV aquí](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/aga-provincias-catalunya.csv).
+La informacion de coorespondencia de AGA con provincias es de [este PDF](http://www.aceba.cat/files/doc386/aga-arees-gestio-assistencial.pdf) que hemos pasado a [CSV aquí](https://code.montera34.com/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/aga-provincias-catalunya.csv).
 
 Fuente de datos (2020.05.05):  Transparencia de Catalunya 100% 
 
 **Anteriormente**: 
-* para los **fallecidos** se ha volcado manualmente el contenido del [dashboard de Salut de la Generalitat](https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9) en la [pestaña cat_ de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=841105696) que está disponible en [este CSV](https://code.montera34.com:4443/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/powerbi.csv). Se actualiza cada dos o tres días.
+* para los **fallecidos** se ha volcado manualmente el contenido del [dashboard de Salut de la Generalitat](https://app.powerbi.com/view?r=eyJrIjoiZTkyNTcwNjgtNTQ4Yi00ZTg0LTk1OTctNzM3ZGEzNWE4OTIxIiwidCI6IjNiOTQyN2RjLWQzMGUtNDNiYy04YzA2LWZmNzI1MzY3NmZlYyIsImMiOjh9) en la [pestaña cat_ de la hoja de cálculo](https://docs.google.com/spreadsheets/d/1qxbKnU39yn6yYcNkBqQ0mKnIXmKfPQ4lgpNglpJ9frE/edit#gid=841105696) que está disponible en [este CSV](https://code.montera34.com/numeroteca/covid19/-/blob/master/data/original/spain/catalunya/powerbi.csv). Se actualiza cada dos o tres días.
 La pega es que los datos de fallecimientos, al ser por región sanitaria no coinciden del todo con los límites geográficos de las provincia (ver siguiente tabla):
 
 | PUEBLO /ZONA           | COMARCA REAL      | PROVÍNCIA REAL | RS ASIGNADA       | PROVINCIA RS |
